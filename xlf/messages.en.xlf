@@ -1400,6 +1400,10 @@
         <target>Email me</target>
         <jms:reference-file line="64">/../src/CoreBundle/Form/Settings/AccountType.php</jms:reference-file>
       </trans-unit>
+      <trans-unit id="cc8aa65a15f31fa0867d5ad1c6050df7e68d51b4" resname="Enable desktop notifications">
+        <source>Enable desktop notifications</source>
+        <target>Enable desktop notifications</target>
+      </trans-unit>
       <trans-unit id="3de34686de2562a73dc1259b5018d789e0fdfe6b" resname="Enable public athlete page">
         <source>Enable public athlete page</source>
         <target>Enable public athlete page</target>
@@ -4723,6 +4727,22 @@
         <jms:reference-file line="52">/Resources/views/settings/sport/form-type.html.twig</jms:reference-file>
         <jms:reference-file line="202">/Resources/views/settings/sport/form-zone.html.twig</jms:reference-file>
         <jms:reference-file line="38">/Resources/views/settings/tag/form.html.twig</jms:reference-file>
+      </trans-unit>
+      <trans-unit id="ef7f9404df80e1335b6150aa89f755b536ef4f5a" resname="by elevation">
+        <source>by elevation</source>
+        <target>by elevation</target>
+      </trans-unit>
+      <trans-unit id="2e007bdcfee1803e7465e1b34726906c70c0ed0e" resname="by energy">
+        <source>by energy</source>
+        <target>by energy</target>
+      </trans-unit>
+      <trans-unit id="1703e68e83ee8188d84827e9999819c140ee61d9" resname="by number">
+        <source>by number</source>
+        <target>by number</target>
+      </trans-unit>
+      <trans-unit id="7b7019fe36a42cb29af4f4c6055395a35652d2a3" resname="by trimp">
+        <source>by trimp</source>
+        <target>by trimp</target>
       </trans-unit>
       <trans-unit id="a77e8ac7d28985989bf64d2b7b8d6739178fd3e3" resname="by&amp;nbsp;HR">
         <source><![CDATA[by&nbsp;HR]]></source>
