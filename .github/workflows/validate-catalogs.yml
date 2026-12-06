@@ -1,0 +1,41 @@
+name: Validate catalogs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate catalogs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || github.sha }}
+      SYMFONY_TRANSLATION_REVISION: 413000a518ef8c989696b7c9b0f75cb2c29779af
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install XML validator
+        run: python -m pip install lxml==6.1.1
+      - name: Download Symfony XLIFF schema
+        working-directory: ${{ runner.temp }}
+        run: |
+          schema_url="https://raw.githubusercontent.com/symfony/translation/$SYMFONY_TRANSLATION_REVISION/Resources/schemas"
+          curl --fail --silent --show-error --location --retry 2 --max-time 25 -O "$schema_url/xliff-core-1.2-transitional.xsd"
+          curl --fail --silent --show-error --location --retry 2 --max-time 25 -O "$schema_url/xml.xsd"
+          sha256sum --check <<'SCHEMAS'
+          9a62c9029ca54f3d4f3e6d1cd3d5cf4decb533b645e5d780d824e326c1ec405f  xliff-core-1.2-transitional.xsd
+          4811c301144dd763dca0cd9f8d0b4029c0a4ad1d84c73132c2531ec5f06ac340  xml.xsd
+          SCHEMAS
+      - name: Validate XLIFF and report translation coverage
+        run: python scripts/validate_catalogs.py --base "$BASE_SHA" --schema "$RUNNER_TEMP/xliff-core-1.2-transitional.xsd"
