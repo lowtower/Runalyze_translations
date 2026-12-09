@@ -9146,6 +9146,74 @@
         <source>wk</source>
         <target>sem.</target>
       </trans-unit>
+      <trans-unit id="runalyze-month" resname="month">
+        <source>month</source>
+        <target state="needs-review-translation">mes</target>
+      </trans-unit>
+      <trans-unit id="runalyze-months" resname="months">
+        <source>months</source>
+        <target state="needs-review-translation">meses</target>
+      </trans-unit>
+      <trans-unit id="runalyze-rest" resname="Rest">
+        <source>Rest</source>
+        <target state="needs-review-translation">Descanso</target>
+      </trans-unit>
+      <trans-unit id="runalyze-warmup" resname="Warmup">
+        <source>Warmup</source>
+        <target state="needs-review-translation">Calentamiento</target>
+      </trans-unit>
+      <trans-unit id="runalyze-cooldown" resname="Cooldown">
+        <source>Cooldown</source>
+        <target state="needs-review-translation">Enfriamiento</target>
+      </trans-unit>
+      <trans-unit id="runalyze-recovery" resname="Recovery">
+        <source>Recovery</source>
+        <target state="needs-review-translation">Recuperación</target>
+      </trans-unit>
+      <trans-unit id="runalyze-unknown" resname="Unknown">
+        <source>Unknown</source>
+        <target state="needs-review-translation">Desconocido</target>
+      </trans-unit>
+      <trans-unit id="runalyze-plot" resname="Plot">
+        <source>Plot</source>
+        <target state="needs-review-translation">Gráfico</target>
+      </trans-unit>
+      <trans-unit id="runalyze-fullscreen-mode" resname="Fullscreen mode">
+        <source>Fullscreen mode</source>
+        <target state="needs-review-translation">Modo de pantalla completa</target>
+      </trans-unit>
+      <trans-unit id="runalyze-save-plot" resname="Save plot">
+        <source>Save plot</source>
+        <target state="needs-review-translation">Guardar gráfico</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-legend" resname="Toggle legend">
+        <source>Toggle legend</source>
+        <target state="needs-review-translation">Mostrar/ocultar leyenda</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-annotations" resname="Toggle annotations">
+        <source>Toggle annotations</source>
+        <target state="needs-review-translation">Mostrar/ocultar anotaciones</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-crosshair" resname="Toggle crosshair">
+        <source>Toggle crosshair</source>
+        <target state="needs-review-translation">Activar/desactivar cursor en cruz</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-selection" resname="Toggle selection">
+        <source>Toggle selection</source>
+        <target state="needs-review-translation">Activar/desactivar selección</target>
+      </trans-unit>
+      <trans-unit id="runalyze-outliers" resname="Outliers">
+        <source>Outliers</source>
+        <target state="needs-review-translation">Valores atípicos</target>
+      </trans-unit>
+      <trans-unit id="runalyze-trend" resname="Trend">
+        <source>Trend</source>
+        <target state="needs-review-translation">Tendencia</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-gps-data-available-can-t-compute-laps" resname="No GPS-data available. Can't compute laps.">
+        <source>No GPS-data available. Can't compute laps.</source>
+        <target>Sin datos de GPS. No se pueden calcular las vueltas.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
