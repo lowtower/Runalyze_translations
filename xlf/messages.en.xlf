@@ -9150,6 +9150,74 @@
         <source>wk</source>
         <target>wk</target>
       </trans-unit>
+      <trans-unit id="runalyze-month" resname="month">
+        <source>month</source>
+        <target>month</target>
+      </trans-unit>
+      <trans-unit id="runalyze-months" resname="months">
+        <source>months</source>
+        <target>months</target>
+      </trans-unit>
+      <trans-unit id="runalyze-rest" resname="Rest">
+        <source>Rest</source>
+        <target>Rest</target>
+      </trans-unit>
+      <trans-unit id="runalyze-warmup" resname="Warmup">
+        <source>Warmup</source>
+        <target>Warmup</target>
+      </trans-unit>
+      <trans-unit id="runalyze-cooldown" resname="Cooldown">
+        <source>Cooldown</source>
+        <target>Cooldown</target>
+      </trans-unit>
+      <trans-unit id="runalyze-recovery" resname="Recovery">
+        <source>Recovery</source>
+        <target>Recovery</target>
+      </trans-unit>
+      <trans-unit id="runalyze-unknown" resname="Unknown">
+        <source>Unknown</source>
+        <target>Unknown</target>
+      </trans-unit>
+      <trans-unit id="runalyze-plot" resname="Plot">
+        <source>Plot</source>
+        <target>Plot</target>
+      </trans-unit>
+      <trans-unit id="runalyze-fullscreen-mode" resname="Fullscreen mode">
+        <source>Fullscreen mode</source>
+        <target>Fullscreen mode</target>
+      </trans-unit>
+      <trans-unit id="runalyze-save-plot" resname="Save plot">
+        <source>Save plot</source>
+        <target>Save plot</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-legend" resname="Toggle legend">
+        <source>Toggle legend</source>
+        <target>Toggle legend</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-annotations" resname="Toggle annotations">
+        <source>Toggle annotations</source>
+        <target>Toggle annotations</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-crosshair" resname="Toggle crosshair">
+        <source>Toggle crosshair</source>
+        <target>Toggle crosshair</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-selection" resname="Toggle selection">
+        <source>Toggle selection</source>
+        <target>Toggle selection</target>
+      </trans-unit>
+      <trans-unit id="runalyze-outliers" resname="Outliers">
+        <source>Outliers</source>
+        <target>Outliers</target>
+      </trans-unit>
+      <trans-unit id="runalyze-trend" resname="Trend">
+        <source>Trend</source>
+        <target>Trend</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-gps-data-available-can-t-compute-laps" resname="No GPS-data available. Can't compute laps.">
+        <source>No GPS-data available. Can't compute laps.</source>
+        <target>No GPS-data available. Can't compute laps.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

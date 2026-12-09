@@ -9150,6 +9150,74 @@
         <source>wk</source>
         <target>setm.</target>
       </trans-unit>
+      <trans-unit id="runalyze-month" resname="month">
+        <source>month</source>
+        <target state="needs-review-translation">mes</target>
+      </trans-unit>
+      <trans-unit id="runalyze-months" resname="months">
+        <source>months</source>
+        <target state="needs-review-translation">mesos</target>
+      </trans-unit>
+      <trans-unit id="runalyze-rest" resname="Rest">
+        <source>Rest</source>
+        <target state="needs-review-translation">Descans</target>
+      </trans-unit>
+      <trans-unit id="runalyze-warmup" resname="Warmup">
+        <source>Warmup</source>
+        <target state="needs-review-translation">Escalfament</target>
+      </trans-unit>
+      <trans-unit id="runalyze-cooldown" resname="Cooldown">
+        <source>Cooldown</source>
+        <target state="needs-review-translation">Refredament</target>
+      </trans-unit>
+      <trans-unit id="runalyze-recovery" resname="Recovery">
+        <source>Recovery</source>
+        <target state="needs-review-translation">Recuperació</target>
+      </trans-unit>
+      <trans-unit id="runalyze-unknown" resname="Unknown">
+        <source>Unknown</source>
+        <target state="needs-review-translation">Desconegut</target>
+      </trans-unit>
+      <trans-unit id="runalyze-plot" resname="Plot">
+        <source>Plot</source>
+        <target state="needs-review-translation">Diagrama</target>
+      </trans-unit>
+      <trans-unit id="runalyze-fullscreen-mode" resname="Fullscreen mode">
+        <source>Fullscreen mode</source>
+        <target state="needs-review-translation">Mode de pantalla completa</target>
+      </trans-unit>
+      <trans-unit id="runalyze-save-plot" resname="Save plot">
+        <source>Save plot</source>
+        <target state="needs-review-translation">Desa el diagrama</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-legend" resname="Toggle legend">
+        <source>Toggle legend</source>
+        <target state="needs-review-translation">Mostra/amaga la llegenda</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-annotations" resname="Toggle annotations">
+        <source>Toggle annotations</source>
+        <target state="needs-review-translation">Mostra/amaga les anotacions</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-crosshair" resname="Toggle crosshair">
+        <source>Toggle crosshair</source>
+        <target state="needs-review-translation">Activa/desactiva el cursor en creu</target>
+      </trans-unit>
+      <trans-unit id="runalyze-toggle-selection" resname="Toggle selection">
+        <source>Toggle selection</source>
+        <target state="needs-review-translation">Activa/desactiva la selecció</target>
+      </trans-unit>
+      <trans-unit id="runalyze-outliers" resname="Outliers">
+        <source>Outliers</source>
+        <target state="needs-review-translation">Valors atípics</target>
+      </trans-unit>
+      <trans-unit id="runalyze-trend" resname="Trend">
+        <source>Trend</source>
+        <target state="needs-review-translation">Tendència</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-gps-data-available-can-t-compute-laps" resname="No GPS-data available. Can't compute laps.">
+        <source>No GPS-data available. Can't compute laps.</source>
+        <target>No hi ha dades de GPS disponibles. El temps parcials no es poden calcular.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
