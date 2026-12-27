@@ -10278,6 +10278,18 @@
         <source>First month of the season</source>
         <target>First month of the season</target>
       </trans-unit>
+      <trans-unit id="runalyze-eddington-chart" resname="The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.">
+        <source>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</source>
+        <target>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-days-reached" resname="Days reached">
+        <source>Days reached</source>
+        <target>Days reached</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-days-needed" resname="Days needed">
+        <source>Days needed</source>
+        <target>Days needed</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

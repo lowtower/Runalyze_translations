@@ -10264,6 +10264,18 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>First month of the season</source>
         <target>Erster Monat der Saison</target>
       </trans-unit>
+      <trans-unit id="runalyze-eddington-chart" resname="The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.">
+        <source>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</source>
+        <target>Die Kurve zeigt, an wie vielen Tagen du die jeweilige Distanz mindestens geschafft hast. Bei deiner Eddingtonzahl schneidet sie die Linie der nötigen Tage.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-days-reached" resname="Days reached">
+        <source>Days reached</source>
+        <target>Erreichte Tage</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-days-needed" resname="Days needed">
+        <source>Days needed</source>
+        <target>Nötige Tage</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
