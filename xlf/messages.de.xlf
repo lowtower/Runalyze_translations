@@ -10212,6 +10212,38 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</source>
         <target>TCX-Dateien brauchen aufgezeichnete Zeiten, GPX-Dateien eine aufgezeichnete Strecke. Die Datei activities.csv führt alle Aktivitäten auf.</target>
       </trans-unit>
+      <trans-unit id="runalyze-slower-than" resname="slower than">
+        <source>slower than</source>
+        <target>langsamer als</target>
+      </trans-unit>
+      <trans-unit id="runalyze-own-pace-zones-hint" resname="You can create your own pace zones in the settings of the sport.">
+        <source>You can create your own pace zones in the settings of the sport.</source>
+        <target>In den Einstellungen der Sportart kannst du eigene Tempozonen anlegen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-add-pace-zone" resname="Add pace zone">
+        <source>Add pace zone</source>
+        <target>Tempozone hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pace-zone-range" resname="A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.">
+        <source>A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.</source>
+        <target>Eine Zone beginnt bei ihrem Tempo und endet bei der nächstschnelleren Zone. Ohne eigene Zonen verwendet die Aktivitätsansicht feste Schritte.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-save-speed-unit-first" resname="Save a new speed unit before you change the zones.">
+        <source>Save a new speed unit before you change the zones.</source>
+        <target>Speichere eine neue Geschwindigkeitseinheit, bevor du die Zonen änderst.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pace-zones-different" resname="Each pace zone needs a different pace.">
+        <source>Each pace zone needs a different pace.</source>
+        <target>Jede Tempozone braucht ein anderes Tempo.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enter-a-pace" resname="Please enter a pace such as 4:30.">
+        <source>Please enter a pace such as 4:30.</source>
+        <target>Bitte gib ein Tempo wie 4:30 ein.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enter-a-speed" resname="Please enter a speed such as 12.5.">
+        <source>Please enter a speed such as 12.5.</source>
+        <target>Bitte gib eine Geschwindigkeit wie 12,5 ein.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
