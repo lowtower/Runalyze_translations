@@ -10192,6 +10192,26 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Your equipment "%name%" has reached its maximal distance or duration.</source>
         <target>Deine Ausrüstung "%name%" hat ihre maximale Distanz oder Dauer erreicht.</target>
       </trans-unit>
+      <trans-unit id="runalyze-all-activities" resname="All activities">
+        <source>All activities</source>
+        <target>Alle Aktivitäten</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-activities-as-tcx-files" resname="All activities as TCX files (*.zip)">
+        <source>All activities as TCX files (*.zip)</source>
+        <target>Alle Aktivitäten als TCX-Dateien (*.zip)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-activities-as-gpx-files" resname="All activities as GPX files (*.zip)">
+        <source>All activities as GPX files (*.zip)</source>
+        <target>Alle Aktivitäten als GPX-Dateien (*.zip)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-one-tcx-or-gpx-file-for-each-activity" resname="One TCX or GPX file for each activity with recorded data, for other programs.">
+        <source>One TCX or GPX file for each activity with recorded data, for other programs.</source>
+        <target>Je eine TCX- oder GPX-Datei für jede Aktivität mit aufgezeichneten Daten, für andere Programme.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-tcx-files-require-recorded-times" resname="TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.">
+        <source>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</source>
+        <target>TCX-Dateien brauchen aufgezeichnete Zeiten, GPX-Dateien eine aufgezeichnete Strecke. Die Datei activities.csv führt alle Aktivitäten auf.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

@@ -10206,6 +10206,26 @@
         <source>Your equipment "%name%" has reached its maximal distance or duration.</source>
         <target>Your equipment "%name%" has reached its maximal distance or duration.</target>
       </trans-unit>
+      <trans-unit id="runalyze-all-activities" resname="All activities">
+        <source>All activities</source>
+        <target>All activities</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-activities-as-tcx-files" resname="All activities as TCX files (*.zip)">
+        <source>All activities as TCX files (*.zip)</source>
+        <target>All activities as TCX files (*.zip)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-activities-as-gpx-files" resname="All activities as GPX files (*.zip)">
+        <source>All activities as GPX files (*.zip)</source>
+        <target>All activities as GPX files (*.zip)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-one-tcx-or-gpx-file-for-each-activity" resname="One TCX or GPX file for each activity with recorded data, for other programs.">
+        <source>One TCX or GPX file for each activity with recorded data, for other programs.</source>
+        <target>One TCX or GPX file for each activity with recorded data, for other programs.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-tcx-files-require-recorded-times" resname="TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.">
+        <source>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</source>
+        <target>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
