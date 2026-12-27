@@ -7206,11 +7206,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="43e57e3f3f5800b106abf4cca5768dce5f001500" resname="Performance Condition">
         <source>Performance Condition</source>
-        <target>Performance Condition</target>
+        <target>Leistungszustand</target>
       </trans-unit>
       <trans-unit id="316047c6d1d3c49069bbbd100fa00f784ba5e6fc" resname="Performance condition">
         <source>Performance condition</source>
-        <target>Performance condition</target>
+        <target>Leistungszustand</target>
       </trans-unit>
       <trans-unit id="c1aa18c383fc3e85f09b9a190c590bb89b31e4ca" resname="Personal best">
         <source>Personal best</source>
@@ -9203,6 +9203,990 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="runalyze-no-gps-data-available-can-t-compute-laps" resname="No GPS-data available. Can't compute laps.">
         <source>No GPS-data available. Can't compute laps.</source>
         <target>Keine GPS-Daten verfügbar. Die Zwischenzeiten können nicht berechnet werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-database-update" resname="Database update">
+        <source>Database update</source>
+        <target>Datenbank-Update</target>
+      </trans-unit>
+      <trans-unit id="runalyze-database-updates-via-the-web-interface-are-disabled" resname="Database updates via the web interface are disabled.">
+        <source>Database updates via the web interface are disabled.</source>
+        <target>Datenbank-Updates über die Weboberfläche sind deaktiviert.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-a-database-update-is-already-running" resname="A database update is already running.">
+        <source>A database update is already running.</source>
+        <target>Ein Datenbank-Update läuft bereits.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-back-to-system" resname="Back to system">
+        <source>Back to system</source>
+        <target>Zurück zum Systembereich</target>
+      </trans-unit>
+      <trans-unit id="runalyze-switch-to-this-account" resname="Switch to this account">
+        <source>Switch to this account</source>
+        <target>Zu diesem Konto wechseln</target>
+      </trans-unit>
+      <trans-unit id="runalyze-suspend-account" resname="Suspend account">
+        <source>Suspend account</source>
+        <target>Konto sperren</target>
+      </trans-unit>
+      <trans-unit id="runalyze-restore-access" resname="Restore access">
+        <source>Restore access</source>
+        <target>Zugriff wiederherstellen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-suspended" resname="Suspended">
+        <source>Suspended</source>
+        <target>Gesperrt</target>
+      </trans-unit>
+      <trans-unit id="runalyze-restored" resname="Restored">
+        <source>Restored</source>
+        <target>Wiederhergestellt</target>
+      </trans-unit>
+      <trans-unit id="runalyze-switched-to-the-account" resname="Switched to the account">
+        <source>Switched to the account</source>
+        <target>Zum Konto gewechselt</target>
+      </trans-unit>
+      <trans-unit id="runalyze-left-the-account" resname="Left the account">
+        <source>Left the account</source>
+        <target>Konto verlassen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-two-factor-authentication-is-not-enabled" resname="Two-factor authentication is not enabled.">
+        <source>Two-factor authentication is not enabled.</source>
+        <target>Die Zwei-Faktor-Anmeldung ist nicht eingeschaltet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enabled-since" resname="Enabled since">
+        <source>Enabled since</source>
+        <target>Eingeschaltet seit</target>
+      </trans-unit>
+      <trans-unit id="runalyze-remaining-recovery-codes" resname="Remaining recovery codes">
+        <source>Remaining recovery codes</source>
+        <target>Verbleibende Wiederherstellungscodes</target>
+      </trans-unit>
+      <trans-unit id="runalyze-disable-two-factor-authentication-for-username-the-account-can-then-log-in-with" resname="Disable two-factor authentication for %username%? The account can then log in with the password alone.">
+        <source>Disable two-factor authentication for %username%? The account can then log in with the password alone.</source>
+        <target>Zwei-Faktor-Anmeldung für %username% abschalten? Das Konto kann sich dann allein mit dem Passwort anmelden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-two-factor-authentication-could-not-be-disabled" resname="Two-factor authentication could not be disabled.">
+        <source>Two-factor authentication could not be disabled.</source>
+        <target>Die Zwei-Faktor-Anmeldung konnte nicht abgeschaltet werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-two-factor-authentication-disabled" resname="Two-factor authentication disabled">
+        <source>Two-factor authentication disabled</source>
+        <target>Zwei-Faktor-Anmeldung abgeschaltet</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-account-has-no-api-tokens" resname="The account has no API tokens.">
+        <source>The account has no API tokens.</source>
+        <target>Das Konto hat keine API-Tokens.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-revoke-api-token-name" resname="Revoke API token %name%">
+        <source>Revoke API token %name%</source>
+        <target>API-Token %name% widerrufen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-api-token-could-not-be-revoked" resname="The API token could not be revoked.">
+        <source>The API token could not be revoked.</source>
+        <target>Das API-Token konnte nicht widerrufen werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-api-token-revoked" resname="API token revoked">
+        <source>API token revoked</source>
+        <target>API-Token widerrufen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-revoke-the-administrator-rights-of-username-the-account-is-logged-out-and-keeps" resname="Revoke the administrator rights of %username%? The account is logged out and keeps its data.">
+        <source>Revoke the administrator rights of %username%? The account is logged out and keeps its data.</source>
+        <target>Administratorrechte von %username% entziehen? Das Konto wird abgemeldet und behält seine Daten.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-revoke-administrator-rights" resname="Revoke administrator rights">
+        <source>Revoke administrator rights</source>
+        <target>Administratorrechte entziehen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-grant-administrator-rights-to-username-administrators-can-see-and-change-all-acc" resname="Grant administrator rights to %username%? Administrators can see and change all accounts.">
+        <source>Grant administrator rights to %username%? Administrators can see and change all accounts.</source>
+        <target>Administratorrechte an %username% vergeben? Administratoren können alle Konten sehen und ändern.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-grant-administrator-rights" resname="Grant administrator rights">
+        <source>Grant administrator rights</source>
+        <target>Administratorrechte vergeben</target>
+      </trans-unit>
+      <trans-unit id="runalyze-administrator-rights-granted" resname="Administrator rights granted.">
+        <source>Administrator rights granted.</source>
+        <target>Administratorrechte vergeben.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-administrator-rights-revoked" resname="Administrator rights revoked.">
+        <source>Administrator rights revoked.</source>
+        <target>Administratorrechte entzogen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-role-could-not-be-changed" resname="The role could not be changed.">
+        <source>The role could not be changed.</source>
+        <target>Die Rolle konnte nicht geändert werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-administrator-rights-granted-2" resname="Administrator rights granted">
+        <source>Administrator rights granted</source>
+        <target>Administratorrechte vergeben</target>
+      </trans-unit>
+      <trans-unit id="runalyze-administrator-rights-revoked-2" resname="Administrator rights revoked">
+        <source>Administrator rights revoked</source>
+        <target>Administratorrechte entzogen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-failed-jobs-cannot-be-read" resname="The failed jobs cannot be read.">
+        <source>The failed jobs cannot be read.</source>
+        <target>Die fehlgeschlagenen Jobs können nicht gelesen werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-there-are-no-failed-jobs" resname="There are no failed jobs.">
+        <source>There are no failed jobs.</source>
+        <target>Es gibt keine fehlgeschlagenen Jobs.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-a-retried-job-goes-back-to-its-queue-and-is-handled-by-the-next-worker-fix-the-c" resname="A retried job goes back to its queue and is handled by the next worker. Fix the cause of the error first.">
+        <source>A retried job goes back to its queue and is handled by the next worker. Fix the cause of the error first.</source>
+        <target>Ein erneut gestarteter Job kommt zurück in seine Warteschlange und wird vom nächsten Worker bearbeitet. Behebe zuerst die Fehlerursache.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-only-limit-jobs-are-shown" resname="Only %limit% jobs are shown.">
+        <source>Only %limit% jobs are shown.</source>
+        <target>Es werden nur %limit% Jobs angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-job" resname="Job">
+        <source>Job</source>
+        <target>Job</target>
+      </trans-unit>
+      <trans-unit id="runalyze-queue" resname="Queue">
+        <source>Queue</source>
+        <target>Warteschlange</target>
+      </trans-unit>
+      <trans-unit id="runalyze-account" resname="Account">
+        <source>Account</source>
+        <target>Konto</target>
+      </trans-unit>
+      <trans-unit id="runalyze-failed-at" resname="Failed at">
+        <source>Failed at</source>
+        <target>Fehlgeschlagen am</target>
+      </trans-unit>
+      <trans-unit id="runalyze-error" resname="Error">
+        <source>Error</source>
+        <target>Fehler</target>
+      </trans-unit>
+      <trans-unit id="runalyze-unreadable-message" resname="Unreadable message">
+        <source>Unreadable message</source>
+        <target>Nicht lesbare Nachricht</target>
+      </trans-unit>
+      <trans-unit id="runalyze-retry" resname="Retry">
+        <source>Retry</source>
+        <target>Erneut versuchen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-retry-job-id" resname="Retry job %id%">
+        <source>Retry job %id%</source>
+        <target>Job %id% erneut versuchen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-remove-job-id" resname="Remove job %id%">
+        <source>Remove job %id%</source>
+        <target>Job %id% entfernen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-job-has-been-queued-again" resname="The job has been queued again.">
+        <source>The job has been queued again.</source>
+        <target>Der Job wurde wieder eingereiht.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-job-could-not-be-queued-again" resname="The job could not be queued again.">
+        <source>The job could not be queued again.</source>
+        <target>Der Job konnte nicht wieder eingereiht werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-job-has-been-removed" resname="The job has been removed.">
+        <source>The job has been removed.</source>
+        <target>Der Job wurde entfernt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-job-is-no-longer-in-the-list" resname="The job is no longer in the list.">
+        <source>The job is no longer in the list.</source>
+        <target>Der Job ist nicht mehr in der Liste.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-runalyze-test-mail" resname="RUNALYZE test mail">
+        <source>RUNALYZE test mail</source>
+        <target>RUNALYZE-Testmail</target>
+      </trans-unit>
+      <trans-unit id="runalyze-this-installation-can-send-mails" resname="This installation can send mails.">
+        <source>This installation can send mails.</source>
+        <target>Diese Installation kann E-Mails versenden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-test-mail-to-mail-has-been-sent" resname="The test mail to %mail% has been sent.">
+        <source>The test mail to %mail% has been sent.</source>
+        <target>Die Testmail an %mail% wurde versendet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-test-mail-could-not-be-sent-error" resname="The test mail could not be sent: %error%">
+        <source>The test mail could not be sent: %error%</source>
+        <target>Die Testmail konnte nicht versendet werden: %error%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-database-is-not-up-to-date-create-a-backup-and-run-the-database-update" resname="The database is not up to date. Create a backup and run the database update.">
+        <source>The database is not up to date. Create a backup and run the database update.</source>
+        <target>Die Datenbank ist nicht aktuell. Erstelle eine Sicherung und führe das Datenbank-Update aus.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-web-server-cannot-write-to-all-required-directories-check-that-they-exist-an" resname="The web server cannot write to all required directories. Check that they exist and belong to its user.">
+        <source>The web server cannot write to all required directories. Check that they exist and belong to its user.</source>
+        <target>Der Webserver kann nicht in alle benötigten Verzeichnisse schreiben. Prüfe, ob sie vorhanden sind und seinem Benutzer gehören.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-show-some-general-statistics-above-the-activity-list-private-activities-are-only" resname="Show some general statistics above the activity list. Private activities are only included if they are displayed in the list.">
+        <source>Show some general statistics above the activity list. Private activities are only included if they are displayed in the list.</source>
+        <target>Zeigt allgemeine Statistiken über der Aktivitätenliste. Private Aktivitäten sind nur enthalten, wenn sie in der Liste angezeigt werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-every-host-name-is-accepted-so-links-in-password-mails-can-be-forged-set-symfony" resname="Every host name is accepted, so links in password mails can be forged. Set SYMFONY_TRUSTED_HOSTS to the host name of this installation.">
+        <source>Every host name is accepted, so links in password mails can be forged. Set SYMFONY_TRUSTED_HOSTS to the host name of this installation.</source>
+        <target>Jeder Hostname wird akzeptiert, dadurch lassen sich Links in Passwort-Mails fälschen. Setze SYMFONY_TRUSTED_HOSTS auf den Hostnamen dieser Installation.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pending-database-migrations" resname="Pending database migrations">
+        <source>Pending database migrations</source>
+        <target>Ausstehende Datenbank-Migrationen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-directories-without-write-access" resname="Directories without write access">
+        <source>Directories without write access</source>
+        <target>Verzeichnisse ohne Schreibzugriff</target>
+      </trans-unit>
+      <trans-unit id="runalyze-mail-delivery" resname="Mail delivery">
+        <source>Mail delivery</source>
+        <target>E-Mail-Versand</target>
+      </trans-unit>
+      <trans-unit id="runalyze-send-a-test-mail-to-your-own-address-mail" resname="Send a test mail to your own address %mail%.">
+        <source>Send a test mail to your own address %mail%.</source>
+        <target>Sende eine Testmail an deine eigene Adresse %mail%.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-send-test-mail" resname="Send test mail">
+        <source>Send test mail</source>
+        <target>Testmail senden</target>
+      </trans-unit>
+      <trans-unit id="runalyze-accounts" resname="Accounts">
+        <source>Accounts</source>
+        <target>Konten</target>
+      </trans-unit>
+      <trans-unit id="runalyze-system" resname="System">
+        <source>System</source>
+        <target>System</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pending-activation" resname="Pending activation">
+        <source>Pending activation</source>
+        <target>Aktivierung ausstehend</target>
+      </trans-unit>
+      <trans-unit id="runalyze-active-in-the-last-days-days" resname="Active in the last %days% days">
+        <source>Active in the last %days% days</source>
+        <target>In den letzten %days% Tagen aktiv</target>
+      </trans-unit>
+      <trans-unit id="runalyze-registered-in-the-last-days-days" resname="Registered in the last %days% days">
+        <source>Registered in the last %days% days</source>
+        <target>In den letzten %days% Tagen registriert</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-activation-mail-has-been-sent" resname="The activation mail has been sent.">
+        <source>The activation mail has been sent.</source>
+        <target>Die Aktivierungsmail wurde versendet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-activation-mail-could-not-be-sent-error" resname="The activation mail could not be sent: %error%">
+        <source>The activation mail could not be sent: %error%</source>
+        <target>Die Aktivierungsmail konnte nicht versendet werden: %error%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-account-cannot-be-activated-by-mail" resname="The account cannot be activated by mail.">
+        <source>The account cannot be activated by mail.</source>
+        <target>Das Konto kann nicht per E-Mail aktiviert werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-send-the-activation-link-to-mail-again" resname="Send the activation link to %mail% again?">
+        <source>Send the activation link to %mail% again?</source>
+        <target>Den Aktivierungslink erneut an %mail% senden?</target>
+      </trans-unit>
+      <trans-unit id="runalyze-resend-activation-mail" resname="Resend activation mail">
+        <source>Resend activation mail</source>
+        <target>Aktivierungsmail erneut senden</target>
+      </trans-unit>
+      <trans-unit id="runalyze-activation-mail-resent" resname="Activation mail resent">
+        <source>Activation mail resent</source>
+        <target>Aktivierungsmail erneut gesendet</target>
+      </trans-unit>
+      <trans-unit id="runalyze-back-to-accounts" resname="Back to accounts">
+        <source>Back to accounts</source>
+        <target>Zurück zu den Konten</target>
+      </trans-unit>
+      <trans-unit id="runalyze-email" resname="Email">
+        <source>Email</source>
+        <target>E-Mail</target>
+      </trans-unit>
+      <trans-unit id="runalyze-role" resname="Role">
+        <source>Role</source>
+        <target>Rolle</target>
+      </trans-unit>
+      <trans-unit id="runalyze-registered" resname="Registered">
+        <source>Registered</source>
+        <target>Registriert</target>
+      </trans-unit>
+      <trans-unit id="runalyze-last-access" resname="Last access">
+        <source>Last access</source>
+        <target>Letzter Zugriff</target>
+      </trans-unit>
+      <trans-unit id="runalyze-administration" resname="Administration">
+        <source>Administration</source>
+        <target>Administration</target>
+      </trans-unit>
+      <trans-unit id="runalyze-administrator" resname="Administrator">
+        <source>Administrator</source>
+        <target>Administrator</target>
+      </trans-unit>
+      <trans-unit id="runalyze-user" resname="User">
+        <source>User</source>
+        <target>Benutzer</target>
+      </trans-unit>
+      <trans-unit id="runalyze-username-or-email" resname="Username or email">
+        <source>Username or email</source>
+        <target>Benutzername oder E-Mail</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-roles" resname="All roles">
+        <source>All roles</source>
+        <target>Alle Rollen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-statuses" resname="All statuses">
+        <source>All statuses</source>
+        <target>Alle Status</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-accounts-match-your-search" resname="No accounts match your search.">
+        <source>No accounts match your search.</source>
+        <target>Keine Konten entsprechen deiner Suche.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-previous-page" resname="Previous page">
+        <source>Previous page</source>
+        <target>Vorherige Seite</target>
+      </trans-unit>
+      <trans-unit id="runalyze-next-page" resname="Next page">
+        <source>Next page</source>
+        <target>Nächste Seite</target>
+      </trans-unit>
+      <trans-unit id="runalyze-account-pages" resname="Account pages">
+        <source>Account pages</source>
+        <target>Seiten der Kontenliste</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-username-does-not-match-the-account-has-not-been-deleted" resname="The username does not match. The account has not been deleted.">
+        <source>The username does not match. The account has not been deleted.</source>
+        <target>Der Benutzername stimmt nicht überein. Das Konto wurde nicht gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-account-could-not-be-deleted" resname="The account could not be deleted.">
+        <source>The account could not be deleted.</source>
+        <target>Das Konto konnte nicht gelöscht werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-account-username-has-been-deleted" resname="The account %username% has been deleted.">
+        <source>The account %username% has been deleted.</source>
+        <target>Das Konto %username% wurde gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-account-username-has-been-deleted-but-not-all-of-its-files-remove-the-files" resname='The account %username% has been deleted, but not all of its files. Remove the files starting with "%id%-" from the data directory.'>
+        <source>The account %username% has been deleted, but not all of its files. Remove the files starting with "%id%-" from the data directory.</source>
+        <target>Das Konto %username% wurde gelöscht, aber nicht alle seine Dateien. Entferne die Dateien, die mit „%id%-“ beginnen, aus dem Datenverzeichnis.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enter-the-username-to-confirm" resname="Enter the username to confirm">
+        <source>Enter the username to confirm</source>
+        <target>Zur Bestätigung den Benutzernamen eingeben</target>
+      </trans-unit>
+      <trans-unit id="runalyze-delete-username-with-all-activities-backups-and-other-files-this-cannot-be-undon" resname="Delete %username% with all activities, backups and other files? This cannot be undone.">
+        <source>Delete %username% with all activities, backups and other files? This cannot be undone.</source>
+        <target>%username% mit allen Aktivitäten, Backups und anderen Dateien löschen? Das lässt sich nicht rückgängig machen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-recently-deleted-accounts" resname="Recently deleted accounts">
+        <source>Recently deleted accounts</source>
+        <target>Kürzlich gelöschte Konten</target>
+      </trans-unit>
+      <trans-unit id="runalyze-send-notification" resname="Send notification">
+        <source>Send notification</source>
+        <target>Benachrichtigung senden</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-activated-accounts-that-are-not-suspended-receive-the-notification-in-their" resname="All activated accounts that are not suspended receive the notification in their menu. Accounts registered later do not see it.">
+        <source>All activated accounts that are not suspended receive the notification in their menu. Accounts registered later do not see it.</source>
+        <target>Alle aktivierten, nicht gesperrten Konten erhalten die Benachrichtigung in ihrem Menü. Später registrierte Konten sehen sie nicht.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-link-optional" resname="Link (optional)">
+        <source>Link (optional)</source>
+        <target>Link (optional)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-only-accounts-with-the-language" resname="Only accounts with the language">
+        <source>Only accounts with the language</source>
+        <target>Nur Konten mit der Sprache</target>
+      </trans-unit>
+      <trans-unit id="runalyze-all-languages" resname="All languages">
+        <source>All languages</source>
+        <target>Alle Sprachen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-lifetime-in-days" resname="Lifetime in days">
+        <source>Lifetime in days</source>
+        <target>Laufzeit in Tagen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-sent-notifications" resname="Sent notifications">
+        <source>Sent notifications</source>
+        <target>Gesendete Benachrichtigungen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-notifications-have-been-sent" resname="No notifications have been sent.">
+        <source>No notifications have been sent.</source>
+        <target>Es wurden keine Benachrichtigungen gesendet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-sent" resname="Sent">
+        <source>Sent</source>
+        <target>Gesendet</target>
+      </trans-unit>
+      <trans-unit id="runalyze-expires" resname="Expires">
+        <source>Expires</source>
+        <target>Läuft ab</target>
+      </trans-unit>
+      <trans-unit id="runalyze-read" resname="Read">
+        <source>Read</source>
+        <target>Gelesen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-text-and-the-link-are-too-long-together" resname="The text and the link are too long together.">
+        <source>The text and the link are too long together.</source>
+        <target>Text und Link sind zusammen zu lang.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-notification-has-been-deleted-for-all-accounts" resname="The notification has been deleted for all accounts.">
+        <source>The notification has been deleted for all accounts.</source>
+        <target>Die Benachrichtigung wurde für alle Konten gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-notification-does-not-exist-anymore" resname="The notification does not exist anymore.">
+        <source>The notification does not exist anymore.</source>
+        <target>Die Benachrichtigung existiert nicht mehr.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-same-notification-has-just-been-sent" resname="The same notification has just been sent.">
+        <source>The same notification has just been sent.</source>
+        <target>Dieselbe Benachrichtigung wurde gerade erst gesendet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-notification-has-been-sent-recipients-count" resname="The notification has been sent. Recipients: %count%">
+        <source>The notification has been sent. Recipients: %count%</source>
+        <target>Die Benachrichtigung wurde gesendet. Empfänger: %count%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-there-is-no-account-with-this-language" resname="There is no account with this language.">
+        <source>There is no account with this language.</source>
+        <target>Es gibt kein Konto mit dieser Sprache.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-access-audit" resname="Access audit">
+        <source>Access audit</source>
+        <target>Zugriffsaudit</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-access-events-have-been-recorded" resname="No access events have been recorded.">
+        <source>No access events have been recorded.</source>
+        <target>Es wurden keine Zugriffsereignisse protokolliert.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-action" resname="Action">
+        <source>Action</source>
+        <target>Aktion</target>
+      </trans-unit>
+      <trans-unit id="runalyze-actor" resname="Actor">
+        <source>Actor</source>
+        <target>Ausführender</target>
+      </trans-unit>
+      <trans-unit id="runalyze-application-version" resname="Application version">
+        <source>Application version</source>
+        <target>Anwendungsversion</target>
+      </trans-unit>
+      <trans-unit id="runalyze-public-registration" resname="Public registration">
+        <source>Public registration</source>
+        <target>Öffentliche Registrierung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enabled" resname="Enabled">
+        <source>Enabled</source>
+        <target>Aktiviert</target>
+      </trans-unit>
+      <trans-unit id="runalyze-disabled" resname="Disabled">
+        <source>Disabled</source>
+        <target>Deaktiviert</target>
+      </trans-unit>
+      <trans-unit id="runalyze-database" resname="Database">
+        <source>Database</source>
+        <target>Datenbank</target>
+      </trans-unit>
+      <trans-unit id="runalyze-available" resname="Available">
+        <source>Available</source>
+        <target>Verfügbar</target>
+      </trans-unit>
+      <trans-unit id="runalyze-unavailable" resname="Unavailable">
+        <source>Unavailable</source>
+        <target>Nicht verfügbar</target>
+      </trans-unit>
+      <trans-unit id="runalyze-failed-background-jobs" resname="Failed background jobs">
+        <source>Failed background jobs</source>
+        <target>Fehlgeschlagene Hintergrundjobs</target>
+      </trans-unit>
+      <trans-unit id="runalyze-account-suspended" resname="Account suspended.">
+        <source>Account suspended.</source>
+        <target>Konto gesperrt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-access-restored" resname="Access restored.">
+        <source>Access restored.</source>
+        <target>Zugriff wiederhergestellt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-account-access-state-could-not-be-changed" resname="The account access state could not be changed.">
+        <source>The account access state could not be changed.</source>
+        <target>Der Zugriffsstatus des Kontos konnte nicht geändert werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-suspend-access-for-username" resname="Suspend access for %username%?">
+        <source>Suspend access for %username%?</source>
+        <target>Zugriff für %username% sperren?</target>
+      </trans-unit>
+      <trans-unit id="runalyze-restore-access-for-username" resname="Restore access for %username%?">
+        <source>Restore access for %username%?</source>
+        <target>Zugriff für %username% wiederherstellen?</target>
+      </trans-unit>
+      <trans-unit id="runalyze-you-are-using-runalyze-as-username" resname="You are using RUNALYZE as %username%.">
+        <source>You are using RUNALYZE as %username%.</source>
+        <target>Du verwendest RUNALYZE als %username%.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-confirm-your-password" resname="Confirm your password">
+        <source>Confirm your password</source>
+        <target>Passwort bestätigen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-you-entered-your-password-some-time-ago-please-enter-it-again-to-continue" resname="You entered your password some time ago. Please enter it again to continue.">
+        <source>You entered your password some time ago. Please enter it again to continue.</source>
+        <target>Deine letzte Passworteingabe liegt schon länger zurück. Bitte gib es erneut ein, um fortzufahren.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-confirm" resname="Confirm">
+        <source>Confirm</source>
+        <target>Bestätigen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-back-to-the-dashboard" resname="Back to the dashboard">
+        <source>Back to the dashboard</source>
+        <target>Zurück zum Dashboard</target>
+      </trans-unit>
+      <trans-unit id="runalyze-request-deletion" resname="Request deletion">
+        <source>Request deletion</source>
+        <target>Löschung anfordern</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-link-is-wrong-or-has-expired" resname="The link is wrong or has expired.">
+        <source>The link is wrong or has expired.</source>
+        <target>Der Link ist falsch oder abgelaufen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-some-of-your-files-could-not-be-removed-the-administrator-has-to-remove-them" resname="Some of your files could not be removed. The administrator has to remove them.">
+        <source>Some of your files could not be removed. The administrator has to remove them.</source>
+        <target>Einige deiner Dateien konnten nicht entfernt werden. Der Administrator muss sie entfernen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-link-is-valid-for-24-hours" resname="The link is valid for 24 hours.">
+        <source>The link is valid for 24 hours.</source>
+        <target>Der Link ist 24 Stunden gültig.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-two-factor-authentication" resname="Two-factor authentication">
+        <source>Two-factor authentication</source>
+        <target>Zwei-Faktor-Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-after-enabling-it-you-need-your-password-and-a-code-from-an-authenticator-app-to" resname="After enabling it, you need your password and a code from an authenticator app to log in.">
+        <source>After enabling it, you need your password and a code from an authenticator app to log in.</source>
+        <target>Danach brauchst du zum Anmelden dein Passwort und einen Code aus einer Authenticator-App.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-scan-the-qr-code-with-your-authenticator-app-or-enter-the-key-manually-then-conf" resname="Scan the QR code with your authenticator app or enter the key manually. Then confirm with the code that the app shows.">
+        <source>Scan the QR code with your authenticator app or enter the key manually. Then confirm with the code that the app shows.</source>
+        <target>Scanne den QR-Code mit deiner Authenticator-App oder gib den Schlüssel von Hand ein. Bestätige danach mit dem Code, den die App anzeigt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-qr-code-for-your-authenticator-app" resname="QR code for your authenticator app">
+        <source>QR code for your authenticator app</source>
+        <target>QR-Code für deine Authenticator-App</target>
+      </trans-unit>
+      <trans-unit id="runalyze-key" resname="Key">
+        <source>Key</source>
+        <target>Schlüssel</target>
+      </trans-unit>
+      <trans-unit id="runalyze-code-from-your-app" resname="Code from your app">
+        <source>Code from your app</source>
+        <target>Code aus deiner App</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enable-two-factor-authentication" resname="Enable two-factor authentication">
+        <source>Enable two-factor authentication</source>
+        <target>Zwei-Faktor-Anmeldung aktivieren</target>
+      </trans-unit>
+      <trans-unit id="runalyze-this-code-is-not-valid-please-try-the-current-one" resname="This code is not valid. Please try the current one.">
+        <source>This code is not valid. Please try the current one.</source>
+        <target>Dieser Code ist nicht gültig. Bitte versuche es mit dem aktuellen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-two-factor-authentication-is-enabled" resname="Two-factor authentication is enabled.">
+        <source>Two-factor authentication is enabled.</source>
+        <target>Die Zwei-Faktor-Anmeldung ist aktiv.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-store-these-recovery-codes-in-a-safe-place-they-are-shown-only-once-each-of-them" resname="Store these recovery codes in a safe place. They are shown only once. Each of them replaces a code from your app one time.">
+        <source>Store these recovery codes in a safe place. They are shown only once. Each of them replaces a code from your app one time.</source>
+        <target>Bewahre diese Wiederherstellungscodes sicher auf. Sie werden nur einmal angezeigt. Jeder von ihnen ersetzt einmalig einen Code aus deiner App.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-unused-recovery-codes-count" resname="Unused recovery codes: %count%">
+        <source>Unused recovery codes: %count%</source>
+        <target>Unbenutzte Wiederherstellungscodes: %count%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-new-recovery-codes-replace-all-previous-ones" resname="New recovery codes replace all previous ones.">
+        <source>New recovery codes replace all previous ones.</source>
+        <target>Neue Wiederherstellungscodes ersetzen alle bisherigen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-create-new-recovery-codes" resname="Create new recovery codes">
+        <source>Create new recovery codes</source>
+        <target>Neue Wiederherstellungscodes erzeugen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-without-two-factor-authentication-your-password-is-sufficient-to-log-in" resname="Without two-factor authentication, your password is sufficient to log in.">
+        <source>Without two-factor authentication, your password is sufficient to log in.</source>
+        <target>Ohne Zwei-Faktor-Anmeldung genügt dein Passwort zum Anmelden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-disable-two-factor-authentication" resname="Disable two-factor authentication">
+        <source>Disable two-factor authentication</source>
+        <target>Zwei-Faktor-Anmeldung abschalten</target>
+      </trans-unit>
+      <trans-unit id="runalyze-two-factor-authentication-has-been-disabled" resname="Two-factor authentication has been disabled.">
+        <source>Two-factor authentication has been disabled.</source>
+        <target>Die Zwei-Faktor-Anmeldung wurde abgeschaltet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enter-the-code-from-your-authenticator-app-or-one-of-your-recovery-codes" resname="Enter the code from your authenticator app or one of your recovery codes.">
+        <source>Enter the code from your authenticator app or one of your recovery codes.</source>
+        <target>Gib den Code aus deiner Authenticator-App oder einen deiner Wiederherstellungscodes ein.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-this-code-is-not-valid-or-has-already-been-used" resname="This code is not valid or has already been used.">
+        <source>This code is not valid or has already been used.</source>
+        <target>Dieser Code ist nicht gültig oder wurde bereits verwendet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-cancel-login" resname="Cancel login">
+        <source>Cancel login</source>
+        <target>Anmeldung abbrechen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-upload-scripts-can-then-no-longer-use-your-password-they-need-an-api-token" resname="Upload scripts can then no longer use your password. They need an API token.">
+        <source>Upload scripts can then no longer use your password. They need an API token.</source>
+        <target>Upload-Skripte können dann nicht mehr dein Passwort verwenden. Sie brauchen ein API-Token.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-api-tokens" resname="API tokens">
+        <source>API tokens</source>
+        <target>API-Tokens</target>
+      </trans-unit>
+      <trans-unit id="runalyze-upload-scripts-can-use-an-api-token-instead-of-your-password-a-token-only-gives" resname="Upload scripts can use an API token instead of your password. A token only gives access to the API and can be revoked at any time.">
+        <source>Upload scripts can use an API token instead of your password. A token only gives access to the API and can be revoked at any time.</source>
+        <target>Upload-Skripte können statt deines Passworts ein API-Token verwenden. Ein Token gilt nur für die API und kann jederzeit widerrufen werden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-copy-the-new-token-now-it-is-shown-only-once" resname="Copy the new token now. It is shown only once.">
+        <source>Copy the new token now. It is shown only once.</source>
+        <target>Kopiere das neue Token jetzt. Es wird nur einmal angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-name-e-g-of-the-script" resname="Name, e.g. of the script">
+        <source>Name, e.g. of the script</source>
+        <target>Name, z. B. des Skripts</target>
+      </trans-unit>
+      <trans-unit id="runalyze-created" resname="Created">
+        <source>Created</source>
+        <target>Erstellt</target>
+      </trans-unit>
+      <trans-unit id="runalyze-last-used" resname="Last used">
+        <source>Last used</source>
+        <target>Zuletzt verwendet</target>
+      </trans-unit>
+      <trans-unit id="runalyze-revoke" resname="Revoke">
+        <source>Revoke</source>
+        <target>Widerrufen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-create-api-token" resname="Create API token">
+        <source>Create API token</source>
+        <target>API-Token erstellen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-api-token-has-been-revoked" resname="The API token has been revoked.">
+        <source>The API token has been revoked.</source>
+        <target>Das API-Token wurde widerrufen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-nothing-has-been-imported-or-deleted" resname="Nothing has been imported or deleted.">
+        <source>Nothing has been imported or deleted.</source>
+        <target>Es wurde nichts importiert oder gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-base" resname="Base">
+        <source>Base</source>
+        <target>Basis</target>
+      </trans-unit>
+      <trans-unit id="runalyze-anaerobic" resname="Anaerobic">
+        <source>Anaerobic</source>
+        <target>Anaerob</target>
+      </trans-unit>
+      <trans-unit id="runalyze-very-weak" resname="Very weak">
+        <source>Very weak</source>
+        <target>Sehr schwach</target>
+      </trans-unit>
+      <trans-unit id="runalyze-weak" resname="Weak">
+        <source>Weak</source>
+        <target>Schwach</target>
+      </trans-unit>
+      <trans-unit id="runalyze-strong" resname="Strong">
+        <source>Strong</source>
+        <target>Stark</target>
+      </trans-unit>
+      <trans-unit id="runalyze-very-strong" resname="Very strong">
+        <source>Very strong</source>
+        <target>Sehr stark</target>
+      </trans-unit>
+      <trans-unit id="runalyze-moderate" resname="Moderate">
+        <source>Moderate</source>
+        <target>Moderat</target>
+      </trans-unit>
+      <trans-unit id="runalyze-find-route-name" resname="Find route name">
+        <source>Find route name</source>
+        <target>Streckennamen ermitteln</target>
+      </trans-unit>
+      <trans-unit id="runalyze-this-value-has-been-estimated" resname="This value has been estimated.">
+        <source>This value has been estimated.</source>
+        <target>Dieser Wert wurde geschätzt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-searching-for-the-route-name" resname="Searching for the route name">
+        <source>Searching for the route name</source>
+        <target>Streckenname wird gesucht</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-route-name-has-been-filled-in-it-is-saved-together-with-the-form" resname="The route name has been filled in. It is saved together with the form.">
+        <source>The route name has been filled in. It is saved together with the form.</source>
+        <target>Der Streckenname wurde eingetragen. Er wird zusammen mit dem Formular gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-no-route-name-has-been-found" resname="No route name has been found.">
+        <source>No route name has been found.</source>
+        <target>Es wurde kein Streckenname gefunden.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-route-name-could-not-be-retrieved-please-try-again-later" resname="The route name could not be retrieved. Please try again later.">
+        <source>The route name could not be retrieved. Please try again later.</source>
+        <target>Der Streckenname konnte nicht abgerufen werden. Bitte versuche es später erneut.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-d-deleted-d-updated-d-inserted" resname="%d deleted, %d updated, %d inserted">
+        <source>%d deleted, %d updated, %d inserted</source>
+        <target>%d gelöscht, %d aktualisiert, %d eingefügt</target>
+      </trans-unit>
+      <trans-unit id="runalyze-alternative-sports" resname="Alternative sports">
+        <source>Alternative sports</source>
+        <target>Alternativsportarten</target>
+      </trans-unit>
+      <trans-unit id="runalyze-calculate-experimental-values-as-shape-and-fatigue-based-on-trimp-marathon-shape" resname="Calculate experimental values as shape and fatigue based on TRIMP, marathon shape and your VO2max shape.">
+        <source>Calculate experimental values as shape and fatigue based on TRIMP, marathon shape and your VO2max shape.</source>
+        <target>Berechnet experimentelle Werte wie Form und Ermüdung anhand von TRIMP, Marathonform und deiner VO2max-Form.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-create-the-first-administrator" resname="Create the first administrator">
+        <source>Create the first administrator</source>
+        <target>Ersten Administrator anlegen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-detect-pauses-distance-not-increasing-when-importing-tcx-files" resname="Detect pauses (distance not increasing) when importing TCX files">
+        <source>Detect pauses (distance not increasing) when importing TCX files</source>
+        <target>Pausen beim Import von TCX-Dateien erkennen (Distanz bleibt gleich)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-effective-vo2max-icon" resname="Effective VO2max icon">
+        <source>Effective VO2max icon</source>
+        <target>Symbol für den effektiven VO2max</target>
+      </trans-unit>
+      <trans-unit id="runalyze-if-the-account-exists-and-a-new-link-can-be-issued-a-password-recovery-email-wil" resname="If the account exists and a new link can be issued, a password recovery email will be sent. The link is valid for 24 hours.">
+        <source>If the account exists and a new link can be issued, a password recovery email will be sent. The link is valid for 24 hours.</source>
+        <target>Falls das Konto existiert und ein neuer Link ausgestellt werden kann, wird eine E-Mail zum Zurücksetzen des Passworts verschickt. Der Link ist 24 Stunden gültig.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-install-runalyze" resname="Install Runalyze">
+        <source>Install Runalyze</source>
+        <target>Runalyze installieren</target>
+      </trans-unit>
+      <trans-unit id="runalyze-normal" resname="Normal">
+        <source>Normal</source>
+        <target>Normal</target>
+      </trans-unit>
+      <trans-unit id="runalyze-note-season-means-the-current-season-in-the-german-kmspiel" resname='Note: Season means the current season in the german "kmspiel"'>
+        <source>Note: Season means the current season in the german "kmspiel"</source>
+        <target>Hinweis: Saison bezieht sich auf die aktuelle Saison im deutschen "kmspiel"</target>
+      </trans-unit>
+      <trans-unit id="runalyze-nothing-changed" resname="Nothing changed.">
+        <source>Nothing changed.</source>
+        <target>Es wurde nichts geändert.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-runalyze-version-runalyzeversionfile-of-your-backup-file-does-not-match-current" resname="RUNALYZE version %runalyzeVersionFile% of your backup file does not match current version v%runalyzeVersion%.">
+        <source>RUNALYZE version %runalyzeVersionFile% of your backup file does not match current version v%runalyzeVersion%.</source>
+        <target>Die RUNALYZE-Version %runalyzeVersionFile% deiner Backup-Datei stimmt nicht mit der aktuellen Version v%runalyzeVersion% überein.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-reumann-witkam" resname="Reumann-Witkam">
+        <source>Reumann-Witkam</source>
+        <target>Reumann-Witkam</target>
+      </trans-unit>
+      <trans-unit id="runalyze-runalyze-is-ready-sign-in-with-your-administrator-account" resname="Runalyze is ready. Sign in with your administrator account.">
+        <source>Runalyze is ready. Sign in with your administrator account.</source>
+        <target>Runalyze ist bereit. Melde dich mit deinem Administratorkonto an.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-sign-in" resname="Sign in">
+        <source>Sign in</source>
+        <target>Anmelden</target>
+      </trans-unit>
+      <trans-unit id="runalyze-sprint" resname="Sprint">
+        <source>Sprint</source>
+        <target>Sprint</target>
+      </trans-unit>
+      <trans-unit id="runalyze-tempo" resname="Tempo">
+        <source>Tempo</source>
+        <target>Tempo</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-original-elevation-data-is-based-on-a-barometric-measurement" resname="The original elevation data is based on a barometric measurement.">
+        <source>The original elevation data is based on a barometric measurement.</source>
+        <target>Die ursprünglichen Höhendaten beruhen auf einer barometrischen Messung.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-there-was-a-problem-with-activity-d-error-message-s" resname="There was a problem with activity %d. Error message: %s">
+        <source>There was a problem with activity %d. Error message: %s</source>
+        <target>Es gab ein Problem mit der Aktivität %d. Fehlermeldung: %s</target>
+      </trans-unit>
+      <trans-unit id="runalyze-this-value-will-be-calculated-automatically-from-duration-and-average-heart-rate" resname="This value will be calculated automatically from duration and average heart rate, or from duration and sport settings if heart rate, gender, year of birth or weight are unknown. If activated in your configuration, it is updated when you change the duration, the average heart rate or the type of sport.">
+        <source>This value will be calculated automatically from duration and average heart rate, or from duration and sport settings if heart rate, gender, year of birth or weight are unknown. If activated in your configuration, it is updated when you change the duration, the average heart rate or the type of sport.</source>
+        <target>Dieser Wert wird automatisch aus Dauer und durchschnittlicher Herzfrequenz berechnet oder aus Dauer und Einstellungen der Sportart, wenn Herzfrequenz, Geschlecht, Geburtsjahr oder Gewicht unbekannt sind. Wenn es in deiner Konfiguration aktiviert ist, wird er bei einer Änderung der Dauer, der durchschnittlichen Herzfrequenz oder der Sportart aktualisiert.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-used-for-age-grading-and-to-estimate-calories-from-the-heart-rate" resname="Used for age grading and to estimate calories from the heart rate.">
+        <source>Used for age grading and to estimate calories from the heart rate.</source>
+        <target>Wird für die Altersklassen-Leistung und die Schätzung der Kalorien aus der Herzfrequenz verwendet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-you-need-to-create-a-sport-before-you-can-add-an-activity" resname="You need to create a sport before you can add an activity.">
+        <source>You need to create a sport before you can add an activity.</source>
+        <target>Du musst eine Sportart anlegen, bevor du eine Aktivität hinzufügen kannst.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-and" resname="and">
+        <source>and</source>
+        <target>und</target>
+      </trans-unit>
+      <trans-unit id="runalyze-total-ascent" resname="Total ascent">
+        <source>Total ascent</source>
+        <target>Gesamtanstieg</target>
+      </trans-unit>
+      <trans-unit id="runalyze-total-descent" resname="Total descent">
+        <source>Total descent</source>
+        <target>Gesamtabstieg</target>
+      </trans-unit>
+      <trans-unit id="runalyze-new-lactate-threshold-bpm-pace" resname="New lactate threshold (bpm | pace)">
+        <source>New lactate threshold (bpm | pace)</source>
+        <target>Neue Laktatschwelle (bpm | Pace)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-performance-condition-start" resname="Performance condition (start)">
+        <source>Performance condition (start)</source>
+        <target>Leistungszustand (Start)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-performance-condition-end" resname="Performance condition (end)">
+        <source>Performance condition (end)</source>
+        <target>Leistungszustand (Ende)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-recorded-with" resname="Recorded with">
+        <source>Recorded with</source>
+        <target>Aufgezeichnet mit</target>
+      </trans-unit>
+      <trans-unit id="runalyze-recording-details" resname="Recording details">
+        <source>Recording details</source>
+        <target>Details zur Aufzeichnung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-avg-max-respiration-rate" resname="Avg / max respiration rate">
+        <source>Avg / max respiration rate</source>
+        <target>Ø / max. Atemfrequenz</target>
+      </trans-unit>
+      <trans-unit id="runalyze-perceived-effort" resname="Perceived effort">
+        <source>Perceived effort</source>
+        <target>Anstrengung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-feeling" resname="Feeling">
+        <source>Feeling</source>
+        <target>Gefühl</target>
+      </trans-unit>
+      <trans-unit id="runalyze-training-load" resname="Training load">
+        <source>Training load</source>
+        <target>Trainingsbelastung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-running-time" resname="Running time">
+        <source>Running time</source>
+        <target>Laufzeit</target>
+      </trans-unit>
+      <trans-unit id="runalyze-walking-time" resname="Walking time">
+        <source>Walking time</source>
+        <target>Gehzeit</target>
+      </trans-unit>
+      <trans-unit id="runalyze-idle-time" resname="Idle time">
+        <source>Idle time</source>
+        <target>Zeit ohne Bewegung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-sweat-loss" resname="Sweat loss">
+        <source>Sweat loss</source>
+        <target>Schweißverlust</target>
+      </trans-unit>
+      <trans-unit id="runalyze-respiration-rate" resname="Respiration rate">
+        <source>Respiration rate</source>
+        <target>Atemfrequenz</target>
+      </trans-unit>
+      <trans-unit id="runalyze-heart-rate-active" resname="Heart rate active">
+        <source>Heart rate active</source>
+        <target>Herzfrequenz aktiv</target>
+      </trans-unit>
+      <trans-unit id="runalyze-hr-act" resname="HR act.">
+        <source>HR act.</source>
+        <target>HF akt.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-respiration-rate-is-the-number-of-breaths-per-minute-brpm-one-breath-consist" resname="The respiration rate is the number of breaths per minute (brpm). One breath consists of breathing in and breathing out.">
+        <source>The respiration rate is the number of breaths per minute (brpm). One breath consists of breathing in and breathing out.</source>
+        <target>Die Atemfrequenz ist die Anzahl der Atemzüge pro Minute (brpm). Ein Atemzug besteht aus Ein- und Ausatmen.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-training-load-is-a-number-that-shows-how-much-the-activity-strains-the-body" resname="The training load is a number that shows how much the activity strains the body.">
+        <source>The training load is a number that shows how much the activity strains the body.</source>
+        <target>Die Trainingsbelastung ist ein Zahlenwert, der angibt, wie stark die Aktivität den Körper belastet.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-benefit-of-the-activity-for-the-training" resname="Benefit of the activity for the training.">
+        <source>Benefit of the activity for the training.</source>
+        <target>Nutzen der Aktivität für das Training.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-climb-score-rates-the-climbs-of-the-activity-from-0-0-to-10-0" resname="The climb score rates the climbs of the activity from 0.0 to 10.0.">
+        <source>The climb score rates the climbs of the activity from 0.0 to 10.0.</source>
+        <target>Der Climb Score bewertet die Anstiege der Aktivität mit 0,0 bis 10,0.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-if-you-remove-a-sport-here-that-is-also-assigned-to-a-piece-of-equipment-please" resname="If you remove a sport here that is also assigned to a piece of equipment, please remove it there as well.">
+        <source>If you remove a sport here that is also assigned to a piece of equipment, please remove it there as well.</source>
+        <target>Wenn du hier eine Sportart entfernst, die auch einer einzelnen Ausrüstung zugeordnet ist, entferne sie bitte auch dort.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-bulk-import-only-assigns-equipment-that-was-in-use-at-the-date-of-the-activi" resname="The bulk import only assigns equipment that was in use at the date of the activity.">
+        <source>The bulk import only assigns equipment that was in use at the date of the activity.</source>
+        <target>Der Bulk-Import ordnet nur Ausrüstung zu, die am Tag der Aktivität in Gebrauch war.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-the-bulk-import-assigns-this-equipment-to-activities-of-the-sports-selected-here" resname="The bulk import assigns this equipment to activities of the sports selected here. Only sports of the category are available. Without a sport, the bulk import ignores the equipment.">
+        <source>The bulk import assigns this equipment to activities of the sports selected here. Only sports of the category are available. Without a sport, the bulk import ignores the equipment.</source>
+        <target>Der Bulk-Import ordnet diese Ausrüstung den Aktivitäten der hier gewählten Sportarten zu. Es stehen nur Sportarten der Kategorie zur Auswahl. Ohne Sportart ignoriert der Bulk-Import die Ausrüstung.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-setup-key" resname="Setup key">
+        <source>Setup key</source>
+        <target>Installationsschlüssel</target>
+      </trans-unit>
+      <trans-unit id="runalyze-confirm-password" resname="Confirm password">
+        <source>Confirm password</source>
+        <target>Passwort bestätigen</target>
+      </trans-unit>
+      <trans-unit id="runalyze-sport-type" resname="Sport type">
+        <source>Sport type</source>
+        <target>Sportart</target>
+      </trans-unit>
+      <trans-unit id="runalyze-main-values" resname="Main values">
+        <source>Main values</source>
+        <target>Hauptwerte</target>
+      </trans-unit>
+      <trans-unit id="runalyze-running-dynamics" resname="Running dynamics">
+        <source>Running dynamics</source>
+        <target>Laufdynamik</target>
+      </trans-unit>
+      <trans-unit id="runalyze-runscribe" resname="RunScribe">
+        <source>RunScribe</source>
+        <target>RunScribe</target>
+      </trans-unit>
+      <trans-unit id="runalyze-impact-gs-left" resname="Impact Gs (left)">
+        <source>Impact Gs (left)</source>
+        <target>Impact Gs (links)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-impact-gs-right" resname="Impact Gs (right)">
+        <source>Impact Gs (right)</source>
+        <target>Impact Gs (rechts)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-braking-gs-left" resname="Braking Gs (left)">
+        <source>Braking Gs (left)</source>
+        <target>Braking Gs (links)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-braking-gs-right" resname="Braking Gs (right)">
+        <source>Braking Gs (right)</source>
+        <target>Braking Gs (rechts)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-footstrike-type-left" resname="Footstrike type (left)">
+        <source>Footstrike type (left)</source>
+        <target>Footstrike type (links)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-footstrike-type-right" resname="Footstrike type (right)">
+        <source>Footstrike type (right)</source>
+        <target>Footstrike type (rechts)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pronation-excursion-left" resname="Pronation excursion (left)">
+        <source>Pronation excursion (left)</source>
+        <target>Pronationswinkel (links)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pronation-excursion-right" resname="Pronation excursion (right)">
+        <source>Pronation excursion (right)</source>
+        <target>Pronationswinkel (rechts)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-hrv-analysis" resname="HRV analysis">
+        <source>HRV analysis</source>
+        <target>HRV-Analyse</target>
+      </trans-unit>
+      <trans-unit id="runalyze-vo2max-estimate" resname="VO2max estimate">
+        <source>VO2max estimate</source>
+        <target>VO2max-Schätzung</target>
+      </trans-unit>
+      <trans-unit id="runalyze-ground-contact-time-balance" resname="Ground contact time balance">
+        <source>Ground contact time balance</source>
+        <target>Balance Bodenkontaktzeit</target>
+      </trans-unit>
+      <trans-unit id="runalyze-smo2-2" resname="SmO2 (2)">
+        <source>SmO2 (2)</source>
+        <target>SmO2 (2)</target>
+      </trans-unit>
+      <trans-unit id="runalyze-thb-2" resname="THb (2)">
+        <source>THb (2)</source>
+        <target>THb (2)</target>
       </trans-unit>
     </body>
   </file>
