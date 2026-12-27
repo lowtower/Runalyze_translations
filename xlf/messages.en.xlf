@@ -10202,6 +10202,10 @@
         <source>THb (2)</source>
         <target>THb (2)</target>
       </trans-unit>
+      <trans-unit id="runalyze-your-equipment-name-has-reached-its-maximal-distance-or-duration" resname='Your equipment "%name%" has reached its maximal distance or duration.'>
+        <source>Your equipment "%name%" has reached its maximal distance or duration.</source>
+        <target>Your equipment "%name%" has reached its maximal distance or duration.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
