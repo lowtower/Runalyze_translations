@@ -10218,11 +10218,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="runalyze-own-pace-zones-hint" resname="You can create your own pace zones in the settings of the sport.">
         <source>You can create your own pace zones in the settings of the sport.</source>
-        <target>In den Einstellungen der Sportart kannst du eigene Tempozonen anlegen.</target>
+        <target>In den Einstellungen der Sportart kannst du eigene Geschwindigkeitszonen anlegen.</target>
       </trans-unit>
       <trans-unit id="runalyze-add-pace-zone" resname="Add pace zone">
         <source>Add pace zone</source>
-        <target>Tempozone hinzufügen</target>
+        <target>Geschwindigkeitszone hinzufügen</target>
       </trans-unit>
       <trans-unit id="runalyze-pace-zone-range" resname="A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.">
         <source>A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.</source>
@@ -10234,7 +10234,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="runalyze-pace-zones-different" resname="Each pace zone needs a different pace.">
         <source>Each pace zone needs a different pace.</source>
-        <target>Jede Tempozone braucht ein anderes Tempo.</target>
+        <target>Jede Geschwindigkeitszone braucht ein anderes Tempo.</target>
       </trans-unit>
       <trans-unit id="runalyze-enter-a-pace" resname="Please enter a pace such as 4:30.">
         <source>Please enter a pace such as 4:30.</source>
