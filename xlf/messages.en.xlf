@@ -10258,6 +10258,26 @@
         <source>Please enter a speed such as 12.5.</source>
         <target>Please enter a speed such as 12.5.</target>
       </trans-unit>
+      <trans-unit id="runalyze-eddington-number" resname="Eddington number">
+        <source>Eddington number</source>
+        <target>Eddington number</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-description" resname="Your Eddington number for each sport: in total, per year and per season.">
+        <source>Your Eddington number for each sport: in total, per year and per season.</source>
+        <target>Your Eddington number for each sport: in total, per year and per season.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-explanation" resname="The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.">
+        <source>The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.</source>
+        <target>The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-missing-days" resname="%count% more day for %next%|%count% more days for %next%">
+        <source>%count% more day for %next%|%count% more days for %next%</source>
+        <target>%count% more day for %next%|%count% more days for %next%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-season-start" resname="First month of the season">
+        <source>First month of the season</source>
+        <target>First month of the season</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
