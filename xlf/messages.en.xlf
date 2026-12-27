@@ -10226,6 +10226,38 @@
         <source>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</source>
         <target>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</target>
       </trans-unit>
+      <trans-unit id="runalyze-slower-than" resname="slower than">
+        <source>slower than</source>
+        <target>slower than</target>
+      </trans-unit>
+      <trans-unit id="runalyze-own-pace-zones-hint" resname="You can create your own pace zones in the settings of the sport.">
+        <source>You can create your own pace zones in the settings of the sport.</source>
+        <target>You can create your own pace zones in the settings of the sport.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-add-pace-zone" resname="Add pace zone">
+        <source>Add pace zone</source>
+        <target>Add pace zone</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pace-zone-range" resname="A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.">
+        <source>A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.</source>
+        <target>A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-save-speed-unit-first" resname="Save a new speed unit before you change the zones.">
+        <source>Save a new speed unit before you change the zones.</source>
+        <target>Save a new speed unit before you change the zones.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-pace-zones-different" resname="Each pace zone needs a different pace.">
+        <source>Each pace zone needs a different pace.</source>
+        <target>Each pace zone needs a different pace.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enter-a-pace" resname="Please enter a pace such as 4:30.">
+        <source>Please enter a pace such as 4:30.</source>
+        <target>Please enter a pace such as 4:30.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-enter-a-speed" resname="Please enter a speed such as 12.5.">
+        <source>Please enter a speed such as 12.5.</source>
+        <target>Please enter a speed such as 12.5.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
