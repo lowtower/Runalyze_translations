@@ -10188,6 +10188,10 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>THb (2)</source>
         <target>THb (2)</target>
       </trans-unit>
+      <trans-unit id="runalyze-your-equipment-name-has-reached-its-maximal-distance-or-duration" resname='Your equipment "%name%" has reached its maximal distance or duration.'>
+        <source>Your equipment "%name%" has reached its maximal distance or duration.</source>
+        <target>Deine Ausrüstung "%name%" hat ihre maximale Distanz oder Dauer erreicht.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
