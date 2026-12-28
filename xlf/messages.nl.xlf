@@ -9365,10 +9365,6 @@
         <source>%percent% of the weekly goal</source>
         <target state="needs-review-translation">%percent% van het weekdoel</target>
       </trans-unit>
-      <trans-unit id="0e8250f3b347b22a23201cd0ba3e0e1bf3cf4957" resname="Open activity">
-        <source>Open activity</source>
-        <target state="needs-review-translation">Activiteit openen</target>
-      </trans-unit>
       <trans-unit id="a11e1f9743eb4685862fcde7e7d4a4e56ce8991c" resname="Days of the week">
         <source>Days of the week</source>
         <target state="needs-review-translation">Dagen van de week</target>
@@ -9380,6 +9376,22 @@
       <trans-unit id="1c75cffa4f503b11e7d5cd0473d876adaac6a661" resname="Latest activities">
         <source>Latest activities</source>
         <target state="needs-review-translation">Laatste activiteiten</target>
+      </trans-unit>
+      <trans-unit id="c4affbfb0ca598f3c6a116c20b53675dfa7a5e47" resname="%distance% of %goal%">
+        <source>%distance% of %goal%</source>
+        <target state="needs-review-translation">%distance% van %goal%</target>
+      </trans-unit>
+      <trans-unit id="39a735104f67d565d0f338385e94c5eb69da9be5" resname="Distance per month">
+        <source>Distance per month</source>
+        <target state="needs-review-translation">Afstand per maand</target>
+      </trans-unit>
+      <trans-unit id="ec96afc6c63f93a0e541a1dc9218da281ed7e78a" resname="With %distance% per day you will reach your monthly goal.">
+        <source>With %distance% per day you will reach your monthly goal.</source>
+        <target state="needs-review-translation">Met %distance% per dag bereik je je maanddoel.</target>
+      </trans-unit>
+      <trans-unit id="31052f0aba32bd0592d37f22029b28e56669a9d0" resname="Monthly goal reached">
+        <source>Monthly goal reached</source>
+        <target state="needs-review-translation">Maanddoel bereikt</target>
       </trans-unit>
     </body>
   </file>
