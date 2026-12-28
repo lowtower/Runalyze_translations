@@ -9393,6 +9393,18 @@
         <source>Monthly goal reached</source>
         <target state="needs-review-translation">Maanddoel bereikt</target>
       </trans-unit>
+      <trans-unit id="471da19a2cdd995d03c73143368d28d860273332" resname="Previous activity">
+        <source>Previous activity</source>
+        <target state="needs-review-translation">Vorige activiteit</target>
+      </trans-unit>
+      <trans-unit id="e43f8b5c844b516769d0ebf918ea4e1b70e74adc" resname="Next activity">
+        <source>Next activity</source>
+        <target state="needs-review-translation">Volgende activiteit</target>
+      </trans-unit>
+      <trans-unit id="d978ec79606dd44a97286afc6ac007616b7f5e04" resname="Refresh view">
+        <source>Refresh view</source>
+        <target state="needs-review-translation">Weergave vernieuwen</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
