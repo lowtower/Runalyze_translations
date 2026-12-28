@@ -10520,6 +10520,50 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Best time</source>
         <target state="needs-review-translation">Bestzeit</target>
       </trans-unit>
+      <trans-unit id="7b72883e078a6858cf0c79bf3e93e72e765e9ada" resname="This week">
+        <source>This week</source>
+        <target state="needs-review-translation">Diese Woche</target>
+      </trans-unit>
+      <trans-unit id="c4970e09294ae8ccdbb8139a7d692cb734d1aae7" resname="Previous week">
+        <source>Previous week</source>
+        <target state="needs-review-translation">Vorherige Woche</target>
+      </trans-unit>
+      <trans-unit id="5a20763adfb0adcac05270a340009a8526652248" resname="Next week">
+        <source>Next week</source>
+        <target state="needs-review-translation">Nächste Woche</target>
+      </trans-unit>
+      <trans-unit id="19c1855c4a0627a70846b731a44233402c6336a1" resname="Weekly summary">
+        <source>Weekly summary</source>
+        <target state="needs-review-translation">Zusammenfassung der Woche</target>
+      </trans-unit>
+      <trans-unit id="7308f6c0f3ca6c72df72a51663762bd296ab81ec" resname="%percent%% of your weekly goal of %goal%, %remaining% to go">
+        <source>%percent%% of your weekly goal of %goal%, %remaining% to go</source>
+        <target state="needs-review-translation">%percent% % vom Wochenziel %goal%, noch %remaining%</target>
+      </trans-unit>
+      <trans-unit id="881887a25e7aaaaece8cf45e463ac3d0349091ee" resname="Weekly goal of %goal% reached (%percent%%)">
+        <source>Weekly goal of %goal% reached (%percent%%)</source>
+        <target state="needs-review-translation">Wochenziel %goal% erreicht (%percent% %)</target>
+      </trans-unit>
+      <trans-unit id="449ddc8cf016733ec46392f3038426f9808e0b4b" resname="%percent% of the weekly goal">
+        <source>%percent% of the weekly goal</source>
+        <target state="needs-review-translation">%percent% vom Wochenziel</target>
+      </trans-unit>
+      <trans-unit id="0e8250f3b347b22a23201cd0ba3e0e1bf3cf4957" resname="Open activity">
+        <source>Open activity</source>
+        <target state="needs-review-translation">Aktivität öffnen</target>
+      </trans-unit>
+      <trans-unit id="a11e1f9743eb4685862fcde7e7d4a4e56ce8991c" resname="Days of the week">
+        <source>Days of the week</source>
+        <target state="needs-review-translation">Tage der Woche</target>
+      </trans-unit>
+      <trans-unit id="e3a72d7abd0809bf60b7555ce168c551ec72d0a2" resname="Rest day">
+        <source>Rest day</source>
+        <target state="needs-review-translation">Ruhetag</target>
+      </trans-unit>
+      <trans-unit id="1c75cffa4f503b11e7d5cd0473d876adaac6a661" resname="Latest activities">
+        <source>Latest activities</source>
+        <target state="needs-review-translation">Letzte Aktivitäten</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
