@@ -10580,6 +10580,10 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Refresh view</source>
         <target state="needs-review-translation">Ansicht aktualisieren</target>
       </trans-unit>
+      <trans-unit id="5fa210d99d64bf03e8540987b7b90dccbb7af4c7" resname="slower">
+        <source>slower</source>
+        <target state="needs-review-translation">langsamer</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

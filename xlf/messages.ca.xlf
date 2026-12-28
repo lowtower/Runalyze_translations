@@ -9398,6 +9398,10 @@
         <source>Refresh view</source>
         <target state="needs-review-translation">Actualitza la vista</target>
       </trans-unit>
+      <trans-unit id="5fa210d99d64bf03e8540987b7b90dccbb7af4c7" resname="slower">
+        <source>slower</source>
+        <target state="needs-review-translation">més lent</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
