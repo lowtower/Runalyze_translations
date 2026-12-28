@@ -9303,6 +9303,22 @@
         <source>Fullscreen</source>
         <target state="needs-review-translation">Pełny ekran</target>
       </trans-unit>
+      <trans-unit id="57f5f5efbc5990f5230aa95359042338b856707b" resname="Menu">
+        <source>Menu</source>
+        <target state="needs-review-translation">Menu</target>
+      </trans-unit>
+      <trans-unit id="6c9fc990898478022834278db2a52594773d2b71" resname="Close menu">
+        <source>Close menu</source>
+        <target state="needs-review-translation">Zamknij menu</target>
+      </trans-unit>
+      <trans-unit id="efd197f3fce450112a4bdd0c3db3118a46b8002c" resname="Main navigation">
+        <source>Main navigation</source>
+        <target state="needs-review-translation">Nawigacja główna</target>
+      </trans-unit>
+      <trans-unit id="71b0c5de1cca7dcb27ade2d89de7d222a39f71e2" resname="Quick navigation">
+        <source>Quick navigation</source>
+        <target state="needs-review-translation">Szybka nawigacja</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
