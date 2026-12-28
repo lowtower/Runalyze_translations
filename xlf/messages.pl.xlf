@@ -7935,6 +7935,10 @@
         <source>The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
         <target>Wyliczanie danych dotyczących wysokości nie jest łatwe. Nie ma jednego sposobu. Złe dane GPS można skorygować za pomocą modeli wysokości, lecz ich rozdzielczość zależy od regionu i nie zawsze są bardzo dokładne. Dodatkowo każda platforma korzysta z innego algorytmu wyliczania wysokości. Dlatego dajemy Ci możliwość wyboru algorytmu tak, by wartości docelowe były najbliższe rzeczywistym.</target>
       </trans-unit>
+      <trans-unit id="106ef96c67e71b4e94303404c67c17d110da7afa" resname="Terrain Tiles">
+        <source>Terrain Tiles</source>
+        <target>Dane terenu (Terrain Tiles)</target>
+      </trans-unit>
       <trans-unit id="70fcc1207ea8bdc8a220f372eda3b2c4bdc9ec93" resname="The distance can be corrected by a formula from Peter Greif to adapt for elevation.">
         <source>The distance can be corrected by a formula from Peter Greif to adapt for elevation.</source>
         <target>Aby uwzględnić wysokość odległość może zostać poprawiona na podstawie wzoru Petera Greifa.</target>
