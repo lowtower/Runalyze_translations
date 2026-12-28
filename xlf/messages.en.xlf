@@ -5498,10 +5498,6 @@
         <source>Activity view</source>
         <target>Activity view</target>
       </trans-unit>
-      <trans-unit id="3bf9cfb64cc8982c1876a77cf749c02b9fde1e30" resname="Activity view: show rows in full height">
-        <source>Activity view: show rows in full height</source>
-        <target>Activity view: show rows in full height</target>
-      </trans-unit>
       <trans-unit id="d2538e80d9c543429375d67ea8305ebdcc7d2039" resname="Acute Training Load">
         <source>Acute Training Load</source>
         <target>Acute training load</target>
@@ -5733,10 +5729,6 @@
       <trans-unit id="94d9ab0198034a260271a4a96a5dbc446e8ace48" resname="By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.">
         <source>By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.</source>
         <target>By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.</target>
-      </trans-unit>
-      <trans-unit id="160fa83faa47aa379586205602f07125bc074703" resname="By default e.g. lap data will be scrollable and not shown completely.">
-        <source>By default e.g. lap data will be scrollable and not shown completely.</source>
-        <target>By default e.g. lap data will be scrollable and not shown completely.</target>
       </trans-unit>
       <trans-unit id="b9212eda96c4e615fb6e15befc5d15c58725824a" resname="By type">
         <source>By type</source>
