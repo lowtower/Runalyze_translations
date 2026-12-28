@@ -1181,7 +1181,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="987b9ced08d4ac5d11d286ca4b54b99a4f69164b" resname="Day">
         <source>Day</source>
-        <target>Day</target>
+        <target state="needs-review-translation">Tag</target>
         <jms:reference-file line="139">/../src/CoreBundle/Form/Tools/Histograms/HistogramsType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="0aa4ec69800fd4f73b6bfe6fcc0bf0252f3a7f72" resname="Daytime">
@@ -10563,6 +10563,22 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="1c75cffa4f503b11e7d5cd0473d876adaac6a661" resname="Latest activities">
         <source>Latest activities</source>
         <target state="needs-review-translation">Letzte Aktivitäten</target>
+      </trans-unit>
+      <trans-unit id="c4affbfb0ca598f3c6a116c20b53675dfa7a5e47" resname="%distance% of %goal%">
+        <source>%distance% of %goal%</source>
+        <target state="needs-review-translation">%distance% von %goal%</target>
+      </trans-unit>
+      <trans-unit id="39a735104f67d565d0f338385e94c5eb69da9be5" resname="Distance per month">
+        <source>Distance per month</source>
+        <target state="needs-review-translation">Distanz pro Monat</target>
+      </trans-unit>
+      <trans-unit id="ec96afc6c63f93a0e541a1dc9218da281ed7e78a" resname="With %distance% per day you will reach your monthly goal.">
+        <source>With %distance% per day you will reach your monthly goal.</source>
+        <target state="needs-review-translation">Mit %distance% am Tag erreichst du dein Monatsziel.</target>
+      </trans-unit>
+      <trans-unit id="31052f0aba32bd0592d37f22029b28e56669a9d0" resname="Monthly goal reached">
+        <source>Monthly goal reached</source>
+        <target state="needs-review-translation">Monatsziel erreicht</target>
       </trans-unit>
     </body>
   </file>

@@ -9379,6 +9379,22 @@
         <source>Latest activities</source>
         <target state="needs-review-translation">Ostatnie aktywności</target>
       </trans-unit>
+      <trans-unit id="c4affbfb0ca598f3c6a116c20b53675dfa7a5e47" resname="%distance% of %goal%">
+        <source>%distance% of %goal%</source>
+        <target state="needs-review-translation">%distance% z %goal%</target>
+      </trans-unit>
+      <trans-unit id="39a735104f67d565d0f338385e94c5eb69da9be5" resname="Distance per month">
+        <source>Distance per month</source>
+        <target state="needs-review-translation">Dystans miesięczny</target>
+      </trans-unit>
+      <trans-unit id="ec96afc6c63f93a0e541a1dc9218da281ed7e78a" resname="With %distance% per day you will reach your monthly goal.">
+        <source>With %distance% per day you will reach your monthly goal.</source>
+        <target state="needs-review-translation">Pokonując %distance% dziennie, osiągniesz cel miesięczny.</target>
+      </trans-unit>
+      <trans-unit id="31052f0aba32bd0592d37f22029b28e56669a9d0" resname="Monthly goal reached">
+        <source>Monthly goal reached</source>
+        <target state="needs-review-translation">Cel miesięczny osiągnięty</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
