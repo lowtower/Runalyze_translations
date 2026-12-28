@@ -10470,6 +10470,38 @@
         <source>The file could not be imported.</source>
         <target state="needs-review-translation">The file could not be imported.</target>
       </trans-unit>
+      <trans-unit id="a8212f9bf639eb29d1e9572a9b9325ec8febbb76" resname="Add a tag">
+        <source>Add a tag</source>
+        <target state="needs-review-translation">Add a tag</target>
+      </trans-unit>
+      <trans-unit id="9b5ac50cbae0625ec60cf768e50634e776af8dc7" resname="There was an error">
+        <source>There was an error</source>
+        <target state="needs-review-translation">There was an error</target>
+      </trans-unit>
+      <trans-unit id="ce58efaf049ff4a8a4821ce2f5999c286cf98fd5" resname="No results match">
+        <source>No results match</source>
+        <target state="needs-review-translation">No results match</target>
+      </trans-unit>
+      <trans-unit id="e83cc9d0fa8d5d8a65c9b6e4aadd9f57ff7df2af" resname="Select some options">
+        <source>Select some options</source>
+        <target state="needs-review-translation">Select some options</target>
+      </trans-unit>
+      <trans-unit id="285cc7fd9a74af5944d7f446e0c93db31c7c26f9" resname="An unknown error occurred.">
+        <source>An unknown error occurred.</source>
+        <target state="needs-review-translation">An unknown error occurred.</target>
+      </trans-unit>
+      <trans-unit id="9f68bf9f2f9561ec4f7a1520c7de586c010c60ea" resname="no data available for this location/time">
+        <source>no data available for this location/time</source>
+        <target state="needs-review-translation">no data available for this location/time</target>
+      </trans-unit>
+      <trans-unit id="fdbb8eab8e88e26eb2723a56dc5ef54dbe83fcee" resname="only provides current conditions; this activity is too old for that">
+        <source>only provides current conditions; this activity is too old for that</source>
+        <target state="needs-review-translation">only provides current conditions; this activity is too old for that</target>
+      </trans-unit>
+      <trans-unit id="bb08d10b00a6114f53ac03b662cd5c0fa2fadf2c" resname="Fullscreen">
+        <source>Fullscreen</source>
+        <target state="needs-review-translation">Fullscreen</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
