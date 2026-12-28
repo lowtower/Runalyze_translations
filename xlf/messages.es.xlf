@@ -9322,6 +9322,18 @@
         <source>Select an activity to see its details.</source>
         <target state="needs-review-translation">Selecciona una actividad para ver sus detalles.</target>
       </trans-unit>
+      <trans-unit id="b4f57cd0cd5c7d88461c1718646713dea47a36c9" resname="Move up">
+        <source>Move up</source>
+        <target state="needs-review-translation">Mover hacia arriba</target>
+      </trans-unit>
+      <trans-unit id="260ff8ae7182fc851337b6b2fdb25f8cac2b8d47" resname="Move down">
+        <source>Move down</source>
+        <target state="needs-review-translation">Mover hacia abajo</target>
+      </trans-unit>
+      <trans-unit id="a5039346e88551e026edf2a603bb0c588fc208ad" resname="Best time">
+        <source>Best time</source>
+        <target state="needs-review-translation">Mejor tiempo</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
