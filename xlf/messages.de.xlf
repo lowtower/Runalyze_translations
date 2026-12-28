@@ -84,7 +84,7 @@
       </trans-unit>
       <trans-unit id="dda4c46256d48efe89d9329a485cf83cdd99430e" resname="avg. HR (active)">
         <source>avg. HR (active)</source>
-        <target state="needs-review-translation">ø HR (aktiv)</target>
+        <target state="needs-review-translation">Ø HF (aktiv)</target>
       </trans-unit>
       <trans-unit id="25141343760d596060a383525168ca41f366ae38" resname="Heart-rate zones cannot be calculated because no valid maximum heart rate is available.">
         <source>Heart-rate zones cannot be calculated because no valid maximum heart rate is available.</source>
@@ -4843,14 +4843,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="1f5334e182df829f6b0eb4702fd92a6ae9eb1da6" resname="avg.">
         <source>avg.</source>
-        <target>durchschn.</target>
+        <target state="needs-review-translation">Ø</target>
         <jms:reference-file line="28">/Resources/views/my/equipment/category/table.html.twig</jms:reference-file>
         <jms:reference-file line="29">/Resources/views/my/equipment/category/table.html.twig</jms:reference-file>
         <jms:reference-file line="46">/Resources/views/shared/widget/iframe/base.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="0bb9ab22eb95db1b81c69528eda2e097254cf1cb" resname="avg. HR">
         <source>avg. HR</source>
-        <target>ø HR</target>
+        <target state="needs-review-translation">Ø HF</target>
         <jms:reference-file line="147">/../src/CoreBundle/Form/ActivityType.php</jms:reference-file>
         <jms:reference-file line="124">/../src/CoreBundle/Form/Settings/SportType.php</jms:reference-file>
         <jms:reference-file line="60">/../src/CoreBundle/Form/Settings/SportTypeType.php</jms:reference-file>
@@ -5484,10 +5484,6 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Activity view</source>
         <target>Trainingsansicht</target>
       </trans-unit>
-      <trans-unit id="3bf9cfb64cc8982c1876a77cf749c02b9fde1e30" resname="Activity view: show rows in full height">
-        <source>Activity view: show rows in full height</source>
-        <target>Aktivitätsansicht: zeige Reihen in voller Höhe</target>
-      </trans-unit>
       <trans-unit id="d2538e80d9c543429375d67ea8305ebdcc7d2039" resname="Acute Training Load">
         <source>Acute Training Load</source>
         <target>Akute Trainingsbelastung</target>
@@ -5719,10 +5715,6 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="94d9ab0198034a260271a4a96a5dbc446e8ace48" resname="By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.">
         <source>By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.</source>
         <target>Standardmäßig werden ATL/CTL anhand deines bisherigen Maximums skaliert. Das kann einen falschen Eindruck vermitteln, falls du zum Zeitpunkt deines Maximums im Übertraining warst. In dem Fall solltest du die Option deaktivieren.</target>
-      </trans-unit>
-      <trans-unit id="160fa83faa47aa379586205602f07125bc074703" resname="By default e.g. lap data will be scrollable and not shown completely.">
-        <source>By default e.g. lap data will be scrollable and not shown completely.</source>
-        <target>Standardmäßig werden z.B. Rundendaten scrollbar und nicht komplett angezeigt.</target>
       </trans-unit>
       <trans-unit id="b9212eda96c4e615fb6e15befc5d15c58725824a" resname="By type">
         <source>By type</source>
@@ -8866,7 +8858,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="eed36cd681ebc9ac5ad7688cfa67016cf31085d1" resname="avg:">
         <source>avg:</source>
-        <target>durchschn:</target>
+        <target state="needs-review-translation">Ø</target>
       </trans-unit>
       <trans-unit id="61bb8d29b5be7db307cb29005bff087ebe300454" resname="back">
         <source>back</source>
