@@ -10424,6 +10424,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>First month of the season</source>
         <target>Erster Monat der Saison</target>
       </trans-unit>
+      <trans-unit id="runalyze-season-help" resname="Statistics per season start with this month. January means that the season is the calendar year.">
+        <source>Statistics per season start with this month. January means that the season is the calendar year.</source>
+        <target>Auswertungen pro Saison beginnen mit diesem Monat. Bei Januar entspricht die Saison dem Kalenderjahr.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-season-hint" resname="You can choose the first month of the season in the settings of each sport.">
+        <source>You can choose the first month of the season in the settings of each sport.</source>
+        <target>Den ersten Monat der Saison kannst du in den Einstellungen jeder Sportart festlegen.</target>
+      </trans-unit>
       <trans-unit id="runalyze-eddington-chart" resname="The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.">
         <source>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</source>
         <target>Die Kurve zeigt, an wie vielen Tagen du die jeweilige Distanz mindestens geschafft hast. Bei deiner Eddingtonzahl schneidet sie die Linie der nötigen Tage.</target>

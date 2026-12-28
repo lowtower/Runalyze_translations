@@ -10438,6 +10438,14 @@
         <source>First month of the season</source>
         <target>First month of the season</target>
       </trans-unit>
+      <trans-unit id="runalyze-season-help" resname="Statistics per season start with this month. January means that the season is the calendar year.">
+        <source>Statistics per season start with this month. January means that the season is the calendar year.</source>
+        <target>Statistics per season start with this month. January means that the season is the calendar year.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-season-hint" resname="You can choose the first month of the season in the settings of each sport.">
+        <source>You can choose the first month of the season in the settings of each sport.</source>
+        <target>You can choose the first month of the season in the settings of each sport.</target>
+      </trans-unit>
       <trans-unit id="runalyze-eddington-chart" resname="The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.">
         <source>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</source>
         <target>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</target>
