@@ -5216,7 +5216,7 @@
       </trans-unit>
       <trans-unit id="acb962bc6c232ab58b730ab64901b7c2879c9248" resname="2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.">
         <source>2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.</source>
-        <target>2 a.m. es considera com una hora &lt;em&gt;extrema&lt;/em&gt; per entrenar.</target>
+        <target state="needs-review-translation">2 a.m. es considera com una hora &lt;em&gt;extrema&lt;/em&gt; per entrenar.</target>
       </trans-unit>
       <trans-unit id="961444eb258772fabd72f5223c318eec520b3ea3" resname="&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;">
         <source>&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;</source>
@@ -7936,11 +7936,11 @@
       </trans-unit>
       <trans-unit id="c675c3688922fc8d6b8615749e4a27e3a0bdcb8e" resname="The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.">
         <source>The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
-        <target>El càlcul de l'elevació es sempre complicat perquè no hi ha cap resultat correcte. Dades errònies del GPS poden ser corregides mitjançant models d'elevació, però la seva resolució varia segons la regió i no són sempre precisos. Per eliminar aquests errors es fan servir algoritmes, però n'hi ha molts i cada programa en fa servir un de diferent. Conclusió, mai obtindrem els mateixos resultats.</target>
+        <target state="needs-review-translation">El càlcul de l'elevació es sempre complicat perquè no hi ha cap resultat correcte. Dades errònies del GPS poden ser corregides mitjançant models d'elevació, però la seva resolució varia segons la regió i no són sempre precisos. Per eliminar aquests errors es fan servir algoritmes, però n'hi ha molts i cada programa en fa servir un de diferent. Conclusió, mai obtindrem els mateixos resultats.</target>
       </trans-unit>
       <trans-unit id="106ef96c67e71b4e94303404c67c17d110da7afa" resname="Terrain Tiles">
         <source>Terrain Tiles</source>
-        <target>Dades del terreny (Terrain Tiles)</target>
+        <target state="needs-review-translation">Dades del terreny (Terrain Tiles)</target>
       </trans-unit>
       <trans-unit id="70fcc1207ea8bdc8a220f372eda3b2c4bdc9ec93" resname="The distance can be corrected by a formula from Peter Greif to adapt for elevation.">
         <source>The distance can be corrected by a formula from Peter Greif to adapt for elevation.</source>
@@ -8528,7 +8528,7 @@
       </trans-unit>
       <trans-unit id="72279617729102ff18a75e8933455b29ec926434" resname="You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,">
         <source>You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,</source>
-        <target>Ha entrenat &lt;strong&gt;%s x&lt;/strong&gt; en total i aquesta part &lt;strong&gt;%s sx&lt;/strong&gt; amb un company d'entrenament.</target>
+        <target state="needs-review-translation">Ha entrenat &lt;strong&gt;%s x&lt;/strong&gt; en total i aquesta part &lt;strong&gt;%s sx&lt;/strong&gt; amb un company d'entrenament.</target>
       </trans-unit>
       <trans-unit id="2d5a7d147b82fa7ab384afd7b78fe5307c5f8616" resname="You have visited %s different places.">
         <source>You have visited %s different places.</source>
@@ -9228,51 +9228,51 @@
       </trans-unit>
       <trans-unit id="80446347ede53cf9ce56b3d59fda4b5c96dc25c4" resname="Form">
         <source>Form</source>
-        <target>Formulari</target>
+        <target state="needs-review-translation">Formulari</target>
       </trans-unit>
       <trans-unit id="4c0ebcfd92a87c1478cb7752daf5e077ff320ed8" resname="FIT original">
         <source>FIT original</source>
-        <target>original FIT</target>
+        <target state="needs-review-translation">original FIT</target>
       </trans-unit>
       <trans-unit id="4c2d84e46680b11da55acc228104761daecf760b" resname="The TRIMP concept">
         <source>The TRIMP concept</source>
-        <target>El concepte TRIMP</target>
+        <target state="needs-review-translation">El concepte TRIMP</target>
       </trans-unit>
       <trans-unit id="9fb59f3498cdfea31d60f2a23d888a704b9805e5" resname="Follow Runalyze on %twitter%, %facebook% or %instagram%.">
         <source>Follow Runalyze on %twitter%, %facebook% or %instagram%.</source>
-        <target>Segueix Runalyze a %twitter%, %facebook% o %instagram%.</target>
+        <target state="needs-review-translation">Segueix Runalyze a %twitter%, %facebook% o %instagram%.</target>
       </trans-unit>
       <trans-unit id="60867a0974cb2771541499d541da6d3b413c2901" resname="RUNALYZE athlete %username%">
         <source>RUNALYZE athlete %username%</source>
-        <target>Atleta de RUNALYZE %username%</target>
+        <target state="needs-review-translation">Atleta de RUNALYZE %username%</target>
       </trans-unit>
       <trans-unit id="5ce22fdbe5a161a541e7814392fd531ce36c8eb0" resname="The file is too large or contains too much data.">
         <source>The file is too large or contains too much data.</source>
-        <target>El fitxer és massa gran o conté massa dades.</target>
+        <target state="needs-review-translation">El fitxer és massa gran o conté massa dades.</target>
       </trans-unit>
       <trans-unit id="40b6d592ac7418b9b0f59fd64c74db668d04d2f9" resname="The file format is not supported, or the file contains no activity data.">
         <source>The file format is not supported, or the file contains no activity data.</source>
-        <target>El format del fitxer no és compatible o el fitxer no conté dades d'activitat.</target>
+        <target state="needs-review-translation">El format del fitxer no és compatible o el fitxer no conté dades d'activitat.</target>
       </trans-unit>
       <trans-unit id="080793e56e9f7a6016dd82330c58a1d65e46371b" resname="The server is not set up correctly for this file type. Please inform the administrator.">
         <source>The server is not set up correctly for this file type. Please inform the administrator.</source>
-        <target>El servidor no està configurat correctament per a aquest tipus de fitxer. Informa'n l'administrador.</target>
+        <target state="needs-review-translation">El servidor no està configurat correctament per a aquest tipus de fitxer. Informa'n l'administrador.</target>
       </trans-unit>
       <trans-unit id="67bc2c13241caa7263a9030534c4dc8c79f433b2" resname="The file could not be read completely.">
         <source>The file could not be read completely.</source>
-        <target>No s'ha pogut llegir el fitxer completament.</target>
+        <target state="needs-review-translation">No s'ha pogut llegir el fitxer completament.</target>
       </trans-unit>
       <trans-unit id="6a3553572bb98111ac6c4c6eab076068dc86f6af" resname="The file is damaged or contains invalid values.">
         <source>The file is damaged or contains invalid values.</source>
-        <target>El fitxer està malmès o conté valors no vàlids.</target>
+        <target state="needs-review-translation">El fitxer està malmès o conté valors no vàlids.</target>
       </trans-unit>
       <trans-unit id="1c7b5c731ba30e1d051b897c3fd2b2f9d3a6b51e" resname="The file could not be imported.">
         <source>The file could not be imported.</source>
-        <target>No s'ha pogut importar el fitxer.</target>
+        <target state="needs-review-translation">No s'ha pogut importar el fitxer.</target>
       </trans-unit>
       <trans-unit id="runalyze-and" resname="and">
         <source>and</source>
-        <target>i</target>
+        <target state="needs-review-translation">i</target>
       </trans-unit>
     </body>
   </file>

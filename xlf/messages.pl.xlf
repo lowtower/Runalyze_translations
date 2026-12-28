@@ -5213,7 +5213,7 @@
       </trans-unit>
       <trans-unit id="acb962bc6c232ab58b730ab64901b7c2879c9248" resname="2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.">
         <source>2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.</source>
-        <target>2 w nocy uważana jest za &lt;em&gt;najbardziej ekstremalną&lt;/em&gt; porę na trening.</target>
+        <target state="needs-review-translation">2 w nocy uważana jest za &lt;em&gt;najbardziej ekstremalną&lt;/em&gt; porę na trening.</target>
       </trans-unit>
       <trans-unit id="961444eb258772fabd72f5223c318eec520b3ea3" resname="&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;">
         <source>&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;</source>
@@ -7933,11 +7933,11 @@
       </trans-unit>
       <trans-unit id="c675c3688922fc8d6b8615749e4a27e3a0bdcb8e" resname="The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.">
         <source>The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
-        <target>Wyliczanie danych dotyczących wysokości nie jest łatwe. Nie ma jednego sposobu. Złe dane GPS można skorygować za pomocą modeli wysokości, lecz ich rozdzielczość zależy od regionu i nie zawsze są bardzo dokładne. Dodatkowo każda platforma korzysta z innego algorytmu wyliczania wysokości. Dlatego dajemy Ci możliwość wyboru algorytmu tak, by wartości docelowe były najbliższe rzeczywistym.</target>
+        <target state="needs-review-translation">Wyliczanie danych dotyczących wysokości nie jest łatwe. Nie ma jednego sposobu. Złe dane GPS można skorygować za pomocą modeli wysokości, lecz ich rozdzielczość zależy od regionu i nie zawsze są bardzo dokładne. Dodatkowo każda platforma korzysta z innego algorytmu wyliczania wysokości. Dlatego dajemy Ci możliwość wyboru algorytmu tak, by wartości docelowe były najbliższe rzeczywistym.</target>
       </trans-unit>
       <trans-unit id="106ef96c67e71b4e94303404c67c17d110da7afa" resname="Terrain Tiles">
         <source>Terrain Tiles</source>
-        <target>Dane terenu (Terrain Tiles)</target>
+        <target state="needs-review-translation">Dane terenu (Terrain Tiles)</target>
       </trans-unit>
       <trans-unit id="70fcc1207ea8bdc8a220f372eda3b2c4bdc9ec93" resname="The distance can be corrected by a formula from Peter Greif to adapt for elevation.">
         <source>The distance can be corrected by a formula from Peter Greif to adapt for elevation.</source>
@@ -8525,7 +8525,7 @@
       </trans-unit>
       <trans-unit id="72279617729102ff18a75e8933455b29ec926434" resname="You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,">
         <source>You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,</source>
-        <target>Trenowałeś(aś) w sumie &lt;strong&gt;%sx&lt;/strong&gt; i z tego &lt;strong&gt;%sx&lt;/strong&gt; z partnerem treningowym,</target>
+        <target state="needs-review-translation">Trenowałeś(aś) w sumie &lt;strong&gt;%sx&lt;/strong&gt; i z tego &lt;strong&gt;%sx&lt;/strong&gt; z partnerem treningowym,</target>
       </trans-unit>
       <trans-unit id="2d5a7d147b82fa7ab384afd7b78fe5307c5f8616" resname="You have visited %s different places.">
         <source>You have visited %s different places.</source>
@@ -9225,51 +9225,51 @@
       </trans-unit>
       <trans-unit id="80446347ede53cf9ce56b3d59fda4b5c96dc25c4" resname="Form">
         <source>Form</source>
-        <target>Formularz</target>
+        <target state="needs-review-translation">Formularz</target>
       </trans-unit>
       <trans-unit id="4c0ebcfd92a87c1478cb7752daf5e077ff320ed8" resname="FIT original">
         <source>FIT original</source>
-        <target>oryginał FIT</target>
+        <target state="needs-review-translation">oryginał FIT</target>
       </trans-unit>
       <trans-unit id="4c2d84e46680b11da55acc228104761daecf760b" resname="The TRIMP concept">
         <source>The TRIMP concept</source>
-        <target>Koncepcja TRIMP</target>
+        <target state="needs-review-translation">Koncepcja TRIMP</target>
       </trans-unit>
       <trans-unit id="9fb59f3498cdfea31d60f2a23d888a704b9805e5" resname="Follow Runalyze on %twitter%, %facebook% or %instagram%.">
         <source>Follow Runalyze on %twitter%, %facebook% or %instagram%.</source>
-        <target>Obserwuj Runalyze na %twitter%, %facebook% lub %instagram%.</target>
+        <target state="needs-review-translation">Obserwuj Runalyze na %twitter%, %facebook% lub %instagram%.</target>
       </trans-unit>
       <trans-unit id="60867a0974cb2771541499d541da6d3b413c2901" resname="RUNALYZE athlete %username%">
         <source>RUNALYZE athlete %username%</source>
-        <target>Sportowiec RUNALYZE %username%</target>
+        <target state="needs-review-translation">Sportowiec RUNALYZE %username%</target>
       </trans-unit>
       <trans-unit id="5ce22fdbe5a161a541e7814392fd531ce36c8eb0" resname="The file is too large or contains too much data.">
         <source>The file is too large or contains too much data.</source>
-        <target>Plik jest zbyt duży lub zawiera zbyt wiele danych.</target>
+        <target state="needs-review-translation">Plik jest zbyt duży lub zawiera zbyt wiele danych.</target>
       </trans-unit>
       <trans-unit id="40b6d592ac7418b9b0f59fd64c74db668d04d2f9" resname="The file format is not supported, or the file contains no activity data.">
         <source>The file format is not supported, or the file contains no activity data.</source>
-        <target>Format pliku nie jest obsługiwany lub plik nie zawiera danych aktywności.</target>
+        <target state="needs-review-translation">Format pliku nie jest obsługiwany lub plik nie zawiera danych aktywności.</target>
       </trans-unit>
       <trans-unit id="080793e56e9f7a6016dd82330c58a1d65e46371b" resname="The server is not set up correctly for this file type. Please inform the administrator.">
         <source>The server is not set up correctly for this file type. Please inform the administrator.</source>
-        <target>Serwer nie jest poprawnie skonfigurowany dla tego typu pliku. Poinformuj administratora.</target>
+        <target state="needs-review-translation">Serwer nie jest poprawnie skonfigurowany dla tego typu pliku. Poinformuj administratora.</target>
       </trans-unit>
       <trans-unit id="67bc2c13241caa7263a9030534c4dc8c79f433b2" resname="The file could not be read completely.">
         <source>The file could not be read completely.</source>
-        <target>Nie udało się odczytać całego pliku.</target>
+        <target state="needs-review-translation">Nie udało się odczytać całego pliku.</target>
       </trans-unit>
       <trans-unit id="6a3553572bb98111ac6c4c6eab076068dc86f6af" resname="The file is damaged or contains invalid values.">
         <source>The file is damaged or contains invalid values.</source>
-        <target>Plik jest uszkodzony lub zawiera nieprawidłowe wartości.</target>
+        <target state="needs-review-translation">Plik jest uszkodzony lub zawiera nieprawidłowe wartości.</target>
       </trans-unit>
       <trans-unit id="1c7b5c731ba30e1d051b897c3fd2b2f9d3a6b51e" resname="The file could not be imported.">
         <source>The file could not be imported.</source>
-        <target>Nie udało się zaimportować pliku.</target>
+        <target state="needs-review-translation">Nie udało się zaimportować pliku.</target>
       </trans-unit>
       <trans-unit id="runalyze-and" resname="and">
         <source>and</source>
-        <target>i</target>
+        <target state="needs-review-translation">i</target>
       </trans-unit>
     </body>
   </file>
