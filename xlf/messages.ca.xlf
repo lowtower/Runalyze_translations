@@ -9366,10 +9366,6 @@
         <source>%percent% of the weekly goal</source>
         <target state="needs-review-translation">%percent% de l’objectiu setmanal</target>
       </trans-unit>
-      <trans-unit id="0e8250f3b347b22a23201cd0ba3e0e1bf3cf4957" resname="Open activity">
-        <source>Open activity</source>
-        <target state="needs-review-translation">Obre l’activitat</target>
-      </trans-unit>
       <trans-unit id="a11e1f9743eb4685862fcde7e7d4a4e56ce8991c" resname="Days of the week">
         <source>Days of the week</source>
         <target state="needs-review-translation">Dies de la setmana</target>
