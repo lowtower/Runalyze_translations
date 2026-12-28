@@ -9322,6 +9322,10 @@
         <source>Quick navigation</source>
         <target state="needs-review-translation">Navegació ràpida</target>
       </trans-unit>
+      <trans-unit id="7e0dd6dd38fae6b79335ba3e4b028d354e97653e" resname="Select an activity to see its details.">
+        <source>Select an activity to see its details.</source>
+        <target state="needs-review-translation">Selecciona una activitat per veure'n els detalls.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
