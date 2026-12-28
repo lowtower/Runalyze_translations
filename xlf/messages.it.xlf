@@ -9222,6 +9222,54 @@
         <source>No GPS-data available. Can't compute laps.</source>
         <target>Nessun dato GPS disponibile. Non è possibile calcolare i giri.</target>
       </trans-unit>
+      <trans-unit id="80446347ede53cf9ce56b3d59fda4b5c96dc25c4" resname="Form">
+        <source>Form</source>
+        <target>Modulo</target>
+      </trans-unit>
+      <trans-unit id="4c0ebcfd92a87c1478cb7752daf5e077ff320ed8" resname="FIT original">
+        <source>FIT original</source>
+        <target>originale FIT</target>
+      </trans-unit>
+      <trans-unit id="4c2d84e46680b11da55acc228104761daecf760b" resname="The TRIMP concept">
+        <source>The TRIMP concept</source>
+        <target>Il concetto TRIMP</target>
+      </trans-unit>
+      <trans-unit id="9fb59f3498cdfea31d60f2a23d888a704b9805e5" resname="Follow Runalyze on %twitter%, %facebook% or %instagram%.">
+        <source>Follow Runalyze on %twitter%, %facebook% or %instagram%.</source>
+        <target>Segui Runalyze su %twitter%, %facebook% o %instagram%.</target>
+      </trans-unit>
+      <trans-unit id="60867a0974cb2771541499d541da6d3b413c2901" resname="RUNALYZE athlete %username%">
+        <source>RUNALYZE athlete %username%</source>
+        <target>Atleta RUNALYZE %username%</target>
+      </trans-unit>
+      <trans-unit id="5ce22fdbe5a161a541e7814392fd531ce36c8eb0" resname="The file is too large or contains too much data.">
+        <source>The file is too large or contains too much data.</source>
+        <target>Il file è troppo grande o contiene troppi dati.</target>
+      </trans-unit>
+      <trans-unit id="40b6d592ac7418b9b0f59fd64c74db668d04d2f9" resname="The file format is not supported, or the file contains no activity data.">
+        <source>The file format is not supported, or the file contains no activity data.</source>
+        <target>Il formato del file non è supportato o il file non contiene dati di attività.</target>
+      </trans-unit>
+      <trans-unit id="080793e56e9f7a6016dd82330c58a1d65e46371b" resname="The server is not set up correctly for this file type. Please inform the administrator.">
+        <source>The server is not set up correctly for this file type. Please inform the administrator.</source>
+        <target>Il server non è configurato correttamente per questo tipo di file. Informa l'amministratore.</target>
+      </trans-unit>
+      <trans-unit id="67bc2c13241caa7263a9030534c4dc8c79f433b2" resname="The file could not be read completely.">
+        <source>The file could not be read completely.</source>
+        <target>Non è stato possibile leggere completamente il file.</target>
+      </trans-unit>
+      <trans-unit id="6a3553572bb98111ac6c4c6eab076068dc86f6af" resname="The file is damaged or contains invalid values.">
+        <source>The file is damaged or contains invalid values.</source>
+        <target>Il file è danneggiato o contiene valori non validi.</target>
+      </trans-unit>
+      <trans-unit id="1c7b5c731ba30e1d051b897c3fd2b2f9d3a6b51e" resname="The file could not be imported.">
+        <source>The file could not be imported.</source>
+        <target>Non è stato possibile importare il file.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-and" resname="and">
+        <source>and</source>
+        <target>e</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
