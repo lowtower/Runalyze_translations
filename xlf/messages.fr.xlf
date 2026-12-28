@@ -5210,9 +5210,9 @@
         <source>1st/2nd Half</source>
         <target>1ère/2ème moitié</target>
       </trans-unit>
-      <trans-unit id="acb962bc6c232ab58b730ab64901b7c2879c9248" resname="2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training. ">
-        <source>2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training. </source>
-        <target>On considère que 2 heures du matin est un moment &lt;em&gt;vraiment extrême&lt;/em&gt; pour s'entraîner. </target>
+      <trans-unit id="acb962bc6c232ab58b730ab64901b7c2879c9248" resname="2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.">
+        <source>2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.</source>
+        <target>On considère que 2 heures du matin est un moment &lt;em&gt;vraiment extrême&lt;/em&gt; pour s'entraîner.</target>
       </trans-unit>
       <trans-unit id="961444eb258772fabd72f5223c318eec520b3ea3" resname="&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;">
         <source>&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;</source>
@@ -8514,9 +8514,9 @@
         <source>You have only trained on your own.</source>
         <target>Vous vous êtes toujours entraîné tout seul.</target>
       </trans-unit>
-      <trans-unit id="72279617729102ff18a75e8933455b29ec926434" resname="You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner, ">
-        <source>You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner, </source>
-        <target>Vous vous êtes entraîné &lt;strong&gt;%sx&lt;/strong&gt; fois au total dont &lt;strong&gt;%sx&lt;/strong&gt; avec un partenaire d'entraînement, </target>
+      <trans-unit id="72279617729102ff18a75e8933455b29ec926434" resname="You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,">
+        <source>You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,</source>
+        <target>Vous vous êtes entraîné &lt;strong&gt;%sx&lt;/strong&gt; fois au total dont &lt;strong&gt;%sx&lt;/strong&gt; avec un partenaire d'entraînement,</target>
       </trans-unit>
       <trans-unit id="2d5a7d147b82fa7ab384afd7b78fe5307c5f8616" resname="You have visited %s different places.">
         <source>You have visited %s different places.</source>
