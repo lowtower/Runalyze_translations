@@ -9398,6 +9398,18 @@
         <source>slower</source>
         <target state="needs-review-translation">plus lent</target>
       </trans-unit>
+      <trans-unit id="c39a9875079510fb053ccc9aa5b187b0701bfc28" resname="Copy lap">
+        <source>Copy lap</source>
+        <target state="needs-review-translation">Copier le tour</target>
+      </trans-unit>
+      <trans-unit id="87b733700079a49394ad5b15becc3aa7120cf15e" resname="Remove lap">
+        <source>Remove lap</source>
+        <target state="needs-review-translation">Supprimer le tour</target>
+      </trans-unit>
+      <trans-unit id="0ad6e4483007a85dd6b873ed86b5df33e419b182" resname="Intensity">
+        <source>Intensity</source>
+        <target state="needs-review-translation">Intensité</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
