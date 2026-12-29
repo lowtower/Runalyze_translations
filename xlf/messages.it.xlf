@@ -9418,6 +9418,22 @@
         <source>Remove from the list</source>
         <target state="needs-review-translation">Rimuovi dalla lista</target>
       </trans-unit>
+      <trans-unit id="4ab291020939d8f12d4aac2287105ae750daa7cb" resname="Your account">
+        <source>Your account</source>
+        <target state="needs-review-translation">Il tuo account</target>
+      </trans-unit>
+      <trans-unit id="f25ce1b8a399bd8621a57427a20039b4b13935db" resname="Security">
+        <source>Security</source>
+        <target state="needs-review-translation">Sicurezza</target>
+      </trans-unit>
+      <trans-unit id="3ab03eac8063ab55da1ec5361a419962aabdd609" resname="% HRmax">
+        <source>% HRmax</source>
+        <target state="needs-review-translation">% Frequenza Cardiaca massima</target>
+      </trans-unit>
+      <trans-unit id="55d5e71db8690aa6984b3d945f28f18c28a765ae" resname="% HRreserve">
+        <source>% HRreserve</source>
+        <target state="needs-review-translation">% Frequenza Cardiaca di riserva (FCmax-FCriposo)</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
