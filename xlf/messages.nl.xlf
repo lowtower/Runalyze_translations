@@ -9437,6 +9437,14 @@
         <source>% HRreserve</source>
         <target state="needs-review-translation">% HFreserve</target>
       </trans-unit>
+      <trans-unit id="af74f7c5362aaee985bf8cda3dd75fc80751ce51" resname="Copy">
+        <source>Copy</source>
+        <target state="needs-review-translation">Kopiëren</target>
+      </trans-unit>
+      <trans-unit id="b7efb76a74598f9f246f303d790fc5073191889d" resname="Outside">
+        <source>Outside</source>
+        <target state="needs-review-translation">Buiten</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
