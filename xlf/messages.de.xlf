@@ -10596,6 +10596,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Intensity</source>
         <target state="needs-review-translation">Intensität</target>
       </trans-unit>
+      <trans-unit id="5f21aae357476b195a7e88b6c3b2a3b478f10423" resname="or drop the files here">
+        <source>or drop the files here</source>
+        <target state="needs-review-translation">oder Dateien hier ablegen</target>
+      </trans-unit>
+      <trans-unit id="f059d5f00cc1852d4f0166e90c8794cdd09a6d70" resname="Remove from the list">
+        <source>Remove from the list</source>
+        <target state="needs-review-translation">Aus der Liste entfernen</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
