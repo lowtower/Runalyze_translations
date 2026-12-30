@@ -110,6 +110,10 @@
         <source>The value {{ value }} is not valid.</source>
         <target state="needs-review-translation">Der Wert {{ value }} ist ungültig.</target>
       </trans-unit>
+      <trans-unit id="e8a611118cdf99bfba8391eab9995df91add3ec2" resname="The terms of use have changed. Reload the page to review them.">
+        <source>The terms of use have changed. Reload the page to review them.</source>
+        <target state="needs-review-translation">Die Nutzungsbedingungen wurden geändert. Lade die Seite neu, um sie zu prüfen.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
