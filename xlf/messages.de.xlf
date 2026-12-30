@@ -10724,6 +10724,42 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Format</source>
         <target state="needs-review-translation">Format</target>
       </trans-unit>
+      <trans-unit id="7ceacdcaab4c898f58352ac7759cc808a85290da" resname="Privacy policy">
+        <source>Privacy policy</source>
+        <target state="needs-review-translation">Datenschutzerklärung</target>
+      </trans-unit>
+      <trans-unit id="90e66aedef245347be06ef35d71ce306d1f8b718" resname="This document is shown in %language% because no translation is available for your language.">
+        <source>This document is shown in %language% because no translation is available for your language.</source>
+        <target state="needs-review-translation">Dieses Dokument ist für deine Sprache nicht verfügbar. Angezeigte Sprache: %language%.</target>
+      </trans-unit>
+      <trans-unit id="afda9050047785c49f2dae06039ff76e5df18151" resname="No privacy policy is configured.">
+        <source>No privacy policy is configured.</source>
+        <target state="needs-review-translation">Es ist keine Datenschutzerklärung hinterlegt.</target>
+      </trans-unit>
+      <trans-unit id="26b06dbb85ad6576e15b9fde4a73bb7b56aea6ee" resname="Registration requires acceptance when terms are configured in any language.">
+        <source>Registration requires acceptance when terms are configured in any language.</source>
+        <target state="needs-review-translation">Bei der Registrierung ist eine Zustimmung erforderlich, sobald Nutzungsbedingungen in einer Sprache hinterlegt sind.</target>
+      </trans-unit>
+      <trans-unit id="5bf0411c5d05eb681f9cb2e8a0ff01a03f0efddb" resname="The privacy policy is published for all visitors, without a separate acceptance checkbox.">
+        <source>The privacy policy is published for all visitors, without a separate acceptance checkbox.</source>
+        <target state="needs-review-translation">Die Datenschutzerklärung ist für alle Besucher öffentlich einsehbar, ohne ein separates Kontrollkästchen zur Zustimmung.</target>
+      </trans-unit>
+      <trans-unit id="07d9704bfb724883e4eb409067ad71eeadf1c199" resname="Leave the text empty for this language to use another published language. HTML allows basic formatting and links; unsafe elements and attributes are removed.">
+        <source>Leave the text empty for this language to use another published language. HTML allows basic formatting and links; unsafe elements and attributes are removed.</source>
+        <target state="needs-review-translation">Lass das Textfeld für diese Sprache leer, um eine andere veröffentlichte Sprachversion zu verwenden. HTML ermöglicht grundlegende Formatierungen und Links. Unsichere Elemente und Attribute werden entfernt.</target>
+      </trans-unit>
+      <trans-unit id="8b672c0928f32f00fb1517313a0ce368d106c056" resname="View published privacy policy">
+        <source>View published privacy policy</source>
+        <target state="needs-review-translation">Veröffentlichte Datenschutzerklärung anzeigen</target>
+      </trans-unit>
+      <trans-unit id="2d0dbf1a00fcc6d72b506a107294bf443b56a6d7" resname="The privacy policy has been saved.">
+        <source>The privacy policy has been saved.</source>
+        <target state="needs-review-translation">Die Datenschutzerklärung wurde gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="607a11b100daed90cce9eec01843a6b20d0bea77" resname="The text is too long after HTML sanitization.">
+        <source>The text is too long after HTML sanitization.</source>
+        <target state="needs-review-translation">Der Text ist nach der HTML-Bereinigung zu lang.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
