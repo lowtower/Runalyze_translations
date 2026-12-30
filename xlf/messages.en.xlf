@@ -10642,6 +10642,102 @@
         <source>Outside</source>
         <target state="needs-review-translation">Outside</target>
       </trans-unit>
+      <trans-unit id="bd5f53a47b412cc73705b585fdc405d00dac4aa2" resname="The terms below are shown to new users. Leave the text empty if registration does not require accepting terms. HTML allows basic formatting and links; unsafe elements and attributes are removed.">
+        <source>The terms below are shown to new users. Leave the text empty if registration does not require accepting terms. HTML allows basic formatting and links; unsafe elements and attributes are removed.</source>
+        <target state="needs-review-translation">The terms below are shown to new users. Leave the text empty if registration does not require accepting terms. HTML allows basic formatting and links; unsafe elements and attributes are removed.</target>
+      </trans-unit>
+      <trans-unit id="2c95d26b86617c78386d1026bd11f4dd7a3a2e25" resname="View published terms">
+        <source>View published terms</source>
+        <target state="needs-review-translation">View published terms</target>
+      </trans-unit>
+      <trans-unit id="30ce4cb25faae86427d8ac22e8f50a0a74f3f393" resname="Issues">
+        <source>Issues</source>
+        <target state="needs-review-translation">Issues</target>
+      </trans-unit>
+      <trans-unit id="164b3d4809f98d0458414f1bf9cf3c9dcba16bb5" resname="Changelog">
+        <source>Changelog</source>
+        <target state="needs-review-translation">Changelog</target>
+      </trans-unit>
+      <trans-unit id="aa636d64869928622347b0ebd93665113e78146c" resname="Licensing">
+        <source>Licensing</source>
+        <target state="needs-review-translation">Licensing</target>
+      </trans-unit>
+      <trans-unit id="ba7357ca12f55ac827f6b1ad4830f956575d044f" resname="There is no single license for the combined application. The following inventory lists dependency licenses, not a license grant for RUNALYZE.">
+        <source>There is no single license for the combined application. The following inventory lists dependency licenses, not a license grant for RUNALYZE.</source>
+        <target state="needs-review-translation">There is no single license for the combined application. The following inventory lists dependency licenses, not a license grant for RUNALYZE.</target>
+      </trans-unit>
+      <trans-unit id="33e9388f7f51e0265e67e9d7c2dd709d85852fc4" resname="License scope">
+        <source>License scope</source>
+        <target state="needs-review-translation">License scope</target>
+      </trans-unit>
+      <trans-unit id="6717e9de732cf2ba533a095c24874ad358608c49" resname="Component inventory and sources">
+        <source>Component inventory and sources</source>
+        <target state="needs-review-translation">Component inventory and sources</target>
+      </trans-unit>
+      <trans-unit id="9b5d6ec5e29115c0572f56780320124488738316" resname="Third-party license texts">
+        <source>Third-party license texts</source>
+        <target state="needs-review-translation">Third-party license texts</target>
+      </trans-unit>
+      <trans-unit id="2aee4eb7f59fb05f5f9475012c5a499a5bf14a7f" resname="Additional notices">
+        <source>Additional notices</source>
+        <target state="needs-review-translation">Additional notices</target>
+      </trans-unit>
+      <trans-unit id="78eb5045ef374f131c849ad442f2847915395db8" resname="PHP dependencies">
+        <source>PHP dependencies</source>
+        <target state="needs-review-translation">PHP dependencies</target>
+      </trans-unit>
+      <trans-unit id="77d21d0a48c36274c50d5752ab05b131fe07079e" resname="Production packages from composer.lock. See the component inventory for licenses not declared in the lockfile.">
+        <source>Production packages from composer.lock. See the component inventory for licenses not declared in the lockfile.</source>
+        <target state="needs-review-translation">Production packages from composer.lock. See the component inventory for licenses not declared in the lockfile.</target>
+      </trans-unit>
+      <trans-unit id="8a0abb4c32238892ab162ad43f883d4bf9e6f791" resname="Frontend dependencies">
+        <source>Frontend dependencies</source>
+        <target state="needs-review-translation">Frontend dependencies</target>
+      </trans-unit>
+      <trans-unit id="54bc81f5ca34813aafbc5f7c784a0710c4319f7a" resname="Packages listed in the frontend build license and notice reports.">
+        <source>Packages listed in the frontend build license and notice reports.</source>
+        <target state="needs-review-translation">Packages listed in the frontend build license and notice reports.</target>
+      </trans-unit>
+      <trans-unit id="b3a2b3e151c8fe4a9c9593940dbb0c6a00287c75" resname="Weather data">
+        <source>Weather data</source>
+        <target state="needs-review-translation">Weather data</target>
+      </trans-unit>
+      <trans-unit id="c92c529e0731c57efd7550480196484040b33c3e" resname="Component">
+        <source>Component</source>
+        <target state="needs-review-translation">Component</target>
+      </trans-unit>
+      <trans-unit id="2da600bf9404843107a9531694f654e5662959e0" resname="Version">
+        <source>Version</source>
+        <target state="needs-review-translation">Version</target>
+      </trans-unit>
+      <trans-unit id="3229609e15436ec51bcf00818a69a84dbc58a0c2" resname="License">
+        <source>License</source>
+        <target state="needs-review-translation">License</target>
+      </trans-unit>
+      <trans-unit id="c5d7de528c025a5f4ac7c695a6c967b1180fb3dc" resname="Not declared">
+        <source>Not declared</source>
+        <target state="needs-review-translation">Not declared</target>
+      </trans-unit>
+      <trans-unit id="34e88b90a47f77f96355c028adfafe5df806a7e3" resname="No terms of use are configured.">
+        <source>No terms of use are configured.</source>
+        <target state="needs-review-translation">No terms of use are configured.</target>
+      </trans-unit>
+      <trans-unit id="78f2f580ca94c70ba736830a82a28957cbe07bee" resname="The terms of use have been saved.">
+        <source>The terms of use have been saved.</source>
+        <target state="needs-review-translation">The terms of use have been saved.</target>
+      </trans-unit>
+      <trans-unit id="1a78a63bf62b50c6eb40a844d00833e300757429" resname="The terms of use are too long after HTML sanitization.">
+        <source>The terms of use are too long after HTML sanitization.</source>
+        <target state="needs-review-translation">The terms of use are too long after HTML sanitization.</target>
+      </trans-unit>
+      <trans-unit id="9580fcbce0c31ceaa47eb583e5f7ce637fdc8a0a" resname="Plain text">
+        <source>Plain text</source>
+        <target state="needs-review-translation">Plain text</target>
+      </trans-unit>
+      <trans-unit id="041a5dec481d6bf0724caeaa84bc135d7d9062d4" resname="Format">
+        <source>Format</source>
+        <target state="needs-review-translation">Format</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
