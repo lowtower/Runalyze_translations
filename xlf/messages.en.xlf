@@ -10878,6 +10878,26 @@
         <source>High bars are cut off. The tooltip shows all days.</source>
         <target state="needs-review-translation">High bars are cut off. The tooltip shows all days.</target>
       </trans-unit>
+      <trans-unit id="runalyze-eddington-shown-sports" resname="Sports whose Eddington numbers are shown">
+        <source>Sports whose Eddington numbers are shown</source>
+        <target state="needs-review-translation">Sports whose Eddington numbers are shown</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-in-year" resname="%change% in %year%">
+        <source>%change% in %year%</source>
+        <target state="needs-review-translation">%change% in %year%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-to-year" resname="%change% compared to %year%">
+        <source>%change% compared to %year%</source>
+        <target state="needs-review-translation">%change% compared to %year%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-year-note" resname="The small numbers show the change compared to the year before.">
+        <source>The small numbers show the change compared to the year before.</source>
+        <target state="needs-review-translation">The small numbers show the change compared to the year before.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-season-note" resname="The small numbers show the change compared to the season before.">
+        <source>The small numbers show the change compared to the season before.</source>
+        <target state="needs-review-translation">The small numbers show the change compared to the season before.</target>
+      </trans-unit>
       <trans-unit id="runalyze-eddington-days-reached" resname="Days reached">
         <source>Days reached</source>
         <target state="needs-review-translation">Days reached</target>

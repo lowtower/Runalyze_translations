@@ -10864,6 +10864,26 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>High bars are cut off. The tooltip shows all days.</source>
         <target state="needs-review-translation">Hohe Balken sind abgeschnitten. Der Tooltip zeigt alle Tage.</target>
       </trans-unit>
+      <trans-unit id="runalyze-eddington-shown-sports" resname="Sports whose Eddington numbers are shown">
+        <source>Sports whose Eddington numbers are shown</source>
+        <target state="needs-review-translation">Sportarten, deren Eddingtonzahlen angezeigt werden</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-in-year" resname="%change% in %year%">
+        <source>%change% in %year%</source>
+        <target state="needs-review-translation">%change% in %year%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-to-year" resname="%change% compared to %year%">
+        <source>%change% compared to %year%</source>
+        <target state="needs-review-translation">%change% gegenüber %year%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-year-note" resname="The small numbers show the change compared to the year before.">
+        <source>The small numbers show the change compared to the year before.</source>
+        <target state="needs-review-translation">Die kleinen Zahlen zeigen die Veränderung gegenüber dem Vorjahr.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-season-note" resname="The small numbers show the change compared to the season before.">
+        <source>The small numbers show the change compared to the season before.</source>
+        <target state="needs-review-translation">Die kleinen Zahlen zeigen die Veränderung gegenüber der Vorsaison.</target>
+      </trans-unit>
       <trans-unit id="runalyze-eddington-days-reached" resname="Days reached">
         <source>Days reached</source>
         <target state="needs-review-translation">Erreichte Tage</target>
