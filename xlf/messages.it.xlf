@@ -9454,6 +9454,10 @@
         <source>Please select at least one task.</source>
         <target state="needs-review-translation">Seleziona almeno un'attività.</target>
       </trans-unit>
+      <trans-unit id="8f26c6520d61588a9757bc182157c4497628e871" resname="Loading">
+        <source>Loading</source>
+        <target state="needs-review-translation">Caricamento</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
