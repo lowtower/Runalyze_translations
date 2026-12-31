@@ -10846,6 +10846,66 @@
         <source>File name</source>
         <target state="needs-review-translation">File name</target>
       </trans-unit>
+      <trans-unit id="runalyze-eddington-number" resname="Eddington number">
+        <source>Eddington number</source>
+        <target state="needs-review-translation">Eddington number</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-description" resname="Your Eddington numbers for distance, duration, elevation and TRIMP.">
+        <source>Your Eddington numbers for distance, duration, elevation and TRIMP.</source>
+        <target state="needs-review-translation">Your Eddington numbers for distance, duration, elevation and TRIMP.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-explanation" resname="An Eddington number of 20 means that you reached at least the value 20 on at least 20 days, for example 20 %unit%. All activities of a sport on one day are added up.">
+        <source>An Eddington number of 20 means that you reached at least the value 20 on at least 20 days, for example 20 %unit%. All activities of a sport on one day are added up.</source>
+        <target state="needs-review-translation">An Eddington number of 20 means that you reached at least the value 20 on at least 20 days, for example 20 %unit%. All activities of a sport on one day are added up.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-missing-days" resname="%count% more day for %next%|%count% more days for %next%">
+        <source>%count% more day for %next%|%count% more days for %next%</source>
+        <target state="needs-review-translation">%count% more day for %next%|%count% more days for %next%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-season-start" resname="First month of the season">
+        <source>First month of the season</source>
+        <target state="needs-review-translation">First month of the season</target>
+      </trans-unit>
+      <trans-unit id="runalyze-season-help" resname="Statistics per season start with this month. January means that the season is the calendar year.">
+        <source>Statistics per season start with this month. January means that the season is the calendar year.</source>
+        <target state="needs-review-translation">Statistics per season start with this month. January means that the season is the calendar year.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-chart" resname="Each bar shows on how many days you reached at least this value. Your Eddington number is the last bar that reaches the line of the needed days.">
+        <source>Each bar shows on how many days you reached at least this value. Your Eddington number is the last bar that reaches the line of the needed days.</source>
+        <target state="needs-review-translation">Each bar shows on how many days you reached at least this value. Your Eddington number is the last bar that reaches the line of the needed days.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-cut-bars" resname="High bars are cut off. The tooltip shows all days.">
+        <source>High bars are cut off. The tooltip shows all days.</source>
+        <target state="needs-review-translation">High bars are cut off. The tooltip shows all days.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-shown-sports" resname="Sports whose Eddington numbers are shown">
+        <source>Sports whose Eddington numbers are shown</source>
+        <target state="needs-review-translation">Sports whose Eddington numbers are shown</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-in-year" resname="%change% in %year%">
+        <source>%change% in %year%</source>
+        <target state="needs-review-translation">%change% in %year%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-to-year" resname="%change% compared to %year%">
+        <source>%change% compared to %year%</source>
+        <target state="needs-review-translation">%change% compared to %year%</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-year-note" resname="The small numbers show the change compared to the year before.">
+        <source>The small numbers show the change compared to the year before.</source>
+        <target state="needs-review-translation">The small numbers show the change compared to the year before.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-change-season-note" resname="The small numbers show the change compared to the season before.">
+        <source>The small numbers show the change compared to the season before.</source>
+        <target state="needs-review-translation">The small numbers show the change compared to the season before.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-days-reached" resname="Days reached">
+        <source>Days reached</source>
+        <target state="needs-review-translation">Days reached</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-days-needed" resname="Days needed">
+        <source>Days needed</source>
+        <target state="needs-review-translation">Days needed</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
