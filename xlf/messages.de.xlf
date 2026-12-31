@@ -10836,13 +10836,13 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Eddington number</source>
         <target state="needs-review-translation">Eddingtonzahl</target>
       </trans-unit>
-      <trans-unit id="runalyze-eddington-description" resname="Your Eddington number for each sport: in total, per year and per season.">
-        <source>Your Eddington number for each sport: in total, per year and per season.</source>
-        <target state="needs-review-translation">Deine Eddingtonzahl für jede Sportart: insgesamt, pro Jahr und pro Saison.</target>
+      <trans-unit id="runalyze-eddington-description" resname="Your Eddington numbers for distance, duration, elevation and TRIMP.">
+        <source>Your Eddington numbers for distance, duration, elevation and TRIMP.</source>
+        <target state="needs-review-translation">Deine Eddingtonzahlen für Distanz, Dauer, Höhenmeter und TRIMP.</target>
       </trans-unit>
-      <trans-unit id="runalyze-eddington-explanation" resname="The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.">
-        <source>The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.</source>
-        <target state="needs-review-translation">Die Eddingtonzahl ist die größte Zahl E, für die du an mindestens E Tagen mindestens E %unit% zurückgelegt hast. Alle Aktivitäten einer Sportart an einem Tag werden zusammengezählt.</target>
+      <trans-unit id="runalyze-eddington-explanation" resname="An Eddington number of 20 means that you reached at least the value 20 on at least 20 days, for example 20 %unit%. All activities of a sport on one day are added up.">
+        <source>An Eddington number of 20 means that you reached at least the value 20 on at least 20 days, for example 20 %unit%. All activities of a sport on one day are added up.</source>
+        <target state="needs-review-translation">Eine Eddingtonzahl von 20 bedeutet, dass du an mindestens 20 Tagen mindestens den Wert 20 erreicht hast, zum Beispiel 20 %unit%. Alle Aktivitäten einer Sportart an einem Tag werden zusammengezählt.</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-missing-days" resname="%count% more day for %next%|%count% more days for %next%">
         <source>%count% more day for %next%|%count% more days for %next%</source>
@@ -10856,13 +10856,9 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Statistics per season start with this month. January means that the season is the calendar year.</source>
         <target state="needs-review-translation">Auswertungen pro Saison beginnen mit diesem Monat. Bei Januar entspricht die Saison dem Kalenderjahr.</target>
       </trans-unit>
-      <trans-unit id="runalyze-season-hint" resname="You can choose the first month of the season in the settings of each sport.">
-        <source>You can choose the first month of the season in the settings of each sport.</source>
-        <target state="needs-review-translation">Den ersten Monat der Saison kannst du in den Einstellungen jeder Sportart festlegen.</target>
-      </trans-unit>
-      <trans-unit id="runalyze-eddington-chart" resname="Each bar shows on how many days you covered at least this distance. Your Eddington number is the last bar that reaches the line of the needed days.">
-        <source>Each bar shows on how many days you covered at least this distance. Your Eddington number is the last bar that reaches the line of the needed days.</source>
-        <target state="needs-review-translation">Jeder Balken zeigt, an wie vielen Tagen du mindestens diese Distanz geschafft hast. Deine Eddingtonzahl ist der letzte Balken, der die Linie der nötigen Tage erreicht.</target>
+      <trans-unit id="runalyze-eddington-chart" resname="Each bar shows on how many days you reached at least this value. Your Eddington number is the last bar that reaches the line of the needed days.">
+        <source>Each bar shows on how many days you reached at least this value. Your Eddington number is the last bar that reaches the line of the needed days.</source>
+        <target state="needs-review-translation">Jeder Balken zeigt, an wie vielen Tagen du mindestens diesen Wert erreicht hast. Deine Eddingtonzahl ist der letzte Balken, der die Linie der nötigen Tage erreicht.</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-cut-bars" resname="High bars are cut off. The tooltip shows all days.">
         <source>High bars are cut off. The tooltip shows all days.</source>
