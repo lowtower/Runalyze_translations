@@ -10848,43 +10848,47 @@
       </trans-unit>
       <trans-unit id="runalyze-eddington-number" resname="Eddington number">
         <source>Eddington number</source>
-        <target>Eddington number</target>
+        <target state="needs-review-translation">Eddington number</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-description" resname="Your Eddington number for each sport: in total, per year and per season.">
         <source>Your Eddington number for each sport: in total, per year and per season.</source>
-        <target>Your Eddington number for each sport: in total, per year and per season.</target>
+        <target state="needs-review-translation">Your Eddington number for each sport: in total, per year and per season.</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-explanation" resname="The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.">
         <source>The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.</source>
-        <target>The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.</target>
+        <target state="needs-review-translation">The Eddington number is the largest number E for which you covered at least E %unit% on at least E days. All activities of a sport on one day are added up.</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-missing-days" resname="%count% more day for %next%|%count% more days for %next%">
         <source>%count% more day for %next%|%count% more days for %next%</source>
-        <target>%count% more day for %next%|%count% more days for %next%</target>
+        <target state="needs-review-translation">%count% more day for %next%|%count% more days for %next%</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-season-start" resname="First month of the season">
         <source>First month of the season</source>
-        <target>First month of the season</target>
+        <target state="needs-review-translation">First month of the season</target>
       </trans-unit>
       <trans-unit id="runalyze-season-help" resname="Statistics per season start with this month. January means that the season is the calendar year.">
         <source>Statistics per season start with this month. January means that the season is the calendar year.</source>
-        <target>Statistics per season start with this month. January means that the season is the calendar year.</target>
+        <target state="needs-review-translation">Statistics per season start with this month. January means that the season is the calendar year.</target>
       </trans-unit>
       <trans-unit id="runalyze-season-hint" resname="You can choose the first month of the season in the settings of each sport.">
         <source>You can choose the first month of the season in the settings of each sport.</source>
-        <target>You can choose the first month of the season in the settings of each sport.</target>
+        <target state="needs-review-translation">You can choose the first month of the season in the settings of each sport.</target>
       </trans-unit>
-      <trans-unit id="runalyze-eddington-chart" resname="The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.">
-        <source>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</source>
-        <target>The curve shows on how many days you covered at least each distance. It crosses the line of the needed days at your Eddington number.</target>
+      <trans-unit id="runalyze-eddington-chart" resname="Each bar shows on how many days you covered at least this distance. Your Eddington number is the last bar that reaches the line of the needed days.">
+        <source>Each bar shows on how many days you covered at least this distance. Your Eddington number is the last bar that reaches the line of the needed days.</source>
+        <target state="needs-review-translation">Each bar shows on how many days you covered at least this distance. Your Eddington number is the last bar that reaches the line of the needed days.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-eddington-cut-bars" resname="High bars are cut off. The tooltip shows all days.">
+        <source>High bars are cut off. The tooltip shows all days.</source>
+        <target state="needs-review-translation">High bars are cut off. The tooltip shows all days.</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-days-reached" resname="Days reached">
         <source>Days reached</source>
-        <target>Days reached</target>
+        <target state="needs-review-translation">Days reached</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-days-needed" resname="Days needed">
         <source>Days needed</source>
-        <target>Days needed</target>
+        <target state="needs-review-translation">Days needed</target>
       </trans-unit>
     </body>
   </file>
