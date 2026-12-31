@@ -9513,6 +9513,10 @@
         <source>Not shown, because they have less than 0.2 points: %count%</source>
         <target state="needs-review-translation">Niet getoond, omdat ze minder dan 0,2 punten hebben: %count%</target>
       </trans-unit>
+      <trans-unit id="09979a78c9954035af250cb7f4619ed9d606f0ef" resname="File name">
+        <source>File name</source>
+        <target state="needs-review-translation">Bestandsnaam</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
