@@ -9510,6 +9510,10 @@
         <source>Not shown, because they have less than 0.2 points: %count%</source>
         <target state="needs-review-translation">No se muestran por tener menos de 0,2 puntos: %count%</target>
       </trans-unit>
+      <trans-unit id="09979a78c9954035af250cb7f4619ed9d606f0ef" resname="File name">
+        <source>File name</source>
+        <target state="needs-review-translation">Nombre del archivo</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
