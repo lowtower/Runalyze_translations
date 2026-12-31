@@ -6790,15 +6790,15 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="cdef66693b3055645e133bb174191816fc247cbc" resname="Last 10 training weeks">
         <source>Last 10 training weeks</source>
-        <target>Letzten 10 Trainingswochen</target>
+        <target state="needs-review-translation">Letzte 10 Trainingswochen</target>
       </trans-unit>
       <trans-unit id="0245d916ff7c124577899bd355d8ac6058ecf0b2" resname="Last 12 months">
         <source>Last 12 months</source>
-        <target>Letzten 12 Monate</target>
+        <target state="needs-review-translation">Letzte 12 Monate</target>
       </trans-unit>
       <trans-unit id="14d5436cdf0b9194c5699f78c0bc88fca7bba612" resname="Last 6 months">
         <source>Last 6 months</source>
-        <target>Letzten 6 Monate</target>
+        <target state="needs-review-translation">Letzte 6 Monate</target>
       </trans-unit>
       <trans-unit id="10ab4cce61f557001d1d06f7ca572a9d87d3125f" resname="Last half year">
         <source>Last half year</source>
@@ -6858,7 +6858,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="46f745420ee3b25d34bb363040460962485be061" resname="Longest activities">
         <source>Longest activities</source>
-        <target>Längsten Trainings</target>
+        <target state="needs-review-translation">Längste Trainings</target>
       </trans-unit>
       <trans-unit id="8ce94e6814ce602950db0834ee01fc8dfbec7dac" resname="Lowest heart rate zone">
         <source>Lowest heart rate zone</source>
@@ -7058,7 +7058,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a959f07a534887527739fa6ba43e99741059a2b4" resname="Most elevation">
         <source>Most elevation</source>
-        <target>Meisten Höhenmeter</target>
+        <target state="needs-review-translation">Meiste Höhenmeter</target>
       </trans-unit>
       <trans-unit id="47a9869c93948f6d296123a4e69cf5929eb44cf2" resname="Most frequent places">
         <source>Most frequent places</source>
@@ -7066,11 +7066,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="7c30b4350543b06abeb48bea9b424deaae5c56bf" resname="Most frequent routes">
         <source>Most frequent routes</source>
-        <target>Häufigsten Strecken</target>
+        <target state="needs-review-translation">Häufigste Strecken</target>
       </trans-unit>
       <trans-unit id="50b1932bbd73410ced860eb41409e7e4bb4c1b91" resname="Most kilometers">
         <source>Most kilometers</source>
-        <target>Trainingsreichsten Laufphasen</target>
+        <target state="needs-review-translation">Trainingsreichste Laufphasen</target>
       </trans-unit>
       <trans-unit id="342b8f8f23bcaca9e67a94bfceb2b1ce2d079d32" resname="Most windy activities">
         <source>Most windy activities</source>
