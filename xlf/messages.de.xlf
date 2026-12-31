@@ -4913,7 +4913,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="7cc73f637d7634fd0b4b3baab8388647997f7d22" resname="corrected">
         <source>corrected</source>
-        <target>korrgiert</target>
+        <target>korrigiert</target>
         <jms:reference-file line="32">/Resources/views/tools/vo2max_analysis.html.twig</jms:reference-file>
         <jms:reference-file line="33">/Resources/views/tools/vo2max_analysis.html.twig</jms:reference-file>
       </trans-unit>
@@ -10759,6 +10759,18 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="607a11b100daed90cce9eec01843a6b20d0bea77" resname="The text is too long after HTML sanitization.">
         <source>The text is too long after HTML sanitization.</source>
         <target state="needs-review-translation">Der Text ist nach der HTML-Bereinigung zu lang.</target>
+      </trans-unit>
+      <trans-unit id="a2a5bdeca9391be1e0cdff1c19895bae7fadc2c2" resname="Sort by">
+        <source>Sort by</source>
+        <target state="needs-review-translation">Sortieren nach</target>
+      </trans-unit>
+      <trans-unit id="e06ae0350b6055739db6c3ebe65be2d70ddcecd6" resname="This analysis requires JavaScript.">
+        <source>This analysis requires JavaScript.</source>
+        <target state="needs-review-translation">Diese Analyse benötigt JavaScript.</target>
+      </trans-unit>
+      <trans-unit id="041929fddc03072103d03ce87fcaf60fe2543e2c" resname="Please select at least one task.">
+        <source>Please select at least one task.</source>
+        <target state="needs-review-translation">Bitte wähle mindestens eine Aufgabe aus.</target>
       </trans-unit>
     </body>
   </file>
