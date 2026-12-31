@@ -10774,6 +10774,18 @@
         <source>The text is too long after HTML sanitization.</source>
         <target state="needs-review-translation">The text is too long after HTML sanitization.</target>
       </trans-unit>
+      <trans-unit id="a2a5bdeca9391be1e0cdff1c19895bae7fadc2c2" resname="Sort by">
+        <source>Sort by</source>
+        <target state="needs-review-translation">Sort by</target>
+      </trans-unit>
+      <trans-unit id="e06ae0350b6055739db6c3ebe65be2d70ddcecd6" resname="This analysis requires JavaScript.">
+        <source>This analysis requires JavaScript.</source>
+        <target state="needs-review-translation">This analysis requires JavaScript.</target>
+      </trans-unit>
+      <trans-unit id="041929fddc03072103d03ce87fcaf60fe2543e2c" resname="Please select at least one task.">
+        <source>Please select at least one task.</source>
+        <target state="needs-review-translation">Please select at least one task.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
