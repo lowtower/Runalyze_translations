@@ -4,111 +4,115 @@
     <body>
       <trans-unit id="950a49f8afc6c5ee063a057d5cbfded4304c0aa0" resname="The email '{{ value }}' is not a valid email.">
         <source>The email '{{ value }}' is not a valid email.</source>
-        <target>The email '{{ value }}' is not a valid email.</target>
+        <target state="needs-review-translation">The email '{{ value }}' is not a valid email.</target>
       </trans-unit>
       <trans-unit id="f18324c8c48249bfd03d015869c8050798604125" resname="Please enter a name.">
         <source>Please enter a name.</source>
-        <target>Please enter a name.</target>
+        <target state="needs-review-translation">Please enter a name.</target>
       </trans-unit>
       <trans-unit id="1dcc10590205eb440be6446051570a6e28fef501" resname="You need to choose a sport.">
         <source>You need to choose a sport.</source>
-        <target>You need to choose a sport.</target>
+        <target state="needs-review-translation">You need to choose a sport.</target>
       </trans-unit>
       <trans-unit id="49950e403472e8f4cd3028a6d147f38a9d050a39" resname="Every activity needs a time">
         <source>Every activity needs a time</source>
-        <target>Every activity needs a time</target>
+        <target state="needs-review-translation">Every activity needs a time</target>
       </trans-unit>
       <trans-unit id="9cdd85761ddac9006ce718bf493efc49960a9c39" resname="Your average heartrate must be between {{ min }} and {{ max }} bpm">
         <source>Your average heartrate must be between {{ min }} and {{ max }} bpm</source>
-        <target>Your average heartrate must be between {{ min }} and {{ max }} bpm</target>
+        <target state="needs-review-translation">Your average heartrate must be between {{ min }} and {{ max }} bpm</target>
       </trans-unit>
       <trans-unit id="ff9496073ba41ab11d4b7eb8acefa888a73650ce" resname="Your maximum heartrate must be between {{ min }} and {{ max }} bpm">
         <source>Your maximum heartrate must be between {{ min }} and {{ max }} bpm</source>
-        <target>Your maximum heartrate must be between {{ min }} and {{ max }} bpm</target>
+        <target state="needs-review-translation">Your maximum heartrate must be between {{ min }} and {{ max }} bpm</target>
       </trans-unit>
       <trans-unit id="f83d249b014668c973d2d78c4c7a154f553b85b4" resname="Your average heartrate active rounds must be between {{ min }} and {{ max }} bpm">
         <source>Your average heartrate active rounds must be between {{ min }} and {{ max }} bpm</source>
-        <target>Your average heartrate active rounds must be between {{ min }} and {{ max }} bpm</target>
+        <target state="needs-review-translation">Your average heartrate active rounds must be between {{ min }} and {{ max }} bpm</target>
       </trans-unit>
       <trans-unit id="8d3ca06884935f0862c663489facfab606c7e0a7" resname="Your maximum heart rate must be between {{ min }} and {{ max }} bpm">
         <source>Your maximum heart rate must be between {{ min }} and {{ max }} bpm</source>
-        <target>Your maximum heart rate must be between {{ min }} and {{ max }} bpm</target>
+        <target state="needs-review-translation">Your maximum heart rate must be between {{ min }} and {{ max }} bpm</target>
       </trans-unit>
       <trans-unit id="ae1622309c3632c714b003d789be704422ec0294" resname="The wind direction must be between {{ min }} and {{ max }} degrees">
         <source>The wind direction must be between {{ min }} and {{ max }} degrees</source>
-        <target>The wind direction must be between {{ min }} and {{ max }} degrees</target>
+        <target state="needs-review-translation">The wind direction must be between {{ min }} and {{ max }} degrees</target>
       </trans-unit>
       <trans-unit id="0c75d8aa2af715fb6ae2103a9d35f0dd71270b8d" resname="The humidity must be between {{ min }} and {{ max }}%. Even if it feels higher than this.">
         <source>The humidity must be between {{ min }} and {{ max }}%. Even if it feels higher than this.</source>
-        <target>The humidity must be between {{ min }} and {{ max }}%. Even if it feels higher than this.</target>
+        <target state="needs-review-translation">The humidity must be between {{ min }} and {{ max }}%. Even if it feels higher than this.</target>
       </trans-unit>
       <trans-unit id="14686ac88bed88adf8414a0888d2140dcb2440c0" resname="This mail address is already in use">
         <source>This mail address is already in use</source>
-        <target>This mail address is already in use</target>
+        <target state="needs-review-translation">This mail address is already in use</target>
       </trans-unit>
       <trans-unit id="1cbbf3bd4be2a0a427b1e7e50ccf36b4f7d20b65" resname="This username is already in use">
         <source>This username is already in use</source>
-        <target>This username is already in use</target>
+        <target state="needs-review-translation">This username is already in use</target>
       </trans-unit>
       <trans-unit id="cdfffa5add83a149c7cef6eea9ecf88e13c48b54" resname="Your password must be at least {{ limit }} characters long">
         <source>Your password must be at least {{ limit }} characters long</source>
-        <target>Your password must be at least {{ limit }} characters long</target>
+        <target state="needs-review-translation">Your password must be at least {{ limit }} characters long</target>
       </trans-unit>
       <trans-unit id="1e3504bef6d43c84d75af79a0be0f35cdf19ca8e" resname="You need to enter a username.">
         <source>You need to enter a username.</source>
-        <target>You need to enter a username.</target>
+        <target state="needs-review-translation">You need to enter a username.</target>
       </trans-unit>
       <trans-unit id="b8953d60222e9518eb7988753c909d0f8db9c9b4" resname="Your username must be at least {{ limit }} characters long">
         <source>Your username must be at least {{ limit }} characters long</source>
-        <target>Your username must be at least {{ limit }} characters long</target>
+        <target state="needs-review-translation">Your username must be at least {{ limit }} characters long</target>
       </trans-unit>
       <trans-unit id="1a1d0e7d1600e90023e12d1f88a4a2bf082639b5" resname="Your username cannot be longer than {{ limit }} characters">
         <source>Your username cannot be longer than {{ limit }} characters</source>
-        <target>Your username cannot be longer than {{ limit }} characters</target>
+        <target state="needs-review-translation">Your username cannot be longer than {{ limit }} characters</target>
       </trans-unit>
       <trans-unit id="f3f27baac965ee5bf63dfef4e7dde82affc7ca65" resname="Besides digits and letters, only the following characters are allowed: . _ -">
         <source>Besides digits and letters, only the following characters are allowed: . _ -</source>
-        <target>Besides digits and letters, only the following characters are allowed: . _ -</target>
+        <target state="needs-review-translation">Besides digits and letters, only the following characters are allowed: . _ -</target>
       </trans-unit>
       <trans-unit id="aa65f06fc48fa5bd6ac82f49c993f537c61009ea" resname="You have to accept our terms of use">
         <source>You have to accept our terms of use</source>
-        <target>You have to accept our terms of use</target>
+        <target state="needs-review-translation">You have to accept our terms of use</target>
       </trans-unit>
       <trans-unit id="2a2f556b3e73e091f1e21b95ae5bbca523ab1a2a" resname="Please enter your current password">
         <source>Please enter your current password</source>
-        <target>Please enter your current password</target>
+        <target state="needs-review-translation">Please enter your current password</target>
       </trans-unit>
       <trans-unit id="4c222964c2306f1d3bea24ebc9c848d2011af8d6" resname="Please enter an abbreviation.">
         <source>Please enter an abbreviation.</source>
-        <target>Please enter an abbreviation.</target>
+        <target state="needs-review-translation">Please enter an abbreviation.</target>
       </trans-unit>
       <trans-unit id="000874a6c0cbfa4b94c100f256f49be7f57cf8d9" resname="Please enter a tag name.">
         <source>Please enter a tag name.</source>
-        <target>Please enter a tag name.</target>
+        <target state="needs-review-translation">Please enter a tag name.</target>
       </trans-unit>
       <trans-unit id="72c19e31f4b0afaddc52e8338d30ed8b5cffd9c3" resname="An empty feedback makes no sense.">
         <source>An empty feedback makes no sense.</source>
-        <target>An empty feedback makes no sense.</target>
+        <target state="needs-review-translation">An empty feedback makes no sense.</target>
       </trans-unit>
       <trans-unit id="a29d6d5aa5131805e60ceac186b93963b5647b68" resname="The password fields must match.">
         <source>The password fields must match.</source>
-        <target>The password fields must match.</target>
+        <target state="needs-review-translation">The password fields must match.</target>
       </trans-unit>
       <trans-unit id="b9797da4dc81ef4395fb49956f1f63936f79663e" resname="The text and the link are too long together.">
         <source>The text and the link are too long together.</source>
-        <target>The text and the link are too long together.</target>
+        <target state="needs-review-translation">The text and the link are too long together.</target>
       </trans-unit>
       <trans-unit id="57dc7734a4144e532fa6c28b081995541950bf97" resname="Disposable email addresses are not permitted: &quot;{{ value }}&quot;">
         <source>Disposable email addresses are not permitted: "{{ value }}"</source>
-        <target>Disposable email addresses are not permitted: "{{ value }}"</target>
+        <target state="needs-review-translation">Disposable email addresses are not permitted: "{{ value }}"</target>
       </trans-unit>
       <trans-unit id="1a76f2d6756d83b0472a1092cbcfd6c6e4e1c74f" resname="Invalid timezone: &quot;{{ value }}&quot;">
         <source>Invalid timezone: "{{ value }}"</source>
-        <target>Invalid timezone: "{{ value }}"</target>
+        <target state="needs-review-translation">Invalid timezone: "{{ value }}"</target>
       </trans-unit>
       <trans-unit id="4406a4aad51ee0938facef4ca11d471610c65ae1" resname="The value {{ value }} is not valid.">
         <source>The value {{ value }} is not valid.</source>
-        <target>The value {{ value }} is not valid.</target>
+        <target state="needs-review-translation">The value {{ value }} is not valid.</target>
+      </trans-unit>
+      <trans-unit id="e8a611118cdf99bfba8391eab9995df91add3ec2" resname="The terms of use have changed. Reload the page to review them.">
+        <source>The terms of use have changed. Reload the page to review them.</source>
+        <target state="needs-review-translation">The terms of use have changed. Reload the page to review them.</target>
       </trans-unit>
     </body>
   </file>

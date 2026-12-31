@@ -4969,7 +4969,7 @@
       </trans-unit>
       <trans-unit id="1758356db21759f7c5a0da9b4dd1db8fd6feab3f" resname="or">
         <source>or</source>
-        <target>or</target>
+        <target state="needs-review-translation">of</target>
         <jms:reference-file line="56">/Resources/views/_macro/form.html.twig</jms:reference-file>
         <jms:reference-file line="41">/Resources/views/login/form.html.twig</jms:reference-file>
         <jms:reference-file line="55">/Resources/views/register/form.html.twig</jms:reference-file>
@@ -5215,7 +5215,7 @@
       </trans-unit>
       <trans-unit id="acb962bc6c232ab58b730ab64901b7c2879c9248" resname="2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.">
         <source>2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.</source>
-        <target>2 uur 's ochtends wordt beschouwd als &lt;em&gt; meest extreme&lt;/em&gt; tijd voor een training.</target>
+        <target state="needs-review-translation">2 uur 's ochtends wordt beschouwd als &lt;em&gt; meest extreme&lt;/em&gt; tijd voor een training.</target>
       </trans-unit>
       <trans-unit id="961444eb258772fabd72f5223c318eec520b3ea3" resname="&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;">
         <source>&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;</source>
@@ -5316,10 +5316,6 @@
       <trans-unit id="384d52ade84b781cb125e25d1ae3674e416626aa" resname="Activity view">
         <source>Activity view</source>
         <target>Activiteitsweergave</target>
-      </trans-unit>
-      <trans-unit id="3bf9cfb64cc8982c1876a77cf749c02b9fde1e30" resname="Activity view: show rows in full height">
-        <source>Activity view: show rows in full height</source>
-        <target>Activiteitsweergave: rijen weergeven in volle hoogte</target>
       </trans-unit>
       <trans-unit id="d2538e80d9c543429375d67ea8305ebdcc7d2039" resname="Acute Training Load">
         <source>Acute Training Load</source>
@@ -5552,10 +5548,6 @@
       <trans-unit id="94d9ab0198034a260271a4a96a5dbc446e8ace48" resname="By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.">
         <source>By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.</source>
         <target>Standaard worden ATL/CTL geschaald op basis van uw historisch maximum. Dit kan tot foute aannames leiden als u overtraind bent. In dat geval moet u deze optie deactiveren.</target>
-      </trans-unit>
-      <trans-unit id="160fa83faa47aa379586205602f07125bc074703" resname="By default e.g. lap data will be scrollable and not shown completely.">
-        <source>By default e.g. lap data will be scrollable and not shown completely.</source>
-        <target>Standaard worden bijvoorbeeld ronde gegevens kompleet getoond en zijn ze scrolbaar.</target>
       </trans-unit>
       <trans-unit id="b9212eda96c4e615fb6e15befc5d15c58725824a" resname="By type">
         <source>By type</source>
@@ -7933,6 +7925,14 @@
         <source>The calculation of elevation data is very difficult - there is not one single solution. Bad gps data can be corrected via srtm-data but these are only available in a 90x90m grid and not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
         <target>Hoogtemeter berekening is erg ingewikkeld omdat het geen "juiste" berekening is. Foutieve gps gegevens kunnen gecorrigeerd worden met SRTM-gegevens, maar deze zijn alleen beschikbaar binnen een raster van 90x90m en zijn niet altijd accuraat. Tevens gebruikt ieder platform een ander algoritme om de hoogte te bepalen (omhoog/omlaag). Daarom heeft u zelf de keuze om het algoritme en de grenswaarden te kiezen, zodat dit past bij uw ervaring.</target>
       </trans-unit>
+      <trans-unit id="c675c3688922fc8d6b8615749e4a27e3a0bdcb8e" resname="The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.">
+        <source>The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
+        <target state="needs-review-translation">Hoogtemeter berekening is erg ingewikkeld omdat het geen "juiste" berekening is. Foutieve gps gegevens kunnen gecorrigeerd worden met hoogtemodellen, maar de resolutie daarvan verschilt per regio en ze zijn niet altijd accuraat. Tevens gebruikt ieder platform een ander algoritme om de hoogte te bepalen (omhoog/omlaag). Daarom heeft u zelf de keuze om het algoritme en de grenswaarden te kiezen, zodat dit past bij uw ervaring.</target>
+      </trans-unit>
+      <trans-unit id="106ef96c67e71b4e94303404c67c17d110da7afa" resname="Terrain Tiles">
+        <source>Terrain Tiles</source>
+        <target state="needs-review-translation">Terreingegevens (Terrain Tiles)</target>
+      </trans-unit>
       <trans-unit id="70fcc1207ea8bdc8a220f372eda3b2c4bdc9ec93" resname="The distance can be corrected by a formula from Peter Greif to adapt for elevation.">
         <source>The distance can be corrected by a formula from Peter Greif to adapt for elevation.</source>
         <target>De afstand kan worden gecorrigeerd met behulp van een formule van Peter Greif, om de hoogte aan te passen.</target>
@@ -8519,7 +8519,7 @@
       </trans-unit>
       <trans-unit id="72279617729102ff18a75e8933455b29ec926434" resname="You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,">
         <source>You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,</source>
-        <target>Je hebt in totaal &lt;strong&gt;%sx&lt;/strong&gt; getraind waarvan &lt;strong&gt;%sx&lt;/strong&gt; met een training partner.</target>
+        <target state="needs-review-translation">Je hebt in totaal &lt;strong&gt;%sx&lt;/strong&gt; getraind waarvan &lt;strong&gt;%sx&lt;/strong&gt; met een training partner.</target>
       </trans-unit>
       <trans-unit id="2d5a7d147b82fa7ab384afd7b78fe5307c5f8616" resname="You have visited %s different places.">
         <source>You have visited %s different places.</source>
@@ -9216,6 +9216,306 @@
       <trans-unit id="runalyze-no-gps-data-available-can-t-compute-laps" resname="No GPS-data available. Can't compute laps.">
         <source>No GPS-data available. Can't compute laps.</source>
         <target>Geen GPS-gegevens beschikbaar. Tussentijden kunnen niet berekend worden.</target>
+      </trans-unit>
+      <trans-unit id="80446347ede53cf9ce56b3d59fda4b5c96dc25c4" resname="Form">
+        <source>Form</source>
+        <target state="needs-review-translation">Formulier</target>
+      </trans-unit>
+      <trans-unit id="4c0ebcfd92a87c1478cb7752daf5e077ff320ed8" resname="FIT original">
+        <source>FIT original</source>
+        <target state="needs-review-translation">FIT-origineel</target>
+      </trans-unit>
+      <trans-unit id="4c2d84e46680b11da55acc228104761daecf760b" resname="The TRIMP concept">
+        <source>The TRIMP concept</source>
+        <target state="needs-review-translation">Het TRIMP-concept</target>
+      </trans-unit>
+      <trans-unit id="9fb59f3498cdfea31d60f2a23d888a704b9805e5" resname="Follow Runalyze on %twitter%, %facebook% or %instagram%.">
+        <source>Follow Runalyze on %twitter%, %facebook% or %instagram%.</source>
+        <target state="needs-review-translation">Volg Runalyze op %twitter%, %facebook% of %instagram%.</target>
+      </trans-unit>
+      <trans-unit id="60867a0974cb2771541499d541da6d3b413c2901" resname="RUNALYZE athlete %username%">
+        <source>RUNALYZE athlete %username%</source>
+        <target state="needs-review-translation">RUNALYZE-atleet %username%</target>
+      </trans-unit>
+      <trans-unit id="5ce22fdbe5a161a541e7814392fd531ce36c8eb0" resname="The file is too large or contains too much data.">
+        <source>The file is too large or contains too much data.</source>
+        <target state="needs-review-translation">Het bestand is te groot of bevat te veel gegevens.</target>
+      </trans-unit>
+      <trans-unit id="40b6d592ac7418b9b0f59fd64c74db668d04d2f9" resname="The file format is not supported, or the file contains no activity data.">
+        <source>The file format is not supported, or the file contains no activity data.</source>
+        <target state="needs-review-translation">Het bestandsformaat wordt niet ondersteund of het bestand bevat geen activiteitsgegevens.</target>
+      </trans-unit>
+      <trans-unit id="080793e56e9f7a6016dd82330c58a1d65e46371b" resname="The server is not set up correctly for this file type. Please inform the administrator.">
+        <source>The server is not set up correctly for this file type. Please inform the administrator.</source>
+        <target state="needs-review-translation">De server is niet goed ingesteld voor dit bestandstype. Informeer de beheerder.</target>
+      </trans-unit>
+      <trans-unit id="67bc2c13241caa7263a9030534c4dc8c79f433b2" resname="The file could not be read completely.">
+        <source>The file could not be read completely.</source>
+        <target state="needs-review-translation">Het bestand kon niet volledig worden gelezen.</target>
+      </trans-unit>
+      <trans-unit id="6a3553572bb98111ac6c4c6eab076068dc86f6af" resname="The file is damaged or contains invalid values.">
+        <source>The file is damaged or contains invalid values.</source>
+        <target state="needs-review-translation">Het bestand is beschadigd of bevat ongeldige waarden.</target>
+      </trans-unit>
+      <trans-unit id="1c7b5c731ba30e1d051b897c3fd2b2f9d3a6b51e" resname="The file could not be imported.">
+        <source>The file could not be imported.</source>
+        <target state="needs-review-translation">Het bestand kon niet worden geïmporteerd.</target>
+      </trans-unit>
+      <trans-unit id="runalyze-and" resname="and">
+        <source>and</source>
+        <target state="needs-review-translation">en</target>
+      </trans-unit>
+      <trans-unit id="a8212f9bf639eb29d1e9572a9b9325ec8febbb76" resname="Add a tag">
+        <source>Add a tag</source>
+        <target state="needs-review-translation">Tag toevoegen</target>
+      </trans-unit>
+      <trans-unit id="9b5ac50cbae0625ec60cf768e50634e776af8dc7" resname="There was an error">
+        <source>There was an error</source>
+        <target state="needs-review-translation">Er is een fout opgetreden</target>
+      </trans-unit>
+      <trans-unit id="ce58efaf049ff4a8a4821ce2f5999c286cf98fd5" resname="No results match">
+        <source>No results match</source>
+        <target state="needs-review-translation">Geen resultaten voor</target>
+      </trans-unit>
+      <trans-unit id="e83cc9d0fa8d5d8a65c9b6e4aadd9f57ff7df2af" resname="Select some options">
+        <source>Select some options</source>
+        <target state="needs-review-translation">Selecteer opties</target>
+      </trans-unit>
+      <trans-unit id="285cc7fd9a74af5944d7f446e0c93db31c7c26f9" resname="An unknown error occurred.">
+        <source>An unknown error occurred.</source>
+        <target state="needs-review-translation">Er is een onbekende fout opgetreden.</target>
+      </trans-unit>
+      <trans-unit id="9f68bf9f2f9561ec4f7a1520c7de586c010c60ea" resname="no data available for this location/time">
+        <source>no data available for this location/time</source>
+        <target state="needs-review-translation">geen gegevens beschikbaar voor deze locatie/dit tijdstip</target>
+      </trans-unit>
+      <trans-unit id="fdbb8eab8e88e26eb2723a56dc5ef54dbe83fcee" resname="only provides current conditions; this activity is too old for that">
+        <source>only provides current conditions; this activity is too old for that</source>
+        <target state="needs-review-translation">levert alleen actuele omstandigheden; deze activiteit is daarvoor te oud</target>
+      </trans-unit>
+      <trans-unit id="bb08d10b00a6114f53ac03b662cd5c0fa2fadf2c" resname="Fullscreen">
+        <source>Fullscreen</source>
+        <target state="needs-review-translation">Volledig scherm</target>
+      </trans-unit>
+      <trans-unit id="57f5f5efbc5990f5230aa95359042338b856707b" resname="Menu">
+        <source>Menu</source>
+        <target state="needs-review-translation">Menu</target>
+      </trans-unit>
+      <trans-unit id="6c9fc990898478022834278db2a52594773d2b71" resname="Close menu">
+        <source>Close menu</source>
+        <target state="needs-review-translation">Menu sluiten</target>
+      </trans-unit>
+      <trans-unit id="efd197f3fce450112a4bdd0c3db3118a46b8002c" resname="Main navigation">
+        <source>Main navigation</source>
+        <target state="needs-review-translation">Hoofdnavigatie</target>
+      </trans-unit>
+      <trans-unit id="71b0c5de1cca7dcb27ade2d89de7d222a39f71e2" resname="Quick navigation">
+        <source>Quick navigation</source>
+        <target state="needs-review-translation">Snelle navigatie</target>
+      </trans-unit>
+      <trans-unit id="7e0dd6dd38fae6b79335ba3e4b028d354e97653e" resname="Select an activity to see its details.">
+        <source>Select an activity to see its details.</source>
+        <target state="needs-review-translation">Selecteer een activiteit om de details te bekijken.</target>
+      </trans-unit>
+      <trans-unit id="b4f57cd0cd5c7d88461c1718646713dea47a36c9" resname="Move up">
+        <source>Move up</source>
+        <target state="needs-review-translation">Omhoog verplaatsen</target>
+      </trans-unit>
+      <trans-unit id="260ff8ae7182fc851337b6b2fdb25f8cac2b8d47" resname="Move down">
+        <source>Move down</source>
+        <target state="needs-review-translation">Omlaag verplaatsen</target>
+      </trans-unit>
+      <trans-unit id="a5039346e88551e026edf2a603bb0c588fc208ad" resname="Best time">
+        <source>Best time</source>
+        <target state="needs-review-translation">Beste tijd</target>
+      </trans-unit>
+      <trans-unit id="7b72883e078a6858cf0c79bf3e93e72e765e9ada" resname="This week">
+        <source>This week</source>
+        <target state="needs-review-translation">Deze week</target>
+      </trans-unit>
+      <trans-unit id="c4970e09294ae8ccdbb8139a7d692cb734d1aae7" resname="Previous week">
+        <source>Previous week</source>
+        <target state="needs-review-translation">Vorige week</target>
+      </trans-unit>
+      <trans-unit id="5a20763adfb0adcac05270a340009a8526652248" resname="Next week">
+        <source>Next week</source>
+        <target state="needs-review-translation">Volgende week</target>
+      </trans-unit>
+      <trans-unit id="19c1855c4a0627a70846b731a44233402c6336a1" resname="Weekly summary">
+        <source>Weekly summary</source>
+        <target state="needs-review-translation">Weekoverzicht</target>
+      </trans-unit>
+      <trans-unit id="7308f6c0f3ca6c72df72a51663762bd296ab81ec" resname="%percent%% of your weekly goal of %goal%, %remaining% to go">
+        <source>%percent%% of your weekly goal of %goal%, %remaining% to go</source>
+        <target state="needs-review-translation">%percent%% van je weekdoel van %goal%, nog %remaining%</target>
+      </trans-unit>
+      <trans-unit id="881887a25e7aaaaece8cf45e463ac3d0349091ee" resname="Weekly goal of %goal% reached (%percent%%)">
+        <source>Weekly goal of %goal% reached (%percent%%)</source>
+        <target state="needs-review-translation">Weekdoel van %goal% bereikt (%percent%%)</target>
+      </trans-unit>
+      <trans-unit id="449ddc8cf016733ec46392f3038426f9808e0b4b" resname="%percent% of the weekly goal">
+        <source>%percent% of the weekly goal</source>
+        <target state="needs-review-translation">%percent% van het weekdoel</target>
+      </trans-unit>
+      <trans-unit id="a11e1f9743eb4685862fcde7e7d4a4e56ce8991c" resname="Days of the week">
+        <source>Days of the week</source>
+        <target state="needs-review-translation">Dagen van de week</target>
+      </trans-unit>
+      <trans-unit id="e3a72d7abd0809bf60b7555ce168c551ec72d0a2" resname="Rest day">
+        <source>Rest day</source>
+        <target state="needs-review-translation">Rustdag</target>
+      </trans-unit>
+      <trans-unit id="1c75cffa4f503b11e7d5cd0473d876adaac6a661" resname="Latest activities">
+        <source>Latest activities</source>
+        <target state="needs-review-translation">Laatste activiteiten</target>
+      </trans-unit>
+      <trans-unit id="c4affbfb0ca598f3c6a116c20b53675dfa7a5e47" resname="%distance% of %goal%">
+        <source>%distance% of %goal%</source>
+        <target state="needs-review-translation">%distance% van %goal%</target>
+      </trans-unit>
+      <trans-unit id="39a735104f67d565d0f338385e94c5eb69da9be5" resname="Distance per month">
+        <source>Distance per month</source>
+        <target state="needs-review-translation">Afstand per maand</target>
+      </trans-unit>
+      <trans-unit id="ec96afc6c63f93a0e541a1dc9218da281ed7e78a" resname="With %distance% per day you will reach your monthly goal.">
+        <source>With %distance% per day you will reach your monthly goal.</source>
+        <target state="needs-review-translation">Met %distance% per dag bereik je je maanddoel.</target>
+      </trans-unit>
+      <trans-unit id="31052f0aba32bd0592d37f22029b28e56669a9d0" resname="Monthly goal reached">
+        <source>Monthly goal reached</source>
+        <target state="needs-review-translation">Maanddoel bereikt</target>
+      </trans-unit>
+      <trans-unit id="471da19a2cdd995d03c73143368d28d860273332" resname="Previous activity">
+        <source>Previous activity</source>
+        <target state="needs-review-translation">Vorige activiteit</target>
+      </trans-unit>
+      <trans-unit id="e43f8b5c844b516769d0ebf918ea4e1b70e74adc" resname="Next activity">
+        <source>Next activity</source>
+        <target state="needs-review-translation">Volgende activiteit</target>
+      </trans-unit>
+      <trans-unit id="d978ec79606dd44a97286afc6ac007616b7f5e04" resname="Refresh view">
+        <source>Refresh view</source>
+        <target state="needs-review-translation">Weergave vernieuwen</target>
+      </trans-unit>
+      <trans-unit id="5fa210d99d64bf03e8540987b7b90dccbb7af4c7" resname="slower">
+        <source>slower</source>
+        <target state="needs-review-translation">langzamer</target>
+      </trans-unit>
+      <trans-unit id="c39a9875079510fb053ccc9aa5b187b0701bfc28" resname="Copy lap">
+        <source>Copy lap</source>
+        <target state="needs-review-translation">Ronde kopiëren</target>
+      </trans-unit>
+      <trans-unit id="87b733700079a49394ad5b15becc3aa7120cf15e" resname="Remove lap">
+        <source>Remove lap</source>
+        <target state="needs-review-translation">Ronde verwijderen</target>
+      </trans-unit>
+      <trans-unit id="0ad6e4483007a85dd6b873ed86b5df33e419b182" resname="Intensity">
+        <source>Intensity</source>
+        <target state="needs-review-translation">Intensiteit</target>
+      </trans-unit>
+      <trans-unit id="5f21aae357476b195a7e88b6c3b2a3b478f10423" resname="or drop the files here">
+        <source>or drop the files here</source>
+        <target state="needs-review-translation">of zet de bestanden hier neer</target>
+      </trans-unit>
+      <trans-unit id="f059d5f00cc1852d4f0166e90c8794cdd09a6d70" resname="Remove from the list">
+        <source>Remove from the list</source>
+        <target state="needs-review-translation">Uit de lijst verwijderen</target>
+      </trans-unit>
+      <trans-unit id="4ab291020939d8f12d4aac2287105ae750daa7cb" resname="Your account">
+        <source>Your account</source>
+        <target state="needs-review-translation">Uw account</target>
+      </trans-unit>
+      <trans-unit id="f25ce1b8a399bd8621a57427a20039b4b13935db" resname="Security">
+        <source>Security</source>
+        <target state="needs-review-translation">Beveiliging</target>
+      </trans-unit>
+      <trans-unit id="3ab03eac8063ab55da1ec5361a419962aabdd609" resname="% HRmax">
+        <source>% HRmax</source>
+        <target state="needs-review-translation">% HFmax</target>
+      </trans-unit>
+      <trans-unit id="55d5e71db8690aa6984b3d945f28f18c28a765ae" resname="% HRreserve">
+        <source>% HRreserve</source>
+        <target state="needs-review-translation">% HFreserve</target>
+      </trans-unit>
+      <trans-unit id="af74f7c5362aaee985bf8cda3dd75fc80751ce51" resname="Copy">
+        <source>Copy</source>
+        <target state="needs-review-translation">Kopiëren</target>
+      </trans-unit>
+      <trans-unit id="b7efb76a74598f9f246f303d790fc5073191889d" resname="Outside">
+        <source>Outside</source>
+        <target state="needs-review-translation">Buiten</target>
+      </trans-unit>
+      <trans-unit id="a2a5bdeca9391be1e0cdff1c19895bae7fadc2c2" resname="Sort by">
+        <source>Sort by</source>
+        <target state="needs-review-translation">Sorteren op</target>
+      </trans-unit>
+      <trans-unit id="e06ae0350b6055739db6c3ebe65be2d70ddcecd6" resname="This analysis requires JavaScript.">
+        <source>This analysis requires JavaScript.</source>
+        <target state="needs-review-translation">Voor deze analyse is JavaScript nodig.</target>
+      </trans-unit>
+      <trans-unit id="041929fddc03072103d03ce87fcaf60fe2543e2c" resname="Please select at least one task.">
+        <source>Please select at least one task.</source>
+        <target state="needs-review-translation">Selecteer ten minste één taak.</target>
+      </trans-unit>
+      <trans-unit id="8f26c6520d61588a9757bc182157c4497628e871" resname="Loading">
+        <source>Loading</source>
+        <target state="needs-review-translation">Bezig met laden</target>
+      </trans-unit>
+      <trans-unit id="8fce270da38c3fcfdd21b91e77959a3eefddeaee" resname="Weekly distance">
+        <source>Weekly distance</source>
+        <target state="needs-review-translation">Wekelijkse afstand</target>
+      </trans-unit>
+      <trans-unit id="46e3f585bdef27810ca360d3323cf5647f6cdcaa" resname="Long run">
+        <source>Long run</source>
+        <target state="needs-review-translation">Lange duurloop</target>
+      </trans-unit>
+      <trans-unit id="2219f6cf16ef8db21df9653ce70e2453942319c9" resname="Long runs">
+        <source>Long runs</source>
+        <target state="needs-review-translation">Lange duurlopen</target>
+      </trans-unit>
+      <trans-unit id="33bc7ee556a0d7f63cf569c355427129c888ee0b" resname="Achieved">
+        <source>Achieved</source>
+        <target state="needs-review-translation">Behaald</target>
+      </trans-unit>
+      <trans-unit id="34f6388bc4d8ff272b6732c4afbe3839ca01641c" resname="Weighting">
+        <source>Weighting</source>
+        <target state="needs-review-translation">Weging</target>
+      </trans-unit>
+      <trans-unit id="3f0dc0be768bf4cb82bee4b62be4ceaabca1eb21" resname="There are no current activities with an estimated VO2max value.">
+        <source>There are no current activities with an estimated VO2max value.</source>
+        <target state="needs-review-translation">Er zijn geen recente activiteiten met een geschatte VO2max-waarde.</target>
+      </trans-unit>
+      <trans-unit id="331a0cdaddbcc04275e726ac5f18e996a83bbb8c" resname="VO2max can only be estimated for runs with heart rate data.">
+        <source>VO2max can only be estimated for runs with heart rate data.</source>
+        <target state="needs-review-translation">De VO2max kan alleen worden geschat voor loopactiviteiten met hartslaggegevens.</target>
+      </trans-unit>
+      <trans-unit id="23a2090e0de0f36272ae3a0eb5afb62d2018e9b9" resname="This is the average of the estimated values of the last %days% days, weighted by time.">
+        <source>This is the average of the estimated values of the last %days% days, weighted by time.</source>
+        <target state="needs-review-translation">Dit is het naar tijd gewogen gemiddelde van de geschatte waarden van de laatste %days% dagen.</target>
+      </trans-unit>
+      <trans-unit id="d79723109901bddac7f389395e359c06fcfe0420" resname="VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.">
+        <source>VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.</source>
+        <target state="needs-review-translation">De VO2max is een wetenschappelijke maat voor de maximale zuurstofopname die in het laboratorium kan worden gemeten. Twee lopers met dezelfde VO2max presteren niet per se even goed, omdat ook de loopefficiëntie een rol speelt. De effectieve VO2max houdt al rekening met deze efficiëntie.</target>
+      </trans-unit>
+      <trans-unit id="638d74a943af91c26e88ec24f9897b8739a8f309" resname="It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.">
+        <source>It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.</source>
+        <target state="needs-review-translation">Deze is gebaseerd op je wekelijkse afstand en je lange duurlopen. De doelen zijn afgeleid van de marathontijd die mogelijk is met je huidige effectieve VO2max.</target>
+      </trans-unit>
+      <trans-unit id="fd209fbe057f9fb0a3c40354c82fb2e8df89b4ff" resname="The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.">
+        <source>The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.</source>
+        <target state="needs-review-translation">De marathonvorm is niet wetenschappelijk onderbouwd. Het is onze eigen poging om de prognose voor lange afstanden aan te passen aan je huidige uithoudingsvermogen.</target>
+      </trans-unit>
+      <trans-unit id="e3262baa0a8287cfa94676bf1a2a387e24323561" resname="All runs with more than %distance% are considered.">
+        <source>All runs with more than %distance% are considered.</source>
+        <target state="needs-review-translation">Alle loopactiviteiten van meer dan %distance% tellen mee.</target>
+      </trans-unit>
+      <trans-unit id="9e4ad2de70c254b54b607b87f795899f97c9390d" resname="Not shown, because they have less than 0.2 points: %count%">
+        <source>Not shown, because they have less than 0.2 points: %count%</source>
+        <target state="needs-review-translation">Niet getoond, omdat ze minder dan 0,2 punten hebben: %count%</target>
+      </trans-unit>
+      <trans-unit id="09979a78c9954035af250cb7f4619ed9d606f0ef" resname="File name">
+        <source>File name</source>
+        <target state="needs-review-translation">Bestandsnaam</target>
       </trans-unit>
     </body>
   </file>

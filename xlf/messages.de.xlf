@@ -8,163 +8,163 @@
     <body>
       <trans-unit id="849afde5f9da9f2bc96499446e39f6898859dcb0" resname="Fatigue">
         <source>Fatigue</source>
-        <target>Müdigkeit</target>
+        <target state="needs-review-translation">Müdigkeit</target>
       </trans-unit>
       <trans-unit id="30cdfd52ceda084ea2b097b99e9b985c1adc68de" resname="Fitness level">
         <source>Fitness level</source>
-        <target>Fitnessgrad</target>
+        <target state="needs-review-translation">Fitnessgrad</target>
       </trans-unit>
       <trans-unit id="1ec369220113e601e185ee3ccdd43e047c262c03" resname="Stress Balance">
         <source>Stress Balance</source>
-        <target>Stress Balance</target>
+        <target state="needs-review-translation">Stress Balance</target>
       </trans-unit>
       <trans-unit id="b940874f11b3b58bc0b3aa1a604f27692951a784" resname="Rest days">
         <source>Rest days</source>
-        <target>Ruhetage</target>
+        <target state="needs-review-translation">Ruhetage</target>
       </trans-unit>
       <trans-unit id="1eff70a01a6f7266779e322f8195d9c6cacf7b9e" resname="Activity has been deleted.">
         <source>Activity has been deleted.</source>
-        <target>Die Aktivität wurde gelöscht.</target>
+        <target state="needs-review-translation">Die Aktivität wurde gelöscht.</target>
       </trans-unit>
       <trans-unit id="e0083157bc5cda32041c8b01b58d7836911814f6" resname="No file given.">
         <source>No file given.</source>
-        <target>Es wurde keine Datei übermittelt.</target>
+        <target state="needs-review-translation">Es wurde keine Datei übermittelt.</target>
       </trans-unit>
       <trans-unit id="d1ad0469d0666e3cf4fc1e575203bae01bec3989" resname="The given file name is not valid.">
         <source>The given file name is not valid.</source>
-        <target>Der Dateiname ist ungültig.</target>
+        <target state="needs-review-translation">Der Dateiname ist ungültig.</target>
       </trans-unit>
       <trans-unit id="d81fa683b779719f383b5be40e3735f8d05616d6" resname="The given file name is not valid UTF-8 and could not be normalized.">
         <source>The given file name is not valid UTF-8 and could not be normalized.</source>
-        <target>Der Dateiname ist nicht gültig in UTF-8 kodiert und konnte nicht umgewandelt werden.</target>
+        <target state="needs-review-translation">Der Dateiname ist nicht gültig in UTF-8 kodiert und konnte nicht umgewandelt werden.</target>
       </trans-unit>
       <trans-unit id="ab65fc8e8761a06f86f93205c77f2e94b7cb151f" resname="An upload with this name is already pending.">
         <source>An upload with this name is already pending.</source>
-        <target>Eine hochgeladene Datei mit diesem Namen wartet bereits auf den Import.</target>
+        <target state="needs-review-translation">Eine hochgeladene Datei mit diesem Namen wartet bereits auf den Import.</target>
       </trans-unit>
       <trans-unit id="5e992296dfaa8df51fb7bfcbb77f4043c312080e" resname="Moving file did not work.">
         <source>Moving file did not work.</source>
-        <target>Die Datei konnte nicht gespeichert werden.</target>
+        <target state="needs-review-translation">Die Datei konnte nicht gespeichert werden.</target>
       </trans-unit>
       <trans-unit id="30e92248da54872ff477ba0fb6728d0a607a2e1c" resname="File upload did not work.">
         <source>File upload did not work.</source>
-        <target>Die Datei konnte nicht hochgeladen werden.</target>
+        <target state="needs-review-translation">Die Datei konnte nicht hochgeladen werden.</target>
       </trans-unit>
       <trans-unit id="a1bff97e3a0d9f8589413296b0f1e0569f71930c" resname="Invalid file name.">
         <source>Invalid file name.</source>
-        <target>Ungültiger Dateiname.</target>
+        <target state="needs-review-translation">Ungültiger Dateiname.</target>
       </trans-unit>
       <trans-unit id="93b9550064a57f03ed503f909b2a44b88e276db5" resname="Wrong file extension.">
         <source>Wrong file extension.</source>
-        <target>Falsche Dateiendung.</target>
+        <target state="needs-review-translation">Falsche Dateiendung.</target>
       </trans-unit>
       <trans-unit id="f06b7669f8b3d5417a736ed57ac85320a7e327a7" resname="The setup key is invalid.">
         <source>The setup key is invalid.</source>
-        <target>Der Einrichtungsschlüssel ist ungültig.</target>
+        <target state="needs-review-translation">Der Einrichtungsschlüssel ist ungültig.</target>
       </trans-unit>
       <trans-unit id="180c9f657b7779df2ea4554d67678bf831d4d85f" resname="The administrator credentials are invalid.">
         <source>The administrator credentials are invalid.</source>
-        <target>Die Zugangsdaten für den Administrator sind ungültig.</target>
+        <target state="needs-review-translation">Die Zugangsdaten für den Administrator sind ungültig.</target>
       </trans-unit>
       <trans-unit id="d208c335b2a8805647eae99c1e7c2a0c67ed63ad" resname="The installation could not be completed.">
         <source>The installation could not be completed.</source>
-        <target>Die Installation konnte nicht abgeschlossen werden.</target>
+        <target state="needs-review-translation">Die Installation konnte nicht abgeschlossen werden.</target>
       </trans-unit>
       <trans-unit id="60fc9ce02d216d2ed74f18935460a564352f3e09" resname="GAP Speed">
         <source>GAP Speed</source>
-        <target>GAP-Geschwindigkeit</target>
+        <target state="needs-review-translation">GAP-Geschwindigkeit</target>
       </trans-unit>
       <trans-unit id="12b71c3e0fe5f7c0b8d17cc03186e281412da4a8" resname="Summary">
         <source>Summary</source>
-        <target>Zusammenfassung</target>
+        <target state="needs-review-translation">Zusammenfassung</target>
       </trans-unit>
       <trans-unit id="bac636ac1058aa91977b4c8bb8b8af09b1f11109" resname="Total cycles">
         <source>Total cycles</source>
-        <target>Zyklen insgesamt</target>
+        <target state="needs-review-translation">Zyklen insgesamt</target>
       </trans-unit>
       <trans-unit id="dda4c46256d48efe89d9329a485cf83cdd99430e" resname="avg. HR (active)">
         <source>avg. HR (active)</source>
-        <target>ø HR (aktiv)</target>
+        <target state="needs-review-translation">Ø HF (aktiv)</target>
       </trans-unit>
       <trans-unit id="25141343760d596060a383525168ca41f366ae38" resname="Heart-rate zones cannot be calculated because no valid maximum heart rate is available.">
         <source>Heart-rate zones cannot be calculated because no valid maximum heart rate is available.</source>
-        <target>Die Herzfrequenzbereiche können nicht berechnet werden, weil keine gültige maximale Herzfrequenz vorliegt.</target>
+        <target state="needs-review-translation">Die Herzfrequenzbereiche können nicht berechnet werden, weil keine gültige maximale Herzfrequenz vorliegt.</target>
       </trans-unit>
       <trans-unit id="673c7569561d549ac66642bc35abd08dc8f67eef" resname="Heart-rate zones cannot be calculated because no heart-rate data is available.">
         <source>Heart-rate zones cannot be calculated because no heart-rate data is available.</source>
-        <target>Die Herzfrequenzbereiche können nicht berechnet werden, weil keine Herzfrequenzdaten vorliegen.</target>
+        <target state="needs-review-translation">Die Herzfrequenzbereiche können nicht berechnet werden, weil keine Herzfrequenzdaten vorliegen.</target>
       </trans-unit>
       <trans-unit id="d189ed9b9435f1efa26dbefaa08978a021218ce9" resname="Heart-rate zones cannot be calculated because the heart-rate data contains invalid values.">
         <source>Heart-rate zones cannot be calculated because the heart-rate data contains invalid values.</source>
-        <target>Die Herzfrequenzbereiche können nicht berechnet werden, weil die Herzfrequenzdaten ungültige Werte enthalten.</target>
+        <target state="needs-review-translation">Die Herzfrequenzbereiche können nicht berechnet werden, weil die Herzfrequenzdaten ungültige Werte enthalten.</target>
       </trans-unit>
       <trans-unit id="176f157ffd1025a2aa722d6ebd7603c3ac59fe98" resname="Shows the %zones% with a maximum user heart rate of %bpm% from the activity.">
         <source>Shows the %zones% with a maximum user heart rate of %bpm% from the activity.</source>
-        <target>Zeigt die %zones% mit einer maximalen Herzfrequenz von %bpm% aus der Aktivität.</target>
+        <target state="needs-review-translation">Zeigt die %zones% mit einer maximalen Herzfrequenz von %bpm% aus der Aktivität.</target>
       </trans-unit>
       <trans-unit id="a4e07b653fb28e08cc6d8b49eebad601cdfe01e4" resname="Shows the %zones% with a maximum user heart rate of %bpm% from the user body data.">
         <source>Shows the %zones% with a maximum user heart rate of %bpm% from the user body data.</source>
-        <target>Zeigt die %zones% mit einer maximalen Herzfrequenz von %bpm% aus den Körperwerten.</target>
+        <target state="needs-review-translation">Zeigt die %zones% mit einer maximalen Herzfrequenz von %bpm% aus den Körperwerten.</target>
       </trans-unit>
       <trans-unit id="2ebfd34c3044c7d66e594e06545e4a939250fcee" resname="activity stored zones">
         <source>activity stored zones</source>
-        <target>in der Aktivität gespeicherten Bereiche</target>
+        <target state="needs-review-translation">in der Aktivität gespeicherten Bereiche</target>
       </trans-unit>
       <trans-unit id="6ec25567a46d19a35375b6c9ac079c479753092a" resname="sport stored zones">
         <source>sport stored zones</source>
-        <target>in der Sportart gespeicherten Bereiche</target>
+        <target state="needs-review-translation">in der Sportart gespeicherten Bereiche</target>
       </trans-unit>
       <trans-unit id="113c66d38c600c12908e20764648ea754b4a006f" resname="default zones">
         <source>default zones</source>
-        <target>Standardbereiche</target>
+        <target state="needs-review-translation">Standardbereiche</target>
       </trans-unit>
       <trans-unit id="eab92b39a0f2cf9691193b2a5fe244bb789d9997" resname="Pace-Goal values do not contain a valid recorded distance and duration.">
         <source>Pace-Goal values do not contain a valid recorded distance and duration.</source>
-        <target>Die Werte der Pace-Vorgabe enthalten keine gültige aufgezeichnete Distanz und Dauer.</target>
+        <target state="needs-review-translation">Die Werte der Pace-Vorgabe enthalten keine gültige aufgezeichnete Distanz und Dauer.</target>
       </trans-unit>
       <trans-unit id="043a1de14867d02e27ebbdd79255b459b6e2898e" resname="Your activity distance (%distance%, %distanceDifference%%) and/or duration (%duration%, %durationDifference%%) differ more than %tolerance%% from your goal values. Maybe you have changed your activity data after the import and the Pace-Goal values are out-dated.">
         <source>Your activity distance (%distance%, %distanceDifference%%) and/or duration (%duration%, %durationDifference%%) differ more than %tolerance%% from your goal values. Maybe you have changed your activity data after the import and the Pace-Goal values are out-dated.</source>
-        <target>Die Distanz (%distance%, %distanceDifference%%) und/oder die Dauer (%duration%, %durationDifference%%) deiner Aktivität weichen um mehr als %tolerance%% von deinen Vorgaben ab. Vielleicht hast du die Aktivität nach dem Import geändert und die Werte der Pace-Vorgabe sind veraltet.</target>
+        <target state="needs-review-translation">Die Distanz (%distance%, %distanceDifference%%) und/oder die Dauer (%duration%, %durationDifference%%) deiner Aktivität weichen um mehr als %tolerance%% von deinen Vorgaben ab. Vielleicht hast du die Aktivität nach dem Import geändert und die Werte der Pace-Vorgabe sind veraltet.</target>
       </trans-unit>
       <trans-unit id="f12ede307606858bb6dc41fe97c8bae0a202f907" resname="Plus/green means you are faster/better than&lt;br/&gt;your goal. Minus/red you are slower/worse.">
         <source>Plus/green means you are faster/better than&lt;br/&gt;your goal. Minus/red you are slower/worse.</source>
-        <target>Plus/grün bedeutet, dass du schneller/besser bist als&lt;br/&gt;deine Vorgabe. Minus/rot bedeutet langsamer/schlechter.</target>
+        <target state="needs-review-translation">Plus/grün bedeutet, dass du schneller/besser bist als&lt;br/&gt;deine Vorgabe. Minus/rot bedeutet langsamer/schlechter.</target>
       </trans-unit>
       <trans-unit id="503d7c1dd49021be49f5bbbad0fc192b744cbbca" resname="%percent%% of %duration%">
         <source>%percent%% of %duration%</source>
-        <target>%percent%% von %duration%</target>
+        <target state="needs-review-translation">%percent%% von %duration%</target>
       </trans-unit>
       <trans-unit id="400e4680e9cebe07fae2e40b427f187fc9e076a9" resname="Import max heart-rate">
         <source>Import max heart-rate</source>
-        <target>Maximale Herzfrequenz importieren</target>
+        <target state="needs-review-translation">Maximale Herzfrequenz importieren</target>
       </trans-unit>
       <trans-unit id="4290edb10f267f9bd985fbb8e0484148c364dab7" resname="If the imported (FIT) activity has a general maximal HR of the user it will set the users max HR">
         <source>If the imported (FIT) activity has a general maximal HR of the user it will set the users max HR</source>
-        <target>Enthält die importierte Aktivität (FIT) die allgemeine maximale Herzfrequenz des Nutzers, wird sie als maximale Herzfrequenz des Nutzers übernommen.</target>
+        <target state="needs-review-translation">Enthält die importierte Aktivität (FIT) die allgemeine maximale Herzfrequenz des Nutzers, wird sie als maximale Herzfrequenz des Nutzers übernommen.</target>
       </trans-unit>
       <trans-unit id="49ba48cf46d788042287c34a88ac5746f7b30ca9" resname="add new zone">
         <source>add new zone</source>
-        <target>neuen Bereich hinzufügen</target>
+        <target state="needs-review-translation">neuen Bereich hinzufügen</target>
       </trans-unit>
       <trans-unit id="6d4940f7b19397ee9b77ef2d96e2bcc27a680d36" resname="A zone has the format [text:]bpm[:color]. &lt;i&gt;bpm&lt;/i&gt; is the mandatory heart rate of the lower bound for this zone.">
         <source>A zone has the format [text:]bpm[:color]. &lt;i&gt;bpm&lt;/i&gt; is the mandatory heart rate of the lower bound for this zone.</source>
-        <target>Ein Bereich hat das Format [Text:]bpm[:Farbe]. &lt;i&gt;bpm&lt;/i&gt; ist die Herzfrequenz der unteren Grenze des Bereichs und muss angegeben werden.</target>
+        <target state="needs-review-translation">Ein Bereich hat das Format [Text:]bpm[:Farbe]. &lt;i&gt;bpm&lt;/i&gt; ist die Herzfrequenz der unteren Grenze des Bereichs und muss angegeben werden.</target>
       </trans-unit>
       <trans-unit id="8511602a5090ac511f123c0ae630f522228f8d24" resname="The optional &lt;i&gt;text&lt;/i&gt; is limited to 25 characters. Without the optional &lt;i&gt;color&lt;/i&gt; the default color is used.">
         <source>The optional &lt;i&gt;text&lt;/i&gt; is limited to 25 characters. Without the optional &lt;i&gt;color&lt;/i&gt; the default color is used.</source>
-        <target>Der optionale &lt;i&gt;Text&lt;/i&gt; ist auf 25 Zeichen begrenzt. Ohne die optionale &lt;i&gt;Farbe&lt;/i&gt; wird die Standardfarbe verwendet.</target>
+        <target state="needs-review-translation">Der optionale &lt;i&gt;Text&lt;/i&gt; ist auf 25 Zeichen begrenzt. Ohne die optionale &lt;i&gt;Farbe&lt;/i&gt; wird die Standardfarbe verwendet.</target>
       </trans-unit>
       <trans-unit id="a5b69fc25ab85cba7d21ce72f21ffed7fdd8a47e" resname="You must not create the lowest bound &lt;i&gt;0&lt;/i&gt; or a highest one like &lt;i&gt;190&lt;/i&gt;.">
         <source>You must not create the lowest bound &lt;i&gt;0&lt;/i&gt; or a highest one like &lt;i&gt;190&lt;/i&gt;.</source>
-        <target>Lege weder die unterste Grenze &lt;i&gt;0&lt;/i&gt; noch eine oberste Grenze wie &lt;i&gt;190&lt;/i&gt; an.</target>
+        <target state="needs-review-translation">Lege weder die unterste Grenze &lt;i&gt;0&lt;/i&gt; noch eine oberste Grenze wie &lt;i&gt;190&lt;/i&gt; an.</target>
       </trans-unit>
       <trans-unit id="9751c7ac59cc6d0b9e2304637a52da62ff1b5be7" resname="Examples: %examples%">
         <source>Examples: %examples%</source>
-        <target>Beispiele: %examples%</target>
+        <target state="needs-review-translation">Beispiele: %examples%</target>
       </trans-unit>
       <trans-unit id="9a6f606288404e65e1b31e9e6f1fe0c1f1ed63da" resname="You can create your own heart-rate zones for this sport and override the default zones.">
         <source>You can create your own heart-rate zones for this sport and override the default zones.</source>
-        <target>Du kannst für diese Sportart eigene Herzfrequenzbereiche anlegen und damit die Standardbereiche ersetzen.</target>
+        <target state="needs-review-translation">Du kannst für diese Sportart eigene Herzfrequenzbereiche anlegen und damit die Standardbereiche ersetzen.</target>
       </trans-unit>
       <trans-unit id="da39a3ee5e6b4b0d3255bfef95601890afd80709" resname="">
         <source></source>
@@ -323,7 +323,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a733b809d2f1233496ab516eed0f3ef75cf3791a" resname="Active">
         <source>Active</source>
-        <target>Aktiv</target>
+        <target state="needs-review-translation">Aktiv</target>
         <jms:reference-file line="29">/../src/CoreBundle/Form/Type/ActivityRoundType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="e58f7f889902c81b8879128fede278022f0e459c" resname="Activities">
@@ -837,7 +837,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="3902f06aa7d1143ebc954eaafb5586a0b9653981" resname="Choose activities">
         <source>Choose activities</source>
-        <target>Aktivtäten auswählen</target>
+        <target state="needs-review-translation">Aktivitäten auswählen</target>
         <jms:reference-file line="20">/Resources/views/activity/multi_importer.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="45b9ce6e2d695ff2c034093f4531d40c366e7b04" resname="Choose an option">
@@ -1150,7 +1150,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="60b17611f8ddc53b4f2cb9202356eb34019c72d3" resname="Database backup (*.sql.gz)">
         <source>Database backup (*.sql.gz)</source>
-        <target>Datenbank-Backup (*.sql.gz)</target>
+        <target state="needs-review-translation">Datenbank-Backup (*.sql.gz)</target>
         <jms:reference-file line="19">/../src/CoreBundle/Form/Tools/BackupExportType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="008e64c22ae969baec4cbb0163ea23ca35d5e35a" resname="Database cleanup">
@@ -1167,7 +1167,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="1052689464e38f5066d86e3788d5e61cde890281" resname="Dataset">
         <source>Dataset</source>
-        <target>Datenansicht</target>
+        <target state="needs-review-translation">Datenansicht</target>
         <jms:reference-file line="73">/Resources/views/base_logged_in.twig</jms:reference-file>
         <jms:reference-file line="5">/Resources/views/settings/dataset.html.twig</jms:reference-file>
       </trans-unit>
@@ -1181,7 +1181,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="987b9ced08d4ac5d11d286ca4b54b99a4f69164b" resname="Day">
         <source>Day</source>
-        <target>Day</target>
+        <target state="needs-review-translation">Tag</target>
         <jms:reference-file line="139">/../src/CoreBundle/Form/Tools/Histograms/HistogramsType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="0aa4ec69800fd4f73b6bfe6fcc0bf0252f3a7f72" resname="Daytime">
@@ -1293,7 +1293,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="55f8ebc805e65b5b71ddafdae390e3be2bcd69af" resname="Description">
         <source>Description</source>
-        <target>Beschreibung</target>
+        <target state="needs-review-translation">Beschreibung</target>
         <jms:reference-file line="9">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
         <jms:reference-file line="62">/Resources/views/settings/app.html.twig</jms:reference-file>
       </trans-unit>
@@ -1553,7 +1553,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="01345289e5e7cc14aea84a4cf1fe9a4a5c3ad6ff" resname="Email me">
         <source>Email me</source>
-        <target>E-Mails erhalten</target>
+        <target state="needs-review-translation">E-Mails erhalten</target>
         <jms:reference-file line="64">/../src/CoreBundle/Form/Settings/AccountType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="cc8aa65a15f31fa0867d5ad1c6050df7e68d51b4" resname="Enable desktop notifications">
@@ -1655,7 +1655,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="361a82465491c9161713f597566a3f42e5734e1b" resname="File format">
         <source>File format</source>
-        <target>Dateiformat</target>
+        <target state="needs-review-translation">Dateiformat</target>
         <jms:reference-file line="15">/../src/CoreBundle/Form/Tools/BackupExportType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="bc66390c1f12928a247c55e56647aa0b22153bb0" resname="Find your training paces in min/km for given VO2max values.">
@@ -1685,7 +1685,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="948d4a084a9b22cbad0e8d262dc96573cc19ed13" resname="Footstrike type">
         <source>Footstrike type</source>
-        <target>Fußaufsatz</target>
+        <target state="needs-review-translation">Fußaufsatz</target>
         <jms:reference-file line="190">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
         <jms:reference-file line="193">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
       </trans-unit>
@@ -1751,7 +1751,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="9239ee2cda84eca4c3440e2a7b50148af67da3d4" resname="General">
         <source>General</source>
-        <target>Allgemein</target>
+        <target state="needs-review-translation">Allgemein</target>
         <jms:reference-file line="24">/Resources/views/tools/poster.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="501806c15fa6c6e39d648f03705ad7327f590af9" resname="General cleanup">
@@ -2070,7 +2070,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="ab155b67afc1209f5f911efd75c331b7fe996c76" resname="Import selected activities">
         <source>Import selected activities</source>
-        <target>Importiere ausgewählte Aktivtäten</target>
+        <target state="needs-review-translation">Importiere ausgewählte Aktivitäten</target>
         <jms:reference-file line="61">/Resources/views/activity/multi_importer.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="db71e0bfdd6b22014556039ac1d59c60c65b4e4e" resname="Imprint">
@@ -2371,7 +2371,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a7b93d2128e820f861fc8dfccd9f5521e89ad21f" resname="Mode">
         <source>Mode</source>
-        <target>Modus</target>
+        <target state="needs-review-translation">Modus</target>
         <jms:reference-file line="70">/../src/CoreBundle/Form/EquipmentCategoryType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="09a105ca0b894e5f8858bda4d60223581f270739" resname="Mode for displaying activities in calendar">
@@ -2593,7 +2593,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="9dda744662635b4e6984770c4b8a8ea26113b733" resname="Official distance">
         <source>Official distance</source>
-        <target>Offizielle Distanz</target>
+        <target state="needs-review-translation">Offizielle Distanz</target>
         <jms:reference-file line="16">/Resources/views/my/raceresult/form.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="cec624119475ef1fae6c85ea1004ffcf2110984e" resname="Official time">
@@ -3250,7 +3250,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="bce06414177f72ab70e6387b6af9f8ceef0d6049" resname="Search">
         <source>Search</source>
-        <target>Suche</target>
+        <target state="needs-review-translation">Suche</target>
         <jms:reference-file line="96">/Resources/views/base_logged_in.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="f6e83824ac208e82ca136af4fb425962524f5819" resname="Search activities">
@@ -3798,7 +3798,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="39ef3aff0d574bf626169584cafe68bafa7c78e7" resname="There are no statistics available. Activate a plugin in your configuration.">
         <source>There are no statistics available. Activate a plugin in your configuration.</source>
-        <target>Es sind keine Statistiken verfügbar. Aktiviere ein Plugin in deiner Konfiguration.</target>
+        <target state="needs-review-translation">Es sind keine Statistiken verfügbar. Aktiviere ein Plugin in deiner Konfiguration.</target>
         <jms:reference-file line="46">/Resources/views/dashboard.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="e05b42e482380b8a60c189113d80fa9a7be8f804" resname="There are not enough activities to generate a poster. Please change your selection.">
@@ -4082,7 +4082,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="3deb7456519697ecf4eefc455516c969a3681bae" resname="Type">
         <source>Type</source>
-        <target>Typ</target>
+        <target state="needs-review-translation">Typ</target>
         <jms:reference-file line="17">/Resources/views/my/equipment/overview.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="b47a39cc71d853f3c7e4d8ea42d3186d78aaad58" resname="Unable to send link. Please contact the administrator.">
@@ -4117,7 +4117,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="fb91e24fa52d8d2b32937bf04d843f730319a902" resname="Update">
         <source>Update</source>
-        <target>Aktualisieren</target>
+        <target state="needs-review-translation">Aktualisieren</target>
         <jms:reference-file line="28">/Resources/views/_macro/form.html.twig</jms:reference-file>
         <jms:reference-file line="48">/Resources/views/my/equipment/form-category.html.twig</jms:reference-file>
         <jms:reference-file line="46">/Resources/views/my/equipment/form-equipment.html.twig</jms:reference-file>
@@ -4126,7 +4126,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="8bdf057f91e76ae328b2a21d35f682daa08a0ec0" resname="Upload">
         <source>Upload</source>
-        <target>Hochladen</target>
+        <target state="needs-review-translation">Hochladen</target>
         <jms:reference-file line="7">/Resources/views/activity/form.html.twig</jms:reference-file>
         <jms:reference-file line="6">/Resources/views/activity/import_sync.html.twig</jms:reference-file>
         <jms:reference-file line="13">/Resources/views/activity/import_upload.html.twig</jms:reference-file>
@@ -4843,14 +4843,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="1f5334e182df829f6b0eb4702fd92a6ae9eb1da6" resname="avg.">
         <source>avg.</source>
-        <target>durchschn.</target>
+        <target state="needs-review-translation">Ø</target>
         <jms:reference-file line="28">/Resources/views/my/equipment/category/table.html.twig</jms:reference-file>
         <jms:reference-file line="29">/Resources/views/my/equipment/category/table.html.twig</jms:reference-file>
         <jms:reference-file line="46">/Resources/views/shared/widget/iframe/base.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="0bb9ab22eb95db1b81c69528eda2e097254cf1cb" resname="avg. HR">
         <source>avg. HR</source>
-        <target>ø HR</target>
+        <target state="needs-review-translation">Ø HF</target>
         <jms:reference-file line="147">/../src/CoreBundle/Form/ActivityType.php</jms:reference-file>
         <jms:reference-file line="124">/../src/CoreBundle/Form/Settings/SportType.php</jms:reference-file>
         <jms:reference-file line="60">/../src/CoreBundle/Form/Settings/SportTypeType.php</jms:reference-file>
@@ -4892,7 +4892,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a77e8ac7d28985989bf64d2b7b8d6739178fd3e3" resname="by&amp;nbsp;HR">
         <source><![CDATA[by&nbsp;HR]]></source>
-        <target>nach&amp;nbsp;HR</target>
+        <target state="needs-review-translation">nach&amp;nbsp;HR</target>
         <jms:reference-file line="30">/Resources/views/tools/vo2max_analysis.html.twig</jms:reference-file>
         <jms:reference-file line="31">/Resources/views/tools/vo2max_analysis.html.twig</jms:reference-file>
       </trans-unit>
@@ -4913,7 +4913,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="7cc73f637d7634fd0b4b3baab8388647997f7d22" resname="corrected">
         <source>corrected</source>
-        <target>korrgiert</target>
+        <target>korrigiert</target>
         <jms:reference-file line="32">/Resources/views/tools/vo2max_analysis.html.twig</jms:reference-file>
         <jms:reference-file line="33">/Resources/views/tools/vo2max_analysis.html.twig</jms:reference-file>
       </trans-unit>
@@ -4967,7 +4967,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="d8680aea3e8adf668a249eba62192fa1ed9336f1" resname="german">
         <source>german</source>
-        <target>deutsch</target>
+        <target state="needs-review-translation">deutsch</target>
         <jms:reference-file line="60">/Resources/views/static/help_calculations.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="5886bf65d2f3a2d6853301c9d0030def7ff44612" resname="go back">
@@ -5030,7 +5030,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="12c0f1fbadc4046b5f2bb9e063b227ef8750d9d6" resname="left">
         <source>left</source>
-        <target>links</target>
+        <target state="needs-review-translation">links</target>
         <jms:reference-file line="178">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
         <jms:reference-file line="184">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
         <jms:reference-file line="190">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
@@ -5038,7 +5038,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="2b2012c4a952a4135c9742455620390a59a1daa4" resname="max Distance">
         <source>max Distance</source>
-        <target>max. Distanz</target>
+        <target state="needs-review-translation">max. Distanz</target>
         <jms:reference-file line="18">/Resources/views/my/equipment/overview.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="076cb4729032ed86268546a542f3f939ad8d04e4" resname="max Time">
@@ -5056,7 +5056,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="463d11c67a3fc9345720222bf888b3c6042d1696" resname="max. Distance">
         <source>max. Distance</source>
-        <target>max. Distanz</target>
+        <target state="needs-review-translation">max. Distanz</target>
         <jms:reference-file line="75">/../src/CoreBundle/Form/EquipmentCategoryType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="5dfc12ff55e07f79d7dc8253babedeed88f57815" resname="max. HR">
@@ -5071,7 +5071,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="e77a31599e99d15e380047e8783cdf95abc7d2b4" resname="maximum">
         <source>maximum</source>
-        <target>Maximum</target>
+        <target state="needs-review-translation">Maximum</target>
         <jms:reference-file line="89">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="5f00f7a0a9f5e57deb39805aa521121fa277e75e" resname="mean">
@@ -5086,7 +5086,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c5a39a3a7b3df7a7c25d3954cca5306e26c2073a" resname="metric">
         <source>metric</source>
-        <target>metrisch</target>
+        <target state="needs-review-translation">metrisch</target>
         <jms:reference-file line="99">/../src/CoreBundle/Form/Tools/PosterType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="f6bc8b8a233c6339ffc3356d1cc99f359807b519" resname="min.">
@@ -5096,12 +5096,12 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="bd164fdac82c49497f7cad157fe2205f69245f75" resname="minimum">
         <source>minimum</source>
-        <target>Minimum</target>
+        <target state="needs-review-translation">Minimum</target>
         <jms:reference-file line="88">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="e78fe7049341b36116d8054f5a3e00d01f245fcc" resname="mode">
         <source>mode</source>
-        <target>Modus</target>
+        <target state="needs-review-translation">Modus</target>
         <jms:reference-file line="91">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="44b2e2769a3d26c60b847dfa796dc6c3bf7fcce2" resname="most common value">
@@ -5136,7 +5136,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="1758356db21759f7c5a0da9b4dd1db8fd6feab3f" resname="or">
         <source>or</source>
-        <target>or</target>
+        <target state="needs-review-translation">oder</target>
         <jms:reference-file line="56">/Resources/views/_macro/form.html.twig</jms:reference-file>
         <jms:reference-file line="41">/Resources/views/login/form.html.twig</jms:reference-file>
         <jms:reference-file line="55">/Resources/views/register/form.html.twig</jms:reference-file>
@@ -5185,7 +5185,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="d27a1f11771200949714b1af99f048a416f5d6f4" resname="right">
         <source>right</source>
-        <target>rechts</target>
+        <target state="needs-review-translation">rechts</target>
         <jms:reference-file line="181">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
         <jms:reference-file line="187">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
         <jms:reference-file line="193">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
@@ -5225,7 +5225,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="3cfc48e737ec9216427075c3497e8e888c506049" resname="std. dev.">
         <source>std. dev.</source>
-        <target>Std.-Abw.</target>
+        <target state="needs-review-translation">Std.-Abw.</target>
         <jms:reference-file line="93">/Resources/views/activity/tool/time_series_statistics.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="4374aaee247fb237ce6c97d5c8d64bbe474d16de" resname="to">
@@ -5382,7 +5382,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="acb962bc6c232ab58b730ab64901b7c2879c9248" resname="2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.">
         <source>2 a.m. is considered as &lt;em&gt;most extreme&lt;/em&gt; time for a training.</source>
-        <target>2 Uhr morgens wird als &lt;em&gt;extremste&lt;/em&gt; Zeit für ein Training angesehen.</target>
+        <target state="needs-review-translation">2 Uhr morgens wird als &lt;em&gt;extremste&lt;/em&gt; Zeit für ein Training angesehen.</target>
       </trans-unit>
       <trans-unit id="961444eb258772fabd72f5223c318eec520b3ea3" resname="&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;">
         <source>&lt;em&gt;There are no statistics available. Activate a plugin in your configuration.&lt;/em&gt;</source>
@@ -5483,10 +5483,6 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="384d52ade84b781cb125e25d1ae3674e416626aa" resname="Activity view">
         <source>Activity view</source>
         <target>Trainingsansicht</target>
-      </trans-unit>
-      <trans-unit id="3bf9cfb64cc8982c1876a77cf749c02b9fde1e30" resname="Activity view: show rows in full height">
-        <source>Activity view: show rows in full height</source>
-        <target>Aktivitätsansicht: zeige Reihen in voller Höhe</target>
       </trans-unit>
       <trans-unit id="d2538e80d9c543429375d67ea8305ebdcc7d2039" resname="Acute Training Load">
         <source>Acute Training Load</source>
@@ -5720,10 +5716,6 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>By default ATL/CTL are scaled based on your historical maximum. This can lead to wrong assumptions if you were overtrained. Deactivate this option in that case.</source>
         <target>Standardmäßig werden ATL/CTL anhand deines bisherigen Maximums skaliert. Das kann einen falschen Eindruck vermitteln, falls du zum Zeitpunkt deines Maximums im Übertraining warst. In dem Fall solltest du die Option deaktivieren.</target>
       </trans-unit>
-      <trans-unit id="160fa83faa47aa379586205602f07125bc074703" resname="By default e.g. lap data will be scrollable and not shown completely.">
-        <source>By default e.g. lap data will be scrollable and not shown completely.</source>
-        <target>Standardmäßig werden z.B. Rundendaten scrollbar und nicht komplett angezeigt.</target>
-      </trans-unit>
       <trans-unit id="b9212eda96c4e615fb6e15befc5d15c58725824a" resname="By type">
         <source>By type</source>
         <target>Nach Trainingstyp</target>
@@ -5834,7 +5826,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c71c9f38411977e132a58686a12cbe93ba459da2" resname="Chronical Training Load">
         <source>Chronical Training Load</source>
-        <target>Chronische Trainingsbelastung</target>
+        <target state="needs-review-translation">Chronische Trainingsbelastung</target>
       </trans-unit>
       <trans-unit id="95231ba6261feab53bba9c946a096c614cda17c6" resname="Click here to update RUNALYZE">
         <source>Click here to update RUNALYZE</source>
@@ -6798,15 +6790,15 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="cdef66693b3055645e133bb174191816fc247cbc" resname="Last 10 training weeks">
         <source>Last 10 training weeks</source>
-        <target>Letzten 10 Trainingswochen</target>
+        <target state="needs-review-translation">Letzte 10 Trainingswochen</target>
       </trans-unit>
       <trans-unit id="0245d916ff7c124577899bd355d8ac6058ecf0b2" resname="Last 12 months">
         <source>Last 12 months</source>
-        <target>Letzten 12 Monate</target>
+        <target state="needs-review-translation">Letzte 12 Monate</target>
       </trans-unit>
       <trans-unit id="14d5436cdf0b9194c5699f78c0bc88fca7bba612" resname="Last 6 months">
         <source>Last 6 months</source>
-        <target>Letzten 6 Monate</target>
+        <target state="needs-review-translation">Letzte 6 Monate</target>
       </trans-unit>
       <trans-unit id="10ab4cce61f557001d1d06f7ca572a9d87d3125f" resname="Last half year">
         <source>Last half year</source>
@@ -6866,7 +6858,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="46f745420ee3b25d34bb363040460962485be061" resname="Longest activities">
         <source>Longest activities</source>
-        <target>Längsten Trainings</target>
+        <target state="needs-review-translation">Längste Trainings</target>
       </trans-unit>
       <trans-unit id="8ce94e6814ce602950db0834ee01fc8dfbec7dac" resname="Lowest heart rate zone">
         <source>Lowest heart rate zone</source>
@@ -7066,7 +7058,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a959f07a534887527739fa6ba43e99741059a2b4" resname="Most elevation">
         <source>Most elevation</source>
-        <target>Meisten Höhenmeter</target>
+        <target state="needs-review-translation">Meiste Höhenmeter</target>
       </trans-unit>
       <trans-unit id="47a9869c93948f6d296123a4e69cf5929eb44cf2" resname="Most frequent places">
         <source>Most frequent places</source>
@@ -7074,11 +7066,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="7c30b4350543b06abeb48bea9b424deaae5c56bf" resname="Most frequent routes">
         <source>Most frequent routes</source>
-        <target>Häufigsten Strecken</target>
+        <target state="needs-review-translation">Häufigste Strecken</target>
       </trans-unit>
       <trans-unit id="50b1932bbd73410ced860eb41409e7e4bb4c1b91" resname="Most kilometers">
         <source>Most kilometers</source>
-        <target>Trainingsreichsten Laufphasen</target>
+        <target state="needs-review-translation">Trainingsreichste Laufphasen</target>
       </trans-unit>
       <trans-unit id="342b8f8f23bcaca9e67a94bfceb2b1ce2d079d32" resname="Most windy activities">
         <source>Most windy activities</source>
@@ -7366,11 +7358,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="43e57e3f3f5800b106abf4cca5768dce5f001500" resname="Performance Condition">
         <source>Performance Condition</source>
-        <target>Leistungszustand</target>
+        <target state="needs-review-translation">Leistungszustand</target>
       </trans-unit>
       <trans-unit id="316047c6d1d3c49069bbbd100fa00f784ba5e6fc" resname="Performance condition">
         <source>Performance condition</source>
-        <target>Leistungszustand</target>
+        <target state="needs-review-translation">Leistungszustand</target>
       </trans-unit>
       <trans-unit id="c1aa18c383fc3e85f09b9a190c590bb89b31e4ca" resname="Personal best">
         <source>Personal best</source>
@@ -8096,6 +8088,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>The calculation of elevation data is very difficult - there is not one single solution. Bad gps data can be corrected via srtm-data but these are only available in a 90x90m grid and not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
         <target>Die Berechnung von Höhenmetern erweist sich immer als schwierig, weil es kein "richtig" gibt. Fehlerhafte GPS-Daten können zwar durch SRTM-Daten korrigiert werden, aber auch diese liegen nur in einem Raster von 90x90m vor und sind teilweise stark verrauscht. Um dieses Rauschen zu entfernen, kann ein Glättungsalgorithmus verwendet werden. Da sich der verwendete Algorithmus (und seine Einstellungen) von Programm zu Programm unterscheidet, kommt man niemals bei jeder Software (wie Garmin Connect, SportTracks, etc.) auf die gleichen Werte.</target>
       </trans-unit>
+      <trans-unit id="c675c3688922fc8d6b8615749e4a27e3a0bdcb8e" resname="The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.">
+        <source>The calculation of elevation data is very difficult - there is not one single solution. Bad GPS data can be corrected with elevation models, but their resolution differs from region to region and they are not always perfectly accurate. In addition, every platform uses another algorithm to determine the elevation value (for up-/downwards). We give you therefore the possibility to choose algorithm and threshold such that the values fit your experience.</source>
+        <target state="needs-review-translation">Die Berechnung von Höhenmetern erweist sich immer als schwierig, weil es kein "richtig" gibt. Fehlerhafte GPS-Daten können zwar mithilfe von Höhenmodellen korrigiert werden, aber deren Auflösung ist je nach Region unterschiedlich und auch sie sind teilweise verrauscht. Um dieses Rauschen zu entfernen, kann ein Glättungsalgorithmus verwendet werden. Da sich der verwendete Algorithmus (und seine Einstellungen) von Programm zu Programm unterscheidet, kommt man niemals bei jeder Software (wie Garmin Connect, SportTracks, etc.) auf die gleichen Werte.</target>
+      </trans-unit>
+      <trans-unit id="106ef96c67e71b4e94303404c67c17d110da7afa" resname="Terrain Tiles">
+        <source>Terrain Tiles</source>
+        <target state="needs-review-translation">Geländedaten (Terrain Tiles)</target>
+      </trans-unit>
       <trans-unit id="70fcc1207ea8bdc8a220f372eda3b2c4bdc9ec93" resname="The distance can be corrected by a formula from Peter Greif to adapt for elevation.">
         <source>The distance can be corrected by a formula from Peter Greif to adapt for elevation.</source>
         <target>Zur Vo2max-Berechnung die Distanz nach Greif an die Höhenmeter anpassen.</target>
@@ -8682,7 +8682,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="72279617729102ff18a75e8933455b29ec926434" resname="You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,">
         <source>You have trained &lt;strong&gt;%sx&lt;/strong&gt; in total and out of that &lt;strong&gt;%sx&lt;/strong&gt; with a training partner,</source>
-        <target>Du hast &lt;strong&gt;%s x&lt;/strong&gt; gesamt trainiert und davon &lt;strong&gt;%sx&lt;/strong&gt; mit einer/einem TrainingspartnerIn.</target>
+        <target state="needs-review-translation">Du hast &lt;strong&gt;%s x&lt;/strong&gt; gesamt trainiert und davon &lt;strong&gt;%sx&lt;/strong&gt; mit einer/einem TrainingspartnerIn.</target>
       </trans-unit>
       <trans-unit id="2d5a7d147b82fa7ab384afd7b78fe5307c5f8616" resname="You have visited %s different places.">
         <source>You have visited %s different places.</source>
@@ -8858,7 +8858,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="eed36cd681ebc9ac5ad7688cfa67016cf31085d1" resname="avg:">
         <source>avg:</source>
-        <target>durchschn:</target>
+        <target state="needs-review-translation">Ø</target>
       </trans-unit>
       <trans-unit id="61bb8d29b5be7db307cb29005bff087ebe300454" resname="back">
         <source>back</source>
@@ -9366,1043 +9366,1471 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="runalyze-database-update" resname="Database update">
         <source>Database update</source>
-        <target>Datenbank-Update</target>
+        <target state="needs-review-translation">Datenbank-Update</target>
       </trans-unit>
       <trans-unit id="runalyze-database-updates-via-the-web-interface-are-disabled" resname="Database updates via the web interface are disabled.">
         <source>Database updates via the web interface are disabled.</source>
-        <target>Datenbank-Updates über die Weboberfläche sind deaktiviert.</target>
+        <target state="needs-review-translation">Datenbank-Updates über die Weboberfläche sind deaktiviert.</target>
       </trans-unit>
       <trans-unit id="runalyze-a-database-update-is-already-running" resname="A database update is already running.">
         <source>A database update is already running.</source>
-        <target>Ein Datenbank-Update läuft bereits.</target>
+        <target state="needs-review-translation">Ein Datenbank-Update läuft bereits.</target>
       </trans-unit>
       <trans-unit id="runalyze-back-to-system" resname="Back to system">
         <source>Back to system</source>
-        <target>Zurück zum Systembereich</target>
+        <target state="needs-review-translation">Zurück zum Systembereich</target>
       </trans-unit>
       <trans-unit id="runalyze-switch-to-this-account" resname="Switch to this account">
         <source>Switch to this account</source>
-        <target>Zu diesem Konto wechseln</target>
+        <target state="needs-review-translation">Zu diesem Konto wechseln</target>
       </trans-unit>
       <trans-unit id="runalyze-suspend-account" resname="Suspend account">
         <source>Suspend account</source>
-        <target>Konto sperren</target>
+        <target state="needs-review-translation">Konto sperren</target>
       </trans-unit>
       <trans-unit id="runalyze-restore-access" resname="Restore access">
         <source>Restore access</source>
-        <target>Zugriff wiederherstellen</target>
+        <target state="needs-review-translation">Zugriff wiederherstellen</target>
       </trans-unit>
       <trans-unit id="runalyze-suspended" resname="Suspended">
         <source>Suspended</source>
-        <target>Gesperrt</target>
+        <target state="needs-review-translation">Gesperrt</target>
       </trans-unit>
       <trans-unit id="runalyze-restored" resname="Restored">
         <source>Restored</source>
-        <target>Wiederhergestellt</target>
+        <target state="needs-review-translation">Wiederhergestellt</target>
       </trans-unit>
       <trans-unit id="runalyze-switched-to-the-account" resname="Switched to the account">
         <source>Switched to the account</source>
-        <target>Zum Konto gewechselt</target>
+        <target state="needs-review-translation">Zum Konto gewechselt</target>
       </trans-unit>
       <trans-unit id="runalyze-left-the-account" resname="Left the account">
         <source>Left the account</source>
-        <target>Konto verlassen</target>
+        <target state="needs-review-translation">Konto verlassen</target>
       </trans-unit>
       <trans-unit id="runalyze-two-factor-authentication-is-not-enabled" resname="Two-factor authentication is not enabled.">
         <source>Two-factor authentication is not enabled.</source>
-        <target>Die Zwei-Faktor-Anmeldung ist nicht eingeschaltet.</target>
+        <target state="needs-review-translation">Die Zwei-Faktor-Anmeldung ist nicht eingeschaltet.</target>
       </trans-unit>
       <trans-unit id="runalyze-enabled-since" resname="Enabled since">
         <source>Enabled since</source>
-        <target>Eingeschaltet seit</target>
+        <target state="needs-review-translation">Eingeschaltet seit</target>
       </trans-unit>
       <trans-unit id="runalyze-remaining-recovery-codes" resname="Remaining recovery codes">
         <source>Remaining recovery codes</source>
-        <target>Verbleibende Wiederherstellungscodes</target>
+        <target state="needs-review-translation">Verbleibende Wiederherstellungscodes</target>
       </trans-unit>
       <trans-unit id="runalyze-disable-two-factor-authentication-for-username-the-account-can-then-log-in-with" resname="Disable two-factor authentication for %username%? The account can then log in with the password alone.">
         <source>Disable two-factor authentication for %username%? The account can then log in with the password alone.</source>
-        <target>Zwei-Faktor-Anmeldung für %username% abschalten? Das Konto kann sich dann allein mit dem Passwort anmelden.</target>
+        <target state="needs-review-translation">Zwei-Faktor-Anmeldung für %username% abschalten? Das Konto kann sich dann allein mit dem Passwort anmelden.</target>
       </trans-unit>
       <trans-unit id="runalyze-two-factor-authentication-could-not-be-disabled" resname="Two-factor authentication could not be disabled.">
         <source>Two-factor authentication could not be disabled.</source>
-        <target>Die Zwei-Faktor-Anmeldung konnte nicht abgeschaltet werden.</target>
+        <target state="needs-review-translation">Die Zwei-Faktor-Anmeldung konnte nicht abgeschaltet werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-two-factor-authentication-disabled" resname="Two-factor authentication disabled">
         <source>Two-factor authentication disabled</source>
-        <target>Zwei-Faktor-Anmeldung abgeschaltet</target>
+        <target state="needs-review-translation">Zwei-Faktor-Anmeldung abgeschaltet</target>
       </trans-unit>
       <trans-unit id="runalyze-the-account-has-no-api-tokens" resname="The account has no API tokens.">
         <source>The account has no API tokens.</source>
-        <target>Das Konto hat keine API-Tokens.</target>
+        <target state="needs-review-translation">Das Konto hat keine API-Tokens.</target>
       </trans-unit>
       <trans-unit id="runalyze-revoke-api-token-name" resname="Revoke API token %name%">
         <source>Revoke API token %name%</source>
-        <target>API-Token %name% widerrufen</target>
+        <target state="needs-review-translation">API-Token %name% widerrufen</target>
       </trans-unit>
       <trans-unit id="runalyze-the-api-token-could-not-be-revoked" resname="The API token could not be revoked.">
         <source>The API token could not be revoked.</source>
-        <target>Das API-Token konnte nicht widerrufen werden.</target>
+        <target state="needs-review-translation">Das API-Token konnte nicht widerrufen werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-api-token-revoked" resname="API token revoked">
         <source>API token revoked</source>
-        <target>API-Token widerrufen</target>
+        <target state="needs-review-translation">API-Token widerrufen</target>
       </trans-unit>
       <trans-unit id="runalyze-revoke-the-administrator-rights-of-username-the-account-is-logged-out-and-keeps" resname="Revoke the administrator rights of %username%? The account is logged out and keeps its data.">
         <source>Revoke the administrator rights of %username%? The account is logged out and keeps its data.</source>
-        <target>Administratorrechte von %username% entziehen? Das Konto wird abgemeldet und behält seine Daten.</target>
+        <target state="needs-review-translation">Administratorrechte von %username% entziehen? Das Konto wird abgemeldet und behält seine Daten.</target>
       </trans-unit>
       <trans-unit id="runalyze-revoke-administrator-rights" resname="Revoke administrator rights">
         <source>Revoke administrator rights</source>
-        <target>Administratorrechte entziehen</target>
+        <target state="needs-review-translation">Administratorrechte entziehen</target>
       </trans-unit>
       <trans-unit id="runalyze-grant-administrator-rights-to-username-administrators-can-see-and-change-all-acc" resname="Grant administrator rights to %username%? Administrators can see and change all accounts.">
         <source>Grant administrator rights to %username%? Administrators can see and change all accounts.</source>
-        <target>Administratorrechte an %username% vergeben? Administratoren können alle Konten sehen und ändern.</target>
+        <target state="needs-review-translation">Administratorrechte an %username% vergeben? Administratoren können alle Konten sehen und ändern.</target>
       </trans-unit>
       <trans-unit id="runalyze-grant-administrator-rights" resname="Grant administrator rights">
         <source>Grant administrator rights</source>
-        <target>Administratorrechte vergeben</target>
+        <target state="needs-review-translation">Administratorrechte vergeben</target>
       </trans-unit>
       <trans-unit id="runalyze-administrator-rights-granted" resname="Administrator rights granted.">
         <source>Administrator rights granted.</source>
-        <target>Administratorrechte vergeben.</target>
+        <target state="needs-review-translation">Administratorrechte vergeben.</target>
       </trans-unit>
       <trans-unit id="runalyze-administrator-rights-revoked" resname="Administrator rights revoked.">
         <source>Administrator rights revoked.</source>
-        <target>Administratorrechte entzogen.</target>
+        <target state="needs-review-translation">Administratorrechte entzogen.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-role-could-not-be-changed" resname="The role could not be changed.">
         <source>The role could not be changed.</source>
-        <target>Die Rolle konnte nicht geändert werden.</target>
+        <target state="needs-review-translation">Die Rolle konnte nicht geändert werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-administrator-rights-granted-2" resname="Administrator rights granted">
         <source>Administrator rights granted</source>
-        <target>Administratorrechte vergeben</target>
+        <target state="needs-review-translation">Administratorrechte vergeben</target>
       </trans-unit>
       <trans-unit id="runalyze-administrator-rights-revoked-2" resname="Administrator rights revoked">
         <source>Administrator rights revoked</source>
-        <target>Administratorrechte entzogen</target>
+        <target state="needs-review-translation">Administratorrechte entzogen</target>
       </trans-unit>
       <trans-unit id="runalyze-the-failed-jobs-cannot-be-read" resname="The failed jobs cannot be read.">
         <source>The failed jobs cannot be read.</source>
-        <target>Die fehlgeschlagenen Jobs können nicht gelesen werden.</target>
+        <target state="needs-review-translation">Die fehlgeschlagenen Jobs können nicht gelesen werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-there-are-no-failed-jobs" resname="There are no failed jobs.">
         <source>There are no failed jobs.</source>
-        <target>Es gibt keine fehlgeschlagenen Jobs.</target>
+        <target state="needs-review-translation">Es gibt keine fehlgeschlagenen Jobs.</target>
       </trans-unit>
       <trans-unit id="runalyze-a-retried-job-goes-back-to-its-queue-and-is-handled-by-the-next-worker-fix-the-c" resname="A retried job goes back to its queue and is handled by the next worker. Fix the cause of the error first.">
         <source>A retried job goes back to its queue and is handled by the next worker. Fix the cause of the error first.</source>
-        <target>Ein erneut gestarteter Job kommt zurück in seine Warteschlange und wird vom nächsten Worker bearbeitet. Behebe zuerst die Fehlerursache.</target>
+        <target state="needs-review-translation">Ein erneut gestarteter Job kommt zurück in seine Warteschlange und wird vom nächsten Worker bearbeitet. Behebe zuerst die Fehlerursache.</target>
       </trans-unit>
       <trans-unit id="runalyze-only-limit-jobs-are-shown" resname="Only %limit% jobs are shown.">
         <source>Only %limit% jobs are shown.</source>
-        <target>Es werden nur %limit% Jobs angezeigt.</target>
+        <target state="needs-review-translation">Es werden nur %limit% Jobs angezeigt.</target>
       </trans-unit>
       <trans-unit id="runalyze-job" resname="Job">
         <source>Job</source>
-        <target>Job</target>
+        <target state="needs-review-translation">Job</target>
       </trans-unit>
       <trans-unit id="runalyze-queue" resname="Queue">
         <source>Queue</source>
-        <target>Warteschlange</target>
+        <target state="needs-review-translation">Warteschlange</target>
       </trans-unit>
       <trans-unit id="runalyze-account" resname="Account">
         <source>Account</source>
-        <target>Konto</target>
+        <target state="needs-review-translation">Konto</target>
       </trans-unit>
       <trans-unit id="runalyze-failed-at" resname="Failed at">
         <source>Failed at</source>
-        <target>Fehlgeschlagen am</target>
+        <target state="needs-review-translation">Fehlgeschlagen am</target>
       </trans-unit>
       <trans-unit id="runalyze-error" resname="Error">
         <source>Error</source>
-        <target>Fehler</target>
+        <target state="needs-review-translation">Fehler</target>
       </trans-unit>
       <trans-unit id="runalyze-unreadable-message" resname="Unreadable message">
         <source>Unreadable message</source>
-        <target>Nicht lesbare Nachricht</target>
+        <target state="needs-review-translation">Nicht lesbare Nachricht</target>
       </trans-unit>
       <trans-unit id="runalyze-retry" resname="Retry">
         <source>Retry</source>
-        <target>Erneut versuchen</target>
+        <target state="needs-review-translation">Erneut versuchen</target>
       </trans-unit>
       <trans-unit id="runalyze-retry-job-id" resname="Retry job %id%">
         <source>Retry job %id%</source>
-        <target>Job %id% erneut versuchen</target>
+        <target state="needs-review-translation">Job %id% erneut versuchen</target>
       </trans-unit>
       <trans-unit id="runalyze-remove-job-id" resname="Remove job %id%">
         <source>Remove job %id%</source>
-        <target>Job %id% entfernen</target>
+        <target state="needs-review-translation">Job %id% entfernen</target>
       </trans-unit>
       <trans-unit id="runalyze-the-job-has-been-queued-again" resname="The job has been queued again.">
         <source>The job has been queued again.</source>
-        <target>Der Job wurde wieder eingereiht.</target>
+        <target state="needs-review-translation">Der Job wurde wieder eingereiht.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-job-could-not-be-queued-again" resname="The job could not be queued again.">
         <source>The job could not be queued again.</source>
-        <target>Der Job konnte nicht wieder eingereiht werden.</target>
+        <target state="needs-review-translation">Der Job konnte nicht wieder eingereiht werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-job-has-been-removed" resname="The job has been removed.">
         <source>The job has been removed.</source>
-        <target>Der Job wurde entfernt.</target>
+        <target state="needs-review-translation">Der Job wurde entfernt.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-job-is-no-longer-in-the-list" resname="The job is no longer in the list.">
         <source>The job is no longer in the list.</source>
-        <target>Der Job ist nicht mehr in der Liste.</target>
+        <target state="needs-review-translation">Der Job ist nicht mehr in der Liste.</target>
       </trans-unit>
       <trans-unit id="runalyze-runalyze-test-mail" resname="RUNALYZE test mail">
         <source>RUNALYZE test mail</source>
-        <target>RUNALYZE-Testmail</target>
+        <target state="needs-review-translation">RUNALYZE-Testmail</target>
       </trans-unit>
       <trans-unit id="runalyze-this-installation-can-send-mails" resname="This installation can send mails.">
         <source>This installation can send mails.</source>
-        <target>Diese Installation kann E-Mails versenden.</target>
+        <target state="needs-review-translation">Diese Installation kann E-Mails versenden.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-test-mail-to-mail-has-been-sent" resname="The test mail to %mail% has been sent.">
         <source>The test mail to %mail% has been sent.</source>
-        <target>Die Testmail an %mail% wurde versendet.</target>
+        <target state="needs-review-translation">Die Testmail an %mail% wurde versendet.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-test-mail-could-not-be-sent-error" resname="The test mail could not be sent: %error%">
         <source>The test mail could not be sent: %error%</source>
-        <target>Die Testmail konnte nicht versendet werden: %error%</target>
+        <target state="needs-review-translation">Die Testmail konnte nicht versendet werden: %error%</target>
       </trans-unit>
       <trans-unit id="runalyze-the-database-is-not-up-to-date-create-a-backup-and-run-the-database-update" resname="The database is not up to date. Create a backup and run the database update.">
         <source>The database is not up to date. Create a backup and run the database update.</source>
-        <target>Die Datenbank ist nicht aktuell. Erstelle eine Sicherung und führe das Datenbank-Update aus.</target>
+        <target state="needs-review-translation">Die Datenbank ist nicht aktuell. Erstelle eine Sicherung und führe das Datenbank-Update aus.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-web-server-cannot-write-to-all-required-directories-check-that-they-exist-an" resname="The web server cannot write to all required directories. Check that they exist and belong to its user.">
         <source>The web server cannot write to all required directories. Check that they exist and belong to its user.</source>
-        <target>Der Webserver kann nicht in alle benötigten Verzeichnisse schreiben. Prüfe, ob sie vorhanden sind und seinem Benutzer gehören.</target>
+        <target state="needs-review-translation">Der Webserver kann nicht in alle benötigten Verzeichnisse schreiben. Prüfe, ob sie vorhanden sind und seinem Benutzer gehören.</target>
       </trans-unit>
       <trans-unit id="runalyze-show-some-general-statistics-above-the-activity-list-private-activities-are-only" resname="Show some general statistics above the activity list. Private activities are only included if they are displayed in the list.">
         <source>Show some general statistics above the activity list. Private activities are only included if they are displayed in the list.</source>
-        <target>Zeigt allgemeine Statistiken über der Aktivitätenliste. Private Aktivitäten sind nur enthalten, wenn sie in der Liste angezeigt werden.</target>
+        <target state="needs-review-translation">Zeigt allgemeine Statistiken über der Aktivitätenliste. Private Aktivitäten sind nur enthalten, wenn sie in der Liste angezeigt werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-every-host-name-is-accepted-so-links-in-password-mails-can-be-forged-set-symfony" resname="Every host name is accepted, so links in password mails can be forged. Set SYMFONY_TRUSTED_HOSTS to the host name of this installation.">
         <source>Every host name is accepted, so links in password mails can be forged. Set SYMFONY_TRUSTED_HOSTS to the host name of this installation.</source>
-        <target>Jeder Hostname wird akzeptiert, dadurch lassen sich Links in Passwort-Mails fälschen. Setze SYMFONY_TRUSTED_HOSTS auf den Hostnamen dieser Installation.</target>
+        <target state="needs-review-translation">Jeder Hostname wird akzeptiert, dadurch lassen sich Links in Passwort-Mails fälschen. Setze SYMFONY_TRUSTED_HOSTS auf den Hostnamen dieser Installation.</target>
       </trans-unit>
       <trans-unit id="runalyze-pending-database-migrations" resname="Pending database migrations">
         <source>Pending database migrations</source>
-        <target>Ausstehende Datenbank-Migrationen</target>
+        <target state="needs-review-translation">Ausstehende Datenbank-Migrationen</target>
       </trans-unit>
       <trans-unit id="runalyze-directories-without-write-access" resname="Directories without write access">
         <source>Directories without write access</source>
-        <target>Verzeichnisse ohne Schreibzugriff</target>
+        <target state="needs-review-translation">Verzeichnisse ohne Schreibzugriff</target>
       </trans-unit>
       <trans-unit id="runalyze-mail-delivery" resname="Mail delivery">
         <source>Mail delivery</source>
-        <target>E-Mail-Versand</target>
+        <target state="needs-review-translation">E-Mail-Versand</target>
       </trans-unit>
       <trans-unit id="runalyze-send-a-test-mail-to-your-own-address-mail" resname="Send a test mail to your own address %mail%.">
         <source>Send a test mail to your own address %mail%.</source>
-        <target>Sende eine Testmail an deine eigene Adresse %mail%.</target>
+        <target state="needs-review-translation">Sende eine Testmail an deine eigene Adresse %mail%.</target>
       </trans-unit>
       <trans-unit id="runalyze-send-test-mail" resname="Send test mail">
         <source>Send test mail</source>
-        <target>Testmail senden</target>
+        <target state="needs-review-translation">Testmail senden</target>
       </trans-unit>
       <trans-unit id="runalyze-accounts" resname="Accounts">
         <source>Accounts</source>
-        <target>Konten</target>
+        <target state="needs-review-translation">Konten</target>
       </trans-unit>
       <trans-unit id="runalyze-system" resname="System">
         <source>System</source>
-        <target>System</target>
+        <target state="needs-review-translation">System</target>
       </trans-unit>
       <trans-unit id="runalyze-pending-activation" resname="Pending activation">
         <source>Pending activation</source>
-        <target>Aktivierung ausstehend</target>
+        <target state="needs-review-translation">Aktivierung ausstehend</target>
       </trans-unit>
       <trans-unit id="runalyze-active-in-the-last-days-days" resname="Active in the last %days% days">
         <source>Active in the last %days% days</source>
-        <target>In den letzten %days% Tagen aktiv</target>
+        <target state="needs-review-translation">In den letzten %days% Tagen aktiv</target>
       </trans-unit>
       <trans-unit id="runalyze-registered-in-the-last-days-days" resname="Registered in the last %days% days">
         <source>Registered in the last %days% days</source>
-        <target>In den letzten %days% Tagen registriert</target>
+        <target state="needs-review-translation">In den letzten %days% Tagen registriert</target>
       </trans-unit>
       <trans-unit id="runalyze-the-activation-mail-has-been-sent" resname="The activation mail has been sent.">
         <source>The activation mail has been sent.</source>
-        <target>Die Aktivierungsmail wurde versendet.</target>
+        <target state="needs-review-translation">Die Aktivierungsmail wurde versendet.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-activation-mail-could-not-be-sent-error" resname="The activation mail could not be sent: %error%">
         <source>The activation mail could not be sent: %error%</source>
-        <target>Die Aktivierungsmail konnte nicht versendet werden: %error%</target>
+        <target state="needs-review-translation">Die Aktivierungsmail konnte nicht versendet werden: %error%</target>
       </trans-unit>
       <trans-unit id="runalyze-the-account-cannot-be-activated-by-mail" resname="The account cannot be activated by mail.">
         <source>The account cannot be activated by mail.</source>
-        <target>Das Konto kann nicht per E-Mail aktiviert werden.</target>
+        <target state="needs-review-translation">Das Konto kann nicht per E-Mail aktiviert werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-send-the-activation-link-to-mail-again" resname="Send the activation link to %mail% again?">
         <source>Send the activation link to %mail% again?</source>
-        <target>Den Aktivierungslink erneut an %mail% senden?</target>
+        <target state="needs-review-translation">Den Aktivierungslink erneut an %mail% senden?</target>
       </trans-unit>
       <trans-unit id="runalyze-resend-activation-mail" resname="Resend activation mail">
         <source>Resend activation mail</source>
-        <target>Aktivierungsmail erneut senden</target>
+        <target state="needs-review-translation">Aktivierungsmail erneut senden</target>
       </trans-unit>
       <trans-unit id="runalyze-activation-mail-resent" resname="Activation mail resent">
         <source>Activation mail resent</source>
-        <target>Aktivierungsmail erneut gesendet</target>
+        <target state="needs-review-translation">Aktivierungsmail erneut gesendet</target>
       </trans-unit>
       <trans-unit id="runalyze-back-to-accounts" resname="Back to accounts">
         <source>Back to accounts</source>
-        <target>Zurück zu den Konten</target>
+        <target state="needs-review-translation">Zurück zu den Konten</target>
       </trans-unit>
       <trans-unit id="runalyze-email" resname="Email">
         <source>Email</source>
-        <target>E-Mail</target>
+        <target state="needs-review-translation">E-Mail</target>
       </trans-unit>
       <trans-unit id="runalyze-role" resname="Role">
         <source>Role</source>
-        <target>Rolle</target>
+        <target state="needs-review-translation">Rolle</target>
       </trans-unit>
       <trans-unit id="runalyze-registered" resname="Registered">
         <source>Registered</source>
-        <target>Registriert</target>
+        <target state="needs-review-translation">Registriert</target>
       </trans-unit>
       <trans-unit id="runalyze-last-access" resname="Last access">
         <source>Last access</source>
-        <target>Letzter Zugriff</target>
+        <target state="needs-review-translation">Letzter Zugriff</target>
       </trans-unit>
       <trans-unit id="runalyze-administration" resname="Administration">
         <source>Administration</source>
-        <target>Administration</target>
+        <target state="needs-review-translation">Administration</target>
       </trans-unit>
       <trans-unit id="runalyze-administrator" resname="Administrator">
         <source>Administrator</source>
-        <target>Administrator</target>
+        <target state="needs-review-translation">Administrator</target>
       </trans-unit>
       <trans-unit id="runalyze-user" resname="User">
         <source>User</source>
-        <target>Benutzer</target>
+        <target state="needs-review-translation">Benutzer</target>
       </trans-unit>
       <trans-unit id="runalyze-username-or-email" resname="Username or email">
         <source>Username or email</source>
-        <target>Benutzername oder E-Mail</target>
+        <target state="needs-review-translation">Benutzername oder E-Mail</target>
       </trans-unit>
       <trans-unit id="runalyze-all-roles" resname="All roles">
         <source>All roles</source>
-        <target>Alle Rollen</target>
+        <target state="needs-review-translation">Alle Rollen</target>
       </trans-unit>
       <trans-unit id="runalyze-all-statuses" resname="All statuses">
         <source>All statuses</source>
-        <target>Alle Status</target>
+        <target state="needs-review-translation">Alle Status</target>
       </trans-unit>
       <trans-unit id="runalyze-no-accounts-match-your-search" resname="No accounts match your search.">
         <source>No accounts match your search.</source>
-        <target>Keine Konten entsprechen deiner Suche.</target>
+        <target state="needs-review-translation">Keine Konten entsprechen deiner Suche.</target>
       </trans-unit>
       <trans-unit id="runalyze-previous-page" resname="Previous page">
         <source>Previous page</source>
-        <target>Vorherige Seite</target>
+        <target state="needs-review-translation">Vorherige Seite</target>
       </trans-unit>
       <trans-unit id="runalyze-next-page" resname="Next page">
         <source>Next page</source>
-        <target>Nächste Seite</target>
+        <target state="needs-review-translation">Nächste Seite</target>
       </trans-unit>
       <trans-unit id="runalyze-account-pages" resname="Account pages">
         <source>Account pages</source>
-        <target>Seiten der Kontenliste</target>
+        <target state="needs-review-translation">Seiten der Kontenliste</target>
       </trans-unit>
       <trans-unit id="runalyze-the-username-does-not-match-the-account-has-not-been-deleted" resname="The username does not match. The account has not been deleted.">
         <source>The username does not match. The account has not been deleted.</source>
-        <target>Der Benutzername stimmt nicht überein. Das Konto wurde nicht gelöscht.</target>
+        <target state="needs-review-translation">Der Benutzername stimmt nicht überein. Das Konto wurde nicht gelöscht.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-account-could-not-be-deleted" resname="The account could not be deleted.">
         <source>The account could not be deleted.</source>
-        <target>Das Konto konnte nicht gelöscht werden.</target>
+        <target state="needs-review-translation">Das Konto konnte nicht gelöscht werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-account-username-has-been-deleted" resname="The account %username% has been deleted.">
         <source>The account %username% has been deleted.</source>
-        <target>Das Konto %username% wurde gelöscht.</target>
+        <target state="needs-review-translation">Das Konto %username% wurde gelöscht.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-account-username-has-been-deleted-but-not-all-of-its-files-remove-the-files" resname='The account %username% has been deleted, but not all of its files. Remove the files starting with "%id%-" from the data directory.'>
         <source>The account %username% has been deleted, but not all of its files. Remove the files starting with "%id%-" from the data directory.</source>
-        <target>Das Konto %username% wurde gelöscht, aber nicht alle seine Dateien. Entferne die Dateien, die mit „%id%-“ beginnen, aus dem Datenverzeichnis.</target>
+        <target state="needs-review-translation">Das Konto %username% wurde gelöscht, aber nicht alle seine Dateien. Entferne die Dateien, die mit „%id%-“ beginnen, aus dem Datenverzeichnis.</target>
       </trans-unit>
       <trans-unit id="runalyze-enter-the-username-to-confirm" resname="Enter the username to confirm">
         <source>Enter the username to confirm</source>
-        <target>Zur Bestätigung den Benutzernamen eingeben</target>
+        <target state="needs-review-translation">Zur Bestätigung den Benutzernamen eingeben</target>
       </trans-unit>
       <trans-unit id="runalyze-delete-username-with-all-activities-backups-and-other-files-this-cannot-be-undon" resname="Delete %username% with all activities, backups and other files? This cannot be undone.">
         <source>Delete %username% with all activities, backups and other files? This cannot be undone.</source>
-        <target>%username% mit allen Aktivitäten, Backups und anderen Dateien löschen? Das lässt sich nicht rückgängig machen.</target>
+        <target state="needs-review-translation">%username% mit allen Aktivitäten, Backups und anderen Dateien löschen? Das lässt sich nicht rückgängig machen.</target>
       </trans-unit>
       <trans-unit id="runalyze-recently-deleted-accounts" resname="Recently deleted accounts">
         <source>Recently deleted accounts</source>
-        <target>Kürzlich gelöschte Konten</target>
+        <target state="needs-review-translation">Kürzlich gelöschte Konten</target>
       </trans-unit>
       <trans-unit id="runalyze-send-notification" resname="Send notification">
         <source>Send notification</source>
-        <target>Benachrichtigung senden</target>
+        <target state="needs-review-translation">Benachrichtigung senden</target>
       </trans-unit>
       <trans-unit id="runalyze-all-activated-accounts-that-are-not-suspended-receive-the-notification-in-their" resname="All activated accounts that are not suspended receive the notification in their menu. Accounts registered later do not see it.">
         <source>All activated accounts that are not suspended receive the notification in their menu. Accounts registered later do not see it.</source>
-        <target>Alle aktivierten, nicht gesperrten Konten erhalten die Benachrichtigung in ihrem Menü. Später registrierte Konten sehen sie nicht.</target>
+        <target state="needs-review-translation">Alle aktivierten, nicht gesperrten Konten erhalten die Benachrichtigung in ihrem Menü. Später registrierte Konten sehen sie nicht.</target>
       </trans-unit>
       <trans-unit id="runalyze-link-optional" resname="Link (optional)">
         <source>Link (optional)</source>
-        <target>Link (optional)</target>
+        <target state="needs-review-translation">Link (optional)</target>
       </trans-unit>
       <trans-unit id="runalyze-only-accounts-with-the-language" resname="Only accounts with the language">
         <source>Only accounts with the language</source>
-        <target>Nur Konten mit der Sprache</target>
+        <target state="needs-review-translation">Nur Konten mit der Sprache</target>
       </trans-unit>
       <trans-unit id="runalyze-all-languages" resname="All languages">
         <source>All languages</source>
-        <target>Alle Sprachen</target>
+        <target state="needs-review-translation">Alle Sprachen</target>
       </trans-unit>
       <trans-unit id="runalyze-lifetime-in-days" resname="Lifetime in days">
         <source>Lifetime in days</source>
-        <target>Laufzeit in Tagen</target>
+        <target state="needs-review-translation">Laufzeit in Tagen</target>
       </trans-unit>
       <trans-unit id="runalyze-sent-notifications" resname="Sent notifications">
         <source>Sent notifications</source>
-        <target>Gesendete Benachrichtigungen</target>
+        <target state="needs-review-translation">Gesendete Benachrichtigungen</target>
       </trans-unit>
       <trans-unit id="runalyze-no-notifications-have-been-sent" resname="No notifications have been sent.">
         <source>No notifications have been sent.</source>
-        <target>Es wurden keine Benachrichtigungen gesendet.</target>
+        <target state="needs-review-translation">Es wurden keine Benachrichtigungen gesendet.</target>
       </trans-unit>
       <trans-unit id="runalyze-sent" resname="Sent">
         <source>Sent</source>
-        <target>Gesendet</target>
+        <target state="needs-review-translation">Gesendet</target>
       </trans-unit>
       <trans-unit id="runalyze-expires" resname="Expires">
         <source>Expires</source>
-        <target>Läuft ab</target>
+        <target state="needs-review-translation">Läuft ab</target>
       </trans-unit>
       <trans-unit id="runalyze-read" resname="Read">
         <source>Read</source>
-        <target>Gelesen</target>
+        <target state="needs-review-translation">Gelesen</target>
       </trans-unit>
       <trans-unit id="runalyze-the-text-and-the-link-are-too-long-together" resname="The text and the link are too long together.">
         <source>The text and the link are too long together.</source>
-        <target>Text und Link sind zusammen zu lang.</target>
+        <target state="needs-review-translation">Text und Link sind zusammen zu lang.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-notification-has-been-deleted-for-all-accounts" resname="The notification has been deleted for all accounts.">
         <source>The notification has been deleted for all accounts.</source>
-        <target>Die Benachrichtigung wurde für alle Konten gelöscht.</target>
+        <target state="needs-review-translation">Die Benachrichtigung wurde für alle Konten gelöscht.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-notification-does-not-exist-anymore" resname="The notification does not exist anymore.">
         <source>The notification does not exist anymore.</source>
-        <target>Die Benachrichtigung existiert nicht mehr.</target>
+        <target state="needs-review-translation">Die Benachrichtigung existiert nicht mehr.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-same-notification-has-just-been-sent" resname="The same notification has just been sent.">
         <source>The same notification has just been sent.</source>
-        <target>Dieselbe Benachrichtigung wurde gerade erst gesendet.</target>
+        <target state="needs-review-translation">Dieselbe Benachrichtigung wurde gerade erst gesendet.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-notification-has-been-sent-recipients-count" resname="The notification has been sent. Recipients: %count%">
         <source>The notification has been sent. Recipients: %count%</source>
-        <target>Die Benachrichtigung wurde gesendet. Empfänger: %count%</target>
+        <target state="needs-review-translation">Die Benachrichtigung wurde gesendet. Empfänger: %count%</target>
       </trans-unit>
       <trans-unit id="runalyze-there-is-no-account-with-this-language" resname="There is no account with this language.">
         <source>There is no account with this language.</source>
-        <target>Es gibt kein Konto mit dieser Sprache.</target>
+        <target state="needs-review-translation">Es gibt kein Konto mit dieser Sprache.</target>
       </trans-unit>
       <trans-unit id="runalyze-access-audit" resname="Access audit">
         <source>Access audit</source>
-        <target>Zugriffsaudit</target>
+        <target state="needs-review-translation">Zugriffsaudit</target>
       </trans-unit>
       <trans-unit id="runalyze-no-access-events-have-been-recorded" resname="No access events have been recorded.">
         <source>No access events have been recorded.</source>
-        <target>Es wurden keine Zugriffsereignisse protokolliert.</target>
+        <target state="needs-review-translation">Es wurden keine Zugriffsereignisse protokolliert.</target>
       </trans-unit>
       <trans-unit id="runalyze-action" resname="Action">
         <source>Action</source>
-        <target>Aktion</target>
+        <target state="needs-review-translation">Aktion</target>
       </trans-unit>
       <trans-unit id="runalyze-actor" resname="Actor">
         <source>Actor</source>
-        <target>Ausführender</target>
+        <target state="needs-review-translation">Ausführender</target>
       </trans-unit>
       <trans-unit id="runalyze-application-version" resname="Application version">
         <source>Application version</source>
-        <target>Anwendungsversion</target>
+        <target state="needs-review-translation">Anwendungsversion</target>
       </trans-unit>
       <trans-unit id="runalyze-public-registration" resname="Public registration">
         <source>Public registration</source>
-        <target>Öffentliche Registrierung</target>
+        <target state="needs-review-translation">Öffentliche Registrierung</target>
       </trans-unit>
       <trans-unit id="runalyze-enabled" resname="Enabled">
         <source>Enabled</source>
-        <target>Aktiviert</target>
+        <target state="needs-review-translation">Aktiviert</target>
       </trans-unit>
       <trans-unit id="runalyze-disabled" resname="Disabled">
         <source>Disabled</source>
-        <target>Deaktiviert</target>
+        <target state="needs-review-translation">Deaktiviert</target>
       </trans-unit>
       <trans-unit id="runalyze-database" resname="Database">
         <source>Database</source>
-        <target>Datenbank</target>
+        <target state="needs-review-translation">Datenbank</target>
       </trans-unit>
       <trans-unit id="runalyze-available" resname="Available">
         <source>Available</source>
-        <target>Verfügbar</target>
+        <target state="needs-review-translation">Verfügbar</target>
       </trans-unit>
       <trans-unit id="runalyze-unavailable" resname="Unavailable">
         <source>Unavailable</source>
-        <target>Nicht verfügbar</target>
+        <target state="needs-review-translation">Nicht verfügbar</target>
       </trans-unit>
       <trans-unit id="runalyze-failed-background-jobs" resname="Failed background jobs">
         <source>Failed background jobs</source>
-        <target>Fehlgeschlagene Hintergrundjobs</target>
+        <target state="needs-review-translation">Fehlgeschlagene Hintergrundjobs</target>
       </trans-unit>
       <trans-unit id="runalyze-account-suspended" resname="Account suspended.">
         <source>Account suspended.</source>
-        <target>Konto gesperrt.</target>
+        <target state="needs-review-translation">Konto gesperrt.</target>
       </trans-unit>
       <trans-unit id="runalyze-access-restored" resname="Access restored.">
         <source>Access restored.</source>
-        <target>Zugriff wiederhergestellt.</target>
+        <target state="needs-review-translation">Zugriff wiederhergestellt.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-account-access-state-could-not-be-changed" resname="The account access state could not be changed.">
         <source>The account access state could not be changed.</source>
-        <target>Der Zugriffsstatus des Kontos konnte nicht geändert werden.</target>
+        <target state="needs-review-translation">Der Zugriffsstatus des Kontos konnte nicht geändert werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-suspend-access-for-username" resname="Suspend access for %username%?">
         <source>Suspend access for %username%?</source>
-        <target>Zugriff für %username% sperren?</target>
+        <target state="needs-review-translation">Zugriff für %username% sperren?</target>
       </trans-unit>
       <trans-unit id="runalyze-restore-access-for-username" resname="Restore access for %username%?">
         <source>Restore access for %username%?</source>
-        <target>Zugriff für %username% wiederherstellen?</target>
+        <target state="needs-review-translation">Zugriff für %username% wiederherstellen?</target>
       </trans-unit>
       <trans-unit id="runalyze-you-are-using-runalyze-as-username" resname="You are using RUNALYZE as %username%.">
         <source>You are using RUNALYZE as %username%.</source>
-        <target>Du verwendest RUNALYZE als %username%.</target>
+        <target state="needs-review-translation">Du verwendest RUNALYZE als %username%.</target>
       </trans-unit>
       <trans-unit id="runalyze-confirm-your-password" resname="Confirm your password">
         <source>Confirm your password</source>
-        <target>Passwort bestätigen</target>
+        <target state="needs-review-translation">Passwort bestätigen</target>
       </trans-unit>
       <trans-unit id="runalyze-you-entered-your-password-some-time-ago-please-enter-it-again-to-continue" resname="You entered your password some time ago. Please enter it again to continue.">
         <source>You entered your password some time ago. Please enter it again to continue.</source>
-        <target>Deine letzte Passworteingabe liegt schon länger zurück. Bitte gib es erneut ein, um fortzufahren.</target>
+        <target state="needs-review-translation">Deine letzte Passworteingabe liegt schon länger zurück. Bitte gib es erneut ein, um fortzufahren.</target>
       </trans-unit>
       <trans-unit id="runalyze-confirm" resname="Confirm">
         <source>Confirm</source>
-        <target>Bestätigen</target>
+        <target state="needs-review-translation">Bestätigen</target>
       </trans-unit>
       <trans-unit id="runalyze-back-to-the-dashboard" resname="Back to the dashboard">
         <source>Back to the dashboard</source>
-        <target>Zurück zum Dashboard</target>
+        <target state="needs-review-translation">Zurück zum Dashboard</target>
       </trans-unit>
       <trans-unit id="runalyze-request-deletion" resname="Request deletion">
         <source>Request deletion</source>
-        <target>Löschung anfordern</target>
+        <target state="needs-review-translation">Löschung anfordern</target>
       </trans-unit>
       <trans-unit id="runalyze-the-link-is-wrong-or-has-expired" resname="The link is wrong or has expired.">
         <source>The link is wrong or has expired.</source>
-        <target>Der Link ist falsch oder abgelaufen.</target>
+        <target state="needs-review-translation">Der Link ist falsch oder abgelaufen.</target>
       </trans-unit>
       <trans-unit id="runalyze-some-of-your-files-could-not-be-removed-the-administrator-has-to-remove-them" resname="Some of your files could not be removed. The administrator has to remove them.">
         <source>Some of your files could not be removed. The administrator has to remove them.</source>
-        <target>Einige deiner Dateien konnten nicht entfernt werden. Der Administrator muss sie entfernen.</target>
+        <target state="needs-review-translation">Einige deiner Dateien konnten nicht entfernt werden. Der Administrator muss sie entfernen.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-link-is-valid-for-24-hours" resname="The link is valid for 24 hours.">
         <source>The link is valid for 24 hours.</source>
-        <target>Der Link ist 24 Stunden gültig.</target>
+        <target state="needs-review-translation">Der Link ist 24 Stunden gültig.</target>
       </trans-unit>
       <trans-unit id="runalyze-two-factor-authentication" resname="Two-factor authentication">
         <source>Two-factor authentication</source>
-        <target>Zwei-Faktor-Anmeldung</target>
+        <target state="needs-review-translation">Zwei-Faktor-Anmeldung</target>
       </trans-unit>
       <trans-unit id="runalyze-after-enabling-it-you-need-your-password-and-a-code-from-an-authenticator-app-to" resname="After enabling it, you need your password and a code from an authenticator app to log in.">
         <source>After enabling it, you need your password and a code from an authenticator app to log in.</source>
-        <target>Danach brauchst du zum Anmelden dein Passwort und einen Code aus einer Authenticator-App.</target>
+        <target state="needs-review-translation">Danach brauchst du zum Anmelden dein Passwort und einen Code aus einer Authenticator-App.</target>
       </trans-unit>
       <trans-unit id="runalyze-scan-the-qr-code-with-your-authenticator-app-or-enter-the-key-manually-then-conf" resname="Scan the QR code with your authenticator app or enter the key manually. Then confirm with the code that the app shows.">
         <source>Scan the QR code with your authenticator app or enter the key manually. Then confirm with the code that the app shows.</source>
-        <target>Scanne den QR-Code mit deiner Authenticator-App oder gib den Schlüssel von Hand ein. Bestätige danach mit dem Code, den die App anzeigt.</target>
+        <target state="needs-review-translation">Scanne den QR-Code mit deiner Authenticator-App oder gib den Schlüssel von Hand ein. Bestätige danach mit dem Code, den die App anzeigt.</target>
       </trans-unit>
       <trans-unit id="runalyze-qr-code-for-your-authenticator-app" resname="QR code for your authenticator app">
         <source>QR code for your authenticator app</source>
-        <target>QR-Code für deine Authenticator-App</target>
+        <target state="needs-review-translation">QR-Code für deine Authenticator-App</target>
       </trans-unit>
       <trans-unit id="runalyze-key" resname="Key">
         <source>Key</source>
-        <target>Schlüssel</target>
+        <target state="needs-review-translation">Schlüssel</target>
       </trans-unit>
       <trans-unit id="runalyze-code-from-your-app" resname="Code from your app">
         <source>Code from your app</source>
-        <target>Code aus deiner App</target>
+        <target state="needs-review-translation">Code aus deiner App</target>
       </trans-unit>
       <trans-unit id="runalyze-enable-two-factor-authentication" resname="Enable two-factor authentication">
         <source>Enable two-factor authentication</source>
-        <target>Zwei-Faktor-Anmeldung aktivieren</target>
+        <target state="needs-review-translation">Zwei-Faktor-Anmeldung aktivieren</target>
       </trans-unit>
       <trans-unit id="runalyze-this-code-is-not-valid-please-try-the-current-one" resname="This code is not valid. Please try the current one.">
         <source>This code is not valid. Please try the current one.</source>
-        <target>Dieser Code ist nicht gültig. Bitte versuche es mit dem aktuellen.</target>
+        <target state="needs-review-translation">Dieser Code ist nicht gültig. Bitte versuche es mit dem aktuellen.</target>
       </trans-unit>
       <trans-unit id="runalyze-two-factor-authentication-is-enabled" resname="Two-factor authentication is enabled.">
         <source>Two-factor authentication is enabled.</source>
-        <target>Die Zwei-Faktor-Anmeldung ist aktiv.</target>
+        <target state="needs-review-translation">Die Zwei-Faktor-Anmeldung ist aktiv.</target>
       </trans-unit>
       <trans-unit id="runalyze-store-these-recovery-codes-in-a-safe-place-they-are-shown-only-once-each-of-them" resname="Store these recovery codes in a safe place. They are shown only once. Each of them replaces a code from your app one time.">
         <source>Store these recovery codes in a safe place. They are shown only once. Each of them replaces a code from your app one time.</source>
-        <target>Bewahre diese Wiederherstellungscodes sicher auf. Sie werden nur einmal angezeigt. Jeder von ihnen ersetzt einmalig einen Code aus deiner App.</target>
+        <target state="needs-review-translation">Bewahre diese Wiederherstellungscodes sicher auf. Sie werden nur einmal angezeigt. Jeder von ihnen ersetzt einmalig einen Code aus deiner App.</target>
       </trans-unit>
       <trans-unit id="runalyze-unused-recovery-codes-count" resname="Unused recovery codes: %count%">
         <source>Unused recovery codes: %count%</source>
-        <target>Unbenutzte Wiederherstellungscodes: %count%</target>
+        <target state="needs-review-translation">Unbenutzte Wiederherstellungscodes: %count%</target>
       </trans-unit>
       <trans-unit id="runalyze-new-recovery-codes-replace-all-previous-ones" resname="New recovery codes replace all previous ones.">
         <source>New recovery codes replace all previous ones.</source>
-        <target>Neue Wiederherstellungscodes ersetzen alle bisherigen.</target>
+        <target state="needs-review-translation">Neue Wiederherstellungscodes ersetzen alle bisherigen.</target>
       </trans-unit>
       <trans-unit id="runalyze-create-new-recovery-codes" resname="Create new recovery codes">
         <source>Create new recovery codes</source>
-        <target>Neue Wiederherstellungscodes erzeugen</target>
+        <target state="needs-review-translation">Neue Wiederherstellungscodes erzeugen</target>
       </trans-unit>
       <trans-unit id="runalyze-without-two-factor-authentication-your-password-is-sufficient-to-log-in" resname="Without two-factor authentication, your password is sufficient to log in.">
         <source>Without two-factor authentication, your password is sufficient to log in.</source>
-        <target>Ohne Zwei-Faktor-Anmeldung genügt dein Passwort zum Anmelden.</target>
+        <target state="needs-review-translation">Ohne Zwei-Faktor-Anmeldung genügt dein Passwort zum Anmelden.</target>
       </trans-unit>
       <trans-unit id="runalyze-disable-two-factor-authentication" resname="Disable two-factor authentication">
         <source>Disable two-factor authentication</source>
-        <target>Zwei-Faktor-Anmeldung abschalten</target>
+        <target state="needs-review-translation">Zwei-Faktor-Anmeldung abschalten</target>
       </trans-unit>
       <trans-unit id="runalyze-two-factor-authentication-has-been-disabled" resname="Two-factor authentication has been disabled.">
         <source>Two-factor authentication has been disabled.</source>
-        <target>Die Zwei-Faktor-Anmeldung wurde abgeschaltet.</target>
+        <target state="needs-review-translation">Die Zwei-Faktor-Anmeldung wurde abgeschaltet.</target>
       </trans-unit>
       <trans-unit id="runalyze-enter-the-code-from-your-authenticator-app-or-one-of-your-recovery-codes" resname="Enter the code from your authenticator app or one of your recovery codes.">
         <source>Enter the code from your authenticator app or one of your recovery codes.</source>
-        <target>Gib den Code aus deiner Authenticator-App oder einen deiner Wiederherstellungscodes ein.</target>
+        <target state="needs-review-translation">Gib den Code aus deiner Authenticator-App oder einen deiner Wiederherstellungscodes ein.</target>
       </trans-unit>
       <trans-unit id="runalyze-this-code-is-not-valid-or-has-already-been-used" resname="This code is not valid or has already been used.">
         <source>This code is not valid or has already been used.</source>
-        <target>Dieser Code ist nicht gültig oder wurde bereits verwendet.</target>
+        <target state="needs-review-translation">Dieser Code ist nicht gültig oder wurde bereits verwendet.</target>
       </trans-unit>
       <trans-unit id="runalyze-cancel-login" resname="Cancel login">
         <source>Cancel login</source>
-        <target>Anmeldung abbrechen</target>
+        <target state="needs-review-translation">Anmeldung abbrechen</target>
       </trans-unit>
       <trans-unit id="runalyze-upload-scripts-can-then-no-longer-use-your-password-they-need-an-api-token" resname="Upload scripts can then no longer use your password. They need an API token.">
         <source>Upload scripts can then no longer use your password. They need an API token.</source>
-        <target>Upload-Skripte können dann nicht mehr dein Passwort verwenden. Sie brauchen ein API-Token.</target>
+        <target state="needs-review-translation">Upload-Skripte können dann nicht mehr dein Passwort verwenden. Sie brauchen ein API-Token.</target>
       </trans-unit>
       <trans-unit id="runalyze-api-tokens" resname="API tokens">
         <source>API tokens</source>
-        <target>API-Tokens</target>
+        <target state="needs-review-translation">API-Tokens</target>
       </trans-unit>
       <trans-unit id="runalyze-upload-scripts-can-use-an-api-token-instead-of-your-password-a-token-only-gives" resname="Upload scripts can use an API token instead of your password. A token only gives access to the API and can be revoked at any time.">
         <source>Upload scripts can use an API token instead of your password. A token only gives access to the API and can be revoked at any time.</source>
-        <target>Upload-Skripte können statt deines Passworts ein API-Token verwenden. Ein Token gilt nur für die API und kann jederzeit widerrufen werden.</target>
+        <target state="needs-review-translation">Upload-Skripte können statt deines Passworts ein API-Token verwenden. Ein Token gilt nur für die API und kann jederzeit widerrufen werden.</target>
       </trans-unit>
       <trans-unit id="runalyze-copy-the-new-token-now-it-is-shown-only-once" resname="Copy the new token now. It is shown only once.">
         <source>Copy the new token now. It is shown only once.</source>
-        <target>Kopiere das neue Token jetzt. Es wird nur einmal angezeigt.</target>
+        <target state="needs-review-translation">Kopiere das neue Token jetzt. Es wird nur einmal angezeigt.</target>
       </trans-unit>
       <trans-unit id="runalyze-name-e-g-of-the-script" resname="Name, e.g. of the script">
         <source>Name, e.g. of the script</source>
-        <target>Name, z. B. des Skripts</target>
+        <target state="needs-review-translation">Name, z. B. des Skripts</target>
       </trans-unit>
       <trans-unit id="runalyze-created" resname="Created">
         <source>Created</source>
-        <target>Erstellt</target>
+        <target state="needs-review-translation">Erstellt</target>
       </trans-unit>
       <trans-unit id="runalyze-last-used" resname="Last used">
         <source>Last used</source>
-        <target>Zuletzt verwendet</target>
+        <target state="needs-review-translation">Zuletzt verwendet</target>
       </trans-unit>
       <trans-unit id="runalyze-revoke" resname="Revoke">
         <source>Revoke</source>
-        <target>Widerrufen</target>
+        <target state="needs-review-translation">Widerrufen</target>
       </trans-unit>
       <trans-unit id="runalyze-create-api-token" resname="Create API token">
         <source>Create API token</source>
-        <target>API-Token erstellen</target>
+        <target state="needs-review-translation">API-Token erstellen</target>
       </trans-unit>
       <trans-unit id="runalyze-the-api-token-has-been-revoked" resname="The API token has been revoked.">
         <source>The API token has been revoked.</source>
-        <target>Das API-Token wurde widerrufen.</target>
+        <target state="needs-review-translation">Das API-Token wurde widerrufen.</target>
       </trans-unit>
       <trans-unit id="runalyze-nothing-has-been-imported-or-deleted" resname="Nothing has been imported or deleted.">
         <source>Nothing has been imported or deleted.</source>
-        <target>Es wurde nichts importiert oder gelöscht.</target>
+        <target state="needs-review-translation">Es wurde nichts importiert oder gelöscht.</target>
       </trans-unit>
       <trans-unit id="runalyze-base" resname="Base">
         <source>Base</source>
-        <target>Basis</target>
+        <target state="needs-review-translation">Basis</target>
       </trans-unit>
       <trans-unit id="runalyze-anaerobic" resname="Anaerobic">
         <source>Anaerobic</source>
-        <target>Anaerob</target>
+        <target state="needs-review-translation">Anaerob</target>
       </trans-unit>
       <trans-unit id="runalyze-very-weak" resname="Very weak">
         <source>Very weak</source>
-        <target>Sehr schwach</target>
+        <target state="needs-review-translation">Sehr schwach</target>
       </trans-unit>
       <trans-unit id="runalyze-weak" resname="Weak">
         <source>Weak</source>
-        <target>Schwach</target>
+        <target state="needs-review-translation">Schwach</target>
       </trans-unit>
       <trans-unit id="runalyze-strong" resname="Strong">
         <source>Strong</source>
-        <target>Stark</target>
+        <target state="needs-review-translation">Stark</target>
       </trans-unit>
       <trans-unit id="runalyze-very-strong" resname="Very strong">
         <source>Very strong</source>
-        <target>Sehr stark</target>
+        <target state="needs-review-translation">Sehr stark</target>
       </trans-unit>
       <trans-unit id="runalyze-moderate" resname="Moderate">
         <source>Moderate</source>
-        <target>Moderat</target>
+        <target state="needs-review-translation">Moderat</target>
       </trans-unit>
       <trans-unit id="runalyze-find-route-name" resname="Find route name">
         <source>Find route name</source>
-        <target>Streckennamen ermitteln</target>
+        <target state="needs-review-translation">Streckennamen ermitteln</target>
       </trans-unit>
       <trans-unit id="runalyze-this-value-has-been-estimated" resname="This value has been estimated.">
         <source>This value has been estimated.</source>
-        <target>Dieser Wert wurde geschätzt.</target>
+        <target state="needs-review-translation">Dieser Wert wurde geschätzt.</target>
       </trans-unit>
       <trans-unit id="runalyze-searching-for-the-route-name" resname="Searching for the route name">
         <source>Searching for the route name</source>
-        <target>Streckenname wird gesucht</target>
+        <target state="needs-review-translation">Streckenname wird gesucht</target>
       </trans-unit>
       <trans-unit id="runalyze-the-route-name-has-been-filled-in-it-is-saved-together-with-the-form" resname="The route name has been filled in. It is saved together with the form.">
         <source>The route name has been filled in. It is saved together with the form.</source>
-        <target>Der Streckenname wurde eingetragen. Er wird zusammen mit dem Formular gespeichert.</target>
+        <target state="needs-review-translation">Der Streckenname wurde eingetragen. Er wird zusammen mit dem Formular gespeichert.</target>
       </trans-unit>
       <trans-unit id="runalyze-no-route-name-has-been-found" resname="No route name has been found.">
         <source>No route name has been found.</source>
-        <target>Es wurde kein Streckenname gefunden.</target>
+        <target state="needs-review-translation">Es wurde kein Streckenname gefunden.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-route-name-could-not-be-retrieved-please-try-again-later" resname="The route name could not be retrieved. Please try again later.">
         <source>The route name could not be retrieved. Please try again later.</source>
-        <target>Der Streckenname konnte nicht abgerufen werden. Bitte versuche es später erneut.</target>
+        <target state="needs-review-translation">Der Streckenname konnte nicht abgerufen werden. Bitte versuche es später erneut.</target>
       </trans-unit>
       <trans-unit id="runalyze-d-deleted-d-updated-d-inserted" resname="%d deleted, %d updated, %d inserted">
         <source>%d deleted, %d updated, %d inserted</source>
-        <target>%d gelöscht, %d aktualisiert, %d eingefügt</target>
+        <target state="needs-review-translation">%d gelöscht, %d aktualisiert, %d eingefügt</target>
       </trans-unit>
       <trans-unit id="runalyze-alternative-sports" resname="Alternative sports">
         <source>Alternative sports</source>
-        <target>Alternativsportarten</target>
+        <target state="needs-review-translation">Alternativsportarten</target>
       </trans-unit>
       <trans-unit id="runalyze-calculate-experimental-values-as-shape-and-fatigue-based-on-trimp-marathon-shape" resname="Calculate experimental values as shape and fatigue based on TRIMP, marathon shape and your VO2max shape.">
         <source>Calculate experimental values as shape and fatigue based on TRIMP, marathon shape and your VO2max shape.</source>
-        <target>Berechnet experimentelle Werte wie Form und Ermüdung anhand von TRIMP, Marathonform und deiner VO2max-Form.</target>
+        <target state="needs-review-translation">Berechnet experimentelle Werte wie Form und Ermüdung anhand von TRIMP, Marathonform und deiner VO2max-Form.</target>
       </trans-unit>
       <trans-unit id="runalyze-create-the-first-administrator" resname="Create the first administrator">
         <source>Create the first administrator</source>
-        <target>Ersten Administrator anlegen</target>
+        <target state="needs-review-translation">Ersten Administrator anlegen</target>
       </trans-unit>
       <trans-unit id="runalyze-detect-pauses-distance-not-increasing-when-importing-tcx-files" resname="Detect pauses (distance not increasing) when importing TCX files">
         <source>Detect pauses (distance not increasing) when importing TCX files</source>
-        <target>Pausen beim Import von TCX-Dateien erkennen (Distanz bleibt gleich)</target>
+        <target state="needs-review-translation">Pausen beim Import von TCX-Dateien erkennen (Distanz bleibt gleich)</target>
       </trans-unit>
       <trans-unit id="runalyze-effective-vo2max-icon" resname="Effective VO2max icon">
         <source>Effective VO2max icon</source>
-        <target>Symbol für den effektiven VO2max</target>
+        <target state="needs-review-translation">Symbol für den effektiven VO2max</target>
       </trans-unit>
       <trans-unit id="runalyze-if-the-account-exists-and-a-new-link-can-be-issued-a-password-recovery-email-wil" resname="If the account exists and a new link can be issued, a password recovery email will be sent. The link is valid for 24 hours.">
         <source>If the account exists and a new link can be issued, a password recovery email will be sent. The link is valid for 24 hours.</source>
-        <target>Falls das Konto existiert und ein neuer Link ausgestellt werden kann, wird eine E-Mail zum Zurücksetzen des Passworts verschickt. Der Link ist 24 Stunden gültig.</target>
+        <target state="needs-review-translation">Falls das Konto existiert und ein neuer Link ausgestellt werden kann, wird eine E-Mail zum Zurücksetzen des Passworts verschickt. Der Link ist 24 Stunden gültig.</target>
       </trans-unit>
       <trans-unit id="runalyze-install-runalyze" resname="Install Runalyze">
         <source>Install Runalyze</source>
-        <target>Runalyze installieren</target>
+        <target state="needs-review-translation">Runalyze installieren</target>
       </trans-unit>
       <trans-unit id="runalyze-normal" resname="Normal">
         <source>Normal</source>
-        <target>Normal</target>
+        <target state="needs-review-translation">Normal</target>
       </trans-unit>
       <trans-unit id="runalyze-note-season-means-the-current-season-in-the-german-kmspiel" resname='Note: Season means the current season in the german "kmspiel"'>
         <source>Note: Season means the current season in the german "kmspiel"</source>
-        <target>Hinweis: Saison bezieht sich auf die aktuelle Saison im deutschen "kmspiel"</target>
+        <target state="needs-review-translation">Hinweis: Saison bezieht sich auf die aktuelle Saison im deutschen "kmspiel"</target>
       </trans-unit>
       <trans-unit id="runalyze-nothing-changed" resname="Nothing changed.">
         <source>Nothing changed.</source>
-        <target>Es wurde nichts geändert.</target>
+        <target state="needs-review-translation">Es wurde nichts geändert.</target>
       </trans-unit>
       <trans-unit id="runalyze-runalyze-version-runalyzeversionfile-of-your-backup-file-does-not-match-current" resname="RUNALYZE version %runalyzeVersionFile% of your backup file does not match current version v%runalyzeVersion%.">
         <source>RUNALYZE version %runalyzeVersionFile% of your backup file does not match current version v%runalyzeVersion%.</source>
-        <target>Die RUNALYZE-Version %runalyzeVersionFile% deiner Backup-Datei stimmt nicht mit der aktuellen Version v%runalyzeVersion% überein.</target>
+        <target state="needs-review-translation">Die RUNALYZE-Version %runalyzeVersionFile% deiner Backup-Datei stimmt nicht mit der aktuellen Version v%runalyzeVersion% überein.</target>
       </trans-unit>
       <trans-unit id="runalyze-reumann-witkam" resname="Reumann-Witkam">
         <source>Reumann-Witkam</source>
-        <target>Reumann-Witkam</target>
+        <target state="needs-review-translation">Reumann-Witkam</target>
       </trans-unit>
       <trans-unit id="runalyze-runalyze-is-ready-sign-in-with-your-administrator-account" resname="Runalyze is ready. Sign in with your administrator account.">
         <source>Runalyze is ready. Sign in with your administrator account.</source>
-        <target>Runalyze ist bereit. Melde dich mit deinem Administratorkonto an.</target>
+        <target state="needs-review-translation">Runalyze ist bereit. Melde dich mit deinem Administratorkonto an.</target>
       </trans-unit>
       <trans-unit id="runalyze-sign-in" resname="Sign in">
         <source>Sign in</source>
-        <target>Anmelden</target>
+        <target state="needs-review-translation">Anmelden</target>
       </trans-unit>
       <trans-unit id="runalyze-sprint" resname="Sprint">
         <source>Sprint</source>
-        <target>Sprint</target>
+        <target state="needs-review-translation">Sprint</target>
       </trans-unit>
       <trans-unit id="runalyze-tempo" resname="Tempo">
         <source>Tempo</source>
-        <target>Tempo</target>
+        <target state="needs-review-translation">Tempo</target>
       </trans-unit>
       <trans-unit id="runalyze-the-original-elevation-data-is-based-on-a-barometric-measurement" resname="The original elevation data is based on a barometric measurement.">
         <source>The original elevation data is based on a barometric measurement.</source>
-        <target>Die ursprünglichen Höhendaten beruhen auf einer barometrischen Messung.</target>
+        <target state="needs-review-translation">Die ursprünglichen Höhendaten beruhen auf einer barometrischen Messung.</target>
       </trans-unit>
       <trans-unit id="runalyze-there-was-a-problem-with-activity-d-error-message-s" resname="There was a problem with activity %d. Error message: %s">
         <source>There was a problem with activity %d. Error message: %s</source>
-        <target>Es gab ein Problem mit der Aktivität %d. Fehlermeldung: %s</target>
+        <target state="needs-review-translation">Es gab ein Problem mit der Aktivität %d. Fehlermeldung: %s</target>
       </trans-unit>
       <trans-unit id="runalyze-this-value-will-be-calculated-automatically-from-duration-and-average-heart-rate" resname="This value will be calculated automatically from duration and average heart rate, or from duration and sport settings if heart rate, gender, year of birth or weight are unknown. If activated in your configuration, it is updated when you change the duration, the average heart rate or the type of sport.">
         <source>This value will be calculated automatically from duration and average heart rate, or from duration and sport settings if heart rate, gender, year of birth or weight are unknown. If activated in your configuration, it is updated when you change the duration, the average heart rate or the type of sport.</source>
-        <target>Dieser Wert wird automatisch aus Dauer und durchschnittlicher Herzfrequenz berechnet oder aus Dauer und Einstellungen der Sportart, wenn Herzfrequenz, Geschlecht, Geburtsjahr oder Gewicht unbekannt sind. Wenn es in deiner Konfiguration aktiviert ist, wird er bei einer Änderung der Dauer, der durchschnittlichen Herzfrequenz oder der Sportart aktualisiert.</target>
+        <target state="needs-review-translation">Dieser Wert wird automatisch aus Dauer und durchschnittlicher Herzfrequenz berechnet oder aus Dauer und Einstellungen der Sportart, wenn Herzfrequenz, Geschlecht, Geburtsjahr oder Gewicht unbekannt sind. Wenn es in deiner Konfiguration aktiviert ist, wird er bei einer Änderung der Dauer, der durchschnittlichen Herzfrequenz oder der Sportart aktualisiert.</target>
       </trans-unit>
       <trans-unit id="runalyze-used-for-age-grading-and-to-estimate-calories-from-the-heart-rate" resname="Used for age grading and to estimate calories from the heart rate.">
         <source>Used for age grading and to estimate calories from the heart rate.</source>
-        <target>Wird für die Altersklassen-Leistung und die Schätzung der Kalorien aus der Herzfrequenz verwendet.</target>
+        <target state="needs-review-translation">Wird für die Altersklassen-Leistung und die Schätzung der Kalorien aus der Herzfrequenz verwendet.</target>
       </trans-unit>
       <trans-unit id="runalyze-you-need-to-create-a-sport-before-you-can-add-an-activity" resname="You need to create a sport before you can add an activity.">
         <source>You need to create a sport before you can add an activity.</source>
-        <target>Du musst eine Sportart anlegen, bevor du eine Aktivität hinzufügen kannst.</target>
+        <target state="needs-review-translation">Du musst eine Sportart anlegen, bevor du eine Aktivität hinzufügen kannst.</target>
       </trans-unit>
       <trans-unit id="runalyze-and" resname="and">
         <source>and</source>
-        <target>und</target>
+        <target state="needs-review-translation">und</target>
       </trans-unit>
       <trans-unit id="runalyze-total-ascent" resname="Total ascent">
         <source>Total ascent</source>
-        <target>Gesamtanstieg</target>
+        <target state="needs-review-translation">Gesamtanstieg</target>
       </trans-unit>
       <trans-unit id="runalyze-total-descent" resname="Total descent">
         <source>Total descent</source>
-        <target>Gesamtabstieg</target>
+        <target state="needs-review-translation">Gesamtabstieg</target>
       </trans-unit>
       <trans-unit id="runalyze-new-lactate-threshold-bpm-pace" resname="New lactate threshold (bpm | pace)">
         <source>New lactate threshold (bpm | pace)</source>
-        <target>Neue Laktatschwelle (bpm | Pace)</target>
+        <target state="needs-review-translation">Neue Laktatschwelle (bpm | Pace)</target>
       </trans-unit>
       <trans-unit id="runalyze-performance-condition-start" resname="Performance condition (start)">
         <source>Performance condition (start)</source>
-        <target>Leistungszustand (Start)</target>
+        <target state="needs-review-translation">Leistungszustand (Start)</target>
       </trans-unit>
       <trans-unit id="runalyze-performance-condition-end" resname="Performance condition (end)">
         <source>Performance condition (end)</source>
-        <target>Leistungszustand (Ende)</target>
+        <target state="needs-review-translation">Leistungszustand (Ende)</target>
       </trans-unit>
       <trans-unit id="runalyze-recorded-with" resname="Recorded with">
         <source>Recorded with</source>
-        <target>Aufgezeichnet mit</target>
+        <target state="needs-review-translation">Aufgezeichnet mit</target>
       </trans-unit>
       <trans-unit id="runalyze-recording-details" resname="Recording details">
         <source>Recording details</source>
-        <target>Details zur Aufzeichnung</target>
+        <target state="needs-review-translation">Details zur Aufzeichnung</target>
       </trans-unit>
       <trans-unit id="runalyze-avg-max-respiration-rate" resname="Avg / max respiration rate">
         <source>Avg / max respiration rate</source>
-        <target>Ø / max. Atemfrequenz</target>
+        <target state="needs-review-translation">Ø / max. Atemfrequenz</target>
       </trans-unit>
       <trans-unit id="runalyze-perceived-effort" resname="Perceived effort">
         <source>Perceived effort</source>
-        <target>Anstrengung</target>
+        <target state="needs-review-translation">Anstrengung</target>
       </trans-unit>
       <trans-unit id="runalyze-feeling" resname="Feeling">
         <source>Feeling</source>
-        <target>Gefühl</target>
+        <target state="needs-review-translation">Gefühl</target>
       </trans-unit>
       <trans-unit id="runalyze-training-load" resname="Training load">
         <source>Training load</source>
-        <target>Trainingsbelastung</target>
+        <target state="needs-review-translation">Trainingsbelastung</target>
       </trans-unit>
       <trans-unit id="runalyze-running-time" resname="Running time">
         <source>Running time</source>
-        <target>Laufzeit</target>
+        <target state="needs-review-translation">Laufzeit</target>
       </trans-unit>
       <trans-unit id="runalyze-walking-time" resname="Walking time">
         <source>Walking time</source>
-        <target>Gehzeit</target>
+        <target state="needs-review-translation">Gehzeit</target>
       </trans-unit>
       <trans-unit id="runalyze-idle-time" resname="Idle time">
         <source>Idle time</source>
-        <target>Zeit ohne Bewegung</target>
+        <target state="needs-review-translation">Zeit ohne Bewegung</target>
       </trans-unit>
       <trans-unit id="runalyze-sweat-loss" resname="Sweat loss">
         <source>Sweat loss</source>
-        <target>Schweißverlust</target>
+        <target state="needs-review-translation">Schweißverlust</target>
       </trans-unit>
       <trans-unit id="runalyze-respiration-rate" resname="Respiration rate">
         <source>Respiration rate</source>
-        <target>Atemfrequenz</target>
+        <target state="needs-review-translation">Atemfrequenz</target>
       </trans-unit>
       <trans-unit id="runalyze-heart-rate-active" resname="Heart rate active">
         <source>Heart rate active</source>
-        <target>Herzfrequenz aktiv</target>
+        <target state="needs-review-translation">Herzfrequenz aktiv</target>
       </trans-unit>
       <trans-unit id="runalyze-hr-act" resname="HR act.">
         <source>HR act.</source>
-        <target>HF akt.</target>
+        <target state="needs-review-translation">HF akt.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-respiration-rate-is-the-number-of-breaths-per-minute-brpm-one-breath-consist" resname="The respiration rate is the number of breaths per minute (brpm). One breath consists of breathing in and breathing out.">
         <source>The respiration rate is the number of breaths per minute (brpm). One breath consists of breathing in and breathing out.</source>
-        <target>Die Atemfrequenz ist die Anzahl der Atemzüge pro Minute (brpm). Ein Atemzug besteht aus Ein- und Ausatmen.</target>
+        <target state="needs-review-translation">Die Atemfrequenz ist die Anzahl der Atemzüge pro Minute (brpm). Ein Atemzug besteht aus Ein- und Ausatmen.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-training-load-is-a-number-that-shows-how-much-the-activity-strains-the-body" resname="The training load is a number that shows how much the activity strains the body.">
         <source>The training load is a number that shows how much the activity strains the body.</source>
-        <target>Die Trainingsbelastung ist ein Zahlenwert, der angibt, wie stark die Aktivität den Körper belastet.</target>
+        <target state="needs-review-translation">Die Trainingsbelastung ist ein Zahlenwert, der angibt, wie stark die Aktivität den Körper belastet.</target>
       </trans-unit>
       <trans-unit id="runalyze-benefit-of-the-activity-for-the-training" resname="Benefit of the activity for the training.">
         <source>Benefit of the activity for the training.</source>
-        <target>Nutzen der Aktivität für das Training.</target>
+        <target state="needs-review-translation">Nutzen der Aktivität für das Training.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-climb-score-rates-the-climbs-of-the-activity-from-0-0-to-10-0" resname="The climb score rates the climbs of the activity from 0.0 to 10.0.">
         <source>The climb score rates the climbs of the activity from 0.0 to 10.0.</source>
-        <target>Der Climb Score bewertet die Anstiege der Aktivität mit 0,0 bis 10,0.</target>
+        <target state="needs-review-translation">Der Climb Score bewertet die Anstiege der Aktivität mit 0,0 bis 10,0.</target>
       </trans-unit>
       <trans-unit id="runalyze-if-you-remove-a-sport-here-that-is-also-assigned-to-a-piece-of-equipment-please" resname="If you remove a sport here that is also assigned to a piece of equipment, please remove it there as well.">
         <source>If you remove a sport here that is also assigned to a piece of equipment, please remove it there as well.</source>
-        <target>Wenn du hier eine Sportart entfernst, die auch einer einzelnen Ausrüstung zugeordnet ist, entferne sie bitte auch dort.</target>
+        <target state="needs-review-translation">Wenn du hier eine Sportart entfernst, die auch einer einzelnen Ausrüstung zugeordnet ist, entferne sie bitte auch dort.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-bulk-import-only-assigns-equipment-that-was-in-use-at-the-date-of-the-activi" resname="The bulk import only assigns equipment that was in use at the date of the activity.">
         <source>The bulk import only assigns equipment that was in use at the date of the activity.</source>
-        <target>Der Bulk-Import ordnet nur Ausrüstung zu, die am Tag der Aktivität in Gebrauch war.</target>
+        <target state="needs-review-translation">Der Bulk-Import ordnet nur Ausrüstung zu, die am Tag der Aktivität in Gebrauch war.</target>
       </trans-unit>
       <trans-unit id="runalyze-the-bulk-import-assigns-this-equipment-to-activities-of-the-sports-selected-here" resname="The bulk import assigns this equipment to activities of the sports selected here. Only sports of the category are available. Without a sport, the bulk import ignores the equipment.">
         <source>The bulk import assigns this equipment to activities of the sports selected here. Only sports of the category are available. Without a sport, the bulk import ignores the equipment.</source>
-        <target>Der Bulk-Import ordnet diese Ausrüstung den Aktivitäten der hier gewählten Sportarten zu. Es stehen nur Sportarten der Kategorie zur Auswahl. Ohne Sportart ignoriert der Bulk-Import die Ausrüstung.</target>
+        <target state="needs-review-translation">Der Bulk-Import ordnet diese Ausrüstung den Aktivitäten der hier gewählten Sportarten zu. Es stehen nur Sportarten der Kategorie zur Auswahl. Ohne Sportart ignoriert der Bulk-Import die Ausrüstung.</target>
       </trans-unit>
       <trans-unit id="runalyze-setup-key" resname="Setup key">
         <source>Setup key</source>
-        <target>Installationsschlüssel</target>
+        <target state="needs-review-translation">Installationsschlüssel</target>
       </trans-unit>
       <trans-unit id="runalyze-confirm-password" resname="Confirm password">
         <source>Confirm password</source>
-        <target>Passwort bestätigen</target>
+        <target state="needs-review-translation">Passwort bestätigen</target>
       </trans-unit>
       <trans-unit id="runalyze-sport-type" resname="Sport type">
         <source>Sport type</source>
-        <target>Sportart</target>
+        <target state="needs-review-translation">Sportart</target>
       </trans-unit>
       <trans-unit id="runalyze-main-values" resname="Main values">
         <source>Main values</source>
-        <target>Hauptwerte</target>
+        <target state="needs-review-translation">Hauptwerte</target>
       </trans-unit>
       <trans-unit id="runalyze-running-dynamics" resname="Running dynamics">
         <source>Running dynamics</source>
-        <target>Laufdynamik</target>
+        <target state="needs-review-translation">Laufdynamik</target>
       </trans-unit>
       <trans-unit id="runalyze-runscribe" resname="RunScribe">
         <source>RunScribe</source>
-        <target>RunScribe</target>
+        <target state="needs-review-translation">RunScribe</target>
       </trans-unit>
       <trans-unit id="runalyze-impact-gs-left" resname="Impact Gs (left)">
         <source>Impact Gs (left)</source>
-        <target>Impact Gs (links)</target>
+        <target state="needs-review-translation">Impact Gs (links)</target>
       </trans-unit>
       <trans-unit id="runalyze-impact-gs-right" resname="Impact Gs (right)">
         <source>Impact Gs (right)</source>
-        <target>Impact Gs (rechts)</target>
+        <target state="needs-review-translation">Impact Gs (rechts)</target>
       </trans-unit>
       <trans-unit id="runalyze-braking-gs-left" resname="Braking Gs (left)">
         <source>Braking Gs (left)</source>
-        <target>Braking Gs (links)</target>
+        <target state="needs-review-translation">Braking Gs (links)</target>
       </trans-unit>
       <trans-unit id="runalyze-braking-gs-right" resname="Braking Gs (right)">
         <source>Braking Gs (right)</source>
-        <target>Braking Gs (rechts)</target>
+        <target state="needs-review-translation">Braking Gs (rechts)</target>
       </trans-unit>
       <trans-unit id="runalyze-footstrike-type-left" resname="Footstrike type (left)">
         <source>Footstrike type (left)</source>
-        <target>Footstrike type (links)</target>
+        <target state="needs-review-translation">Footstrike type (links)</target>
       </trans-unit>
       <trans-unit id="runalyze-footstrike-type-right" resname="Footstrike type (right)">
         <source>Footstrike type (right)</source>
-        <target>Footstrike type (rechts)</target>
+        <target state="needs-review-translation">Footstrike type (rechts)</target>
       </trans-unit>
       <trans-unit id="runalyze-pronation-excursion-left" resname="Pronation excursion (left)">
         <source>Pronation excursion (left)</source>
-        <target>Pronationswinkel (links)</target>
+        <target state="needs-review-translation">Pronationswinkel (links)</target>
       </trans-unit>
       <trans-unit id="runalyze-pronation-excursion-right" resname="Pronation excursion (right)">
         <source>Pronation excursion (right)</source>
-        <target>Pronationswinkel (rechts)</target>
+        <target state="needs-review-translation">Pronationswinkel (rechts)</target>
       </trans-unit>
       <trans-unit id="runalyze-hrv-analysis" resname="HRV analysis">
         <source>HRV analysis</source>
-        <target>HRV-Analyse</target>
+        <target state="needs-review-translation">HRV-Analyse</target>
       </trans-unit>
       <trans-unit id="runalyze-vo2max-estimate" resname="VO2max estimate">
         <source>VO2max estimate</source>
-        <target>VO2max-Schätzung</target>
+        <target state="needs-review-translation">VO2max-Schätzung</target>
       </trans-unit>
       <trans-unit id="runalyze-ground-contact-time-balance" resname="Ground contact time balance">
         <source>Ground contact time balance</source>
-        <target>Balance Bodenkontaktzeit</target>
+        <target state="needs-review-translation">Balance Bodenkontaktzeit</target>
       </trans-unit>
       <trans-unit id="runalyze-smo2-2" resname="SmO2 (2)">
         <source>SmO2 (2)</source>
-        <target>SmO2 (2)</target>
+        <target state="needs-review-translation">SmO2 (2)</target>
       </trans-unit>
       <trans-unit id="runalyze-thb-2" resname="THb (2)">
         <source>THb (2)</source>
-        <target>THb (2)</target>
+        <target state="needs-review-translation">THb (2)</target>
       </trans-unit>
       <trans-unit id="runalyze-your-equipment-name-has-reached-its-maximal-distance-or-duration" resname='Your equipment "%name%" has reached its maximal distance or duration.'>
         <source>Your equipment "%name%" has reached its maximal distance or duration.</source>
-        <target>Deine Ausrüstung "%name%" hat ihre maximale Distanz oder Dauer erreicht.</target>
+        <target state="needs-review-translation">Deine Ausrüstung "%name%" hat ihre maximale Distanz oder Dauer erreicht.</target>
       </trans-unit>
       <trans-unit id="runalyze-all-activities" resname="All activities">
         <source>All activities</source>
-        <target>Alle Aktivitäten</target>
+        <target state="needs-review-translation">Alle Aktivitäten</target>
       </trans-unit>
       <trans-unit id="runalyze-all-activities-as-tcx-files" resname="All activities as TCX files (*.zip)">
         <source>All activities as TCX files (*.zip)</source>
-        <target>Alle Aktivitäten als TCX-Dateien (*.zip)</target>
+        <target state="needs-review-translation">Alle Aktivitäten als TCX-Dateien (*.zip)</target>
       </trans-unit>
       <trans-unit id="runalyze-all-activities-as-gpx-files" resname="All activities as GPX files (*.zip)">
         <source>All activities as GPX files (*.zip)</source>
-        <target>Alle Aktivitäten als GPX-Dateien (*.zip)</target>
+        <target state="needs-review-translation">Alle Aktivitäten als GPX-Dateien (*.zip)</target>
       </trans-unit>
       <trans-unit id="runalyze-one-tcx-or-gpx-file-for-each-activity" resname="One TCX or GPX file for each activity with recorded data, for other programs.">
         <source>One TCX or GPX file for each activity with recorded data, for other programs.</source>
-        <target>Je eine TCX- oder GPX-Datei für jede Aktivität mit aufgezeichneten Daten, für andere Programme.</target>
+        <target state="needs-review-translation">Je eine TCX- oder GPX-Datei für jede Aktivität mit aufgezeichneten Daten, für andere Programme.</target>
       </trans-unit>
       <trans-unit id="runalyze-tcx-files-require-recorded-times" resname="TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.">
         <source>TCX files require recorded times, GPX files require a recorded route. The file activities.csv lists all activities.</source>
-        <target>TCX-Dateien brauchen aufgezeichnete Zeiten, GPX-Dateien eine aufgezeichnete Strecke. Die Datei activities.csv führt alle Aktivitäten auf.</target>
+        <target state="needs-review-translation">TCX-Dateien brauchen aufgezeichnete Zeiten, GPX-Dateien eine aufgezeichnete Strecke. Die Datei activities.csv führt alle Aktivitäten auf.</target>
       </trans-unit>
       <trans-unit id="runalyze-slower-than" resname="slower than">
         <source>slower than</source>
-        <target>langsamer als</target>
+        <target state="needs-review-translation">langsamer als</target>
       </trans-unit>
       <trans-unit id="runalyze-own-pace-zones-hint" resname="You can create your own pace zones in the settings of the sport.">
         <source>You can create your own pace zones in the settings of the sport.</source>
-        <target>In den Einstellungen der Sportart kannst du eigene Geschwindigkeitszonen anlegen.</target>
+        <target state="needs-review-translation">In den Einstellungen der Sportart kannst du eigene Geschwindigkeitszonen anlegen.</target>
       </trans-unit>
       <trans-unit id="runalyze-add-pace-zone" resname="Add pace zone">
         <source>Add pace zone</source>
-        <target>Geschwindigkeitszone hinzufügen</target>
+        <target state="needs-review-translation">Geschwindigkeitszone hinzufügen</target>
       </trans-unit>
       <trans-unit id="runalyze-pace-zone-range" resname="A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.">
         <source>A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.</source>
-        <target>Eine Zone beginnt bei ihrem Tempo und endet bei der nächstschnelleren Zone. Ohne eigene Zonen verwendet die Aktivitätsansicht feste Schritte.</target>
+        <target state="needs-review-translation">Eine Zone beginnt bei ihrem Tempo und endet bei der nächstschnelleren Zone. Ohne eigene Zonen verwendet die Aktivitätsansicht feste Schritte.</target>
       </trans-unit>
       <trans-unit id="runalyze-save-speed-unit-first" resname="Save a new speed unit before you change the zones.">
         <source>Save a new speed unit before you change the zones.</source>
-        <target>Speichere eine neue Geschwindigkeitseinheit, bevor du die Zonen änderst.</target>
+        <target state="needs-review-translation">Speichere eine neue Geschwindigkeitseinheit, bevor du die Zonen änderst.</target>
       </trans-unit>
       <trans-unit id="runalyze-pace-zones-different" resname="Each pace zone needs a different pace.">
         <source>Each pace zone needs a different pace.</source>
-        <target>Jede Geschwindigkeitszone braucht ein anderes Tempo.</target>
+        <target state="needs-review-translation">Jede Geschwindigkeitszone braucht ein anderes Tempo.</target>
       </trans-unit>
       <trans-unit id="runalyze-enter-a-pace" resname="Please enter a pace such as 4:30.">
         <source>Please enter a pace such as 4:30.</source>
-        <target>Bitte gib ein Tempo wie 4:30 ein.</target>
+        <target state="needs-review-translation">Bitte gib ein Tempo wie 4:30 ein.</target>
       </trans-unit>
       <trans-unit id="runalyze-enter-a-speed" resname="Please enter a speed such as 12.5.">
         <source>Please enter a speed such as 12.5.</source>
-        <target>Bitte gib eine Geschwindigkeit wie 12,5 ein.</target>
+        <target state="needs-review-translation">Bitte gib eine Geschwindigkeit wie 12,5 ein.</target>
+      </trans-unit>
+      <trans-unit id="80446347ede53cf9ce56b3d59fda4b5c96dc25c4" resname="Form">
+        <source>Form</source>
+        <target state="needs-review-translation">Formular</target>
+      </trans-unit>
+      <trans-unit id="4c0ebcfd92a87c1478cb7752daf5e077ff320ed8" resname="FIT original">
+        <source>FIT original</source>
+        <target state="needs-review-translation">FIT-Original</target>
+      </trans-unit>
+      <trans-unit id="4c2d84e46680b11da55acc228104761daecf760b" resname="The TRIMP concept">
+        <source>The TRIMP concept</source>
+        <target state="needs-review-translation">Das TRIMP-Konzept</target>
+      </trans-unit>
+      <trans-unit id="9fb59f3498cdfea31d60f2a23d888a704b9805e5" resname="Follow Runalyze on %twitter%, %facebook% or %instagram%.">
+        <source>Follow Runalyze on %twitter%, %facebook% or %instagram%.</source>
+        <target state="needs-review-translation">Folge Runalyze auf %twitter%, %facebook% oder %instagram%.</target>
+      </trans-unit>
+      <trans-unit id="60867a0974cb2771541499d541da6d3b413c2901" resname="RUNALYZE athlete %username%">
+        <source>RUNALYZE athlete %username%</source>
+        <target state="needs-review-translation">RUNALYZE-Athlet %username%</target>
+      </trans-unit>
+      <trans-unit id="5ce22fdbe5a161a541e7814392fd531ce36c8eb0" resname="The file is too large or contains too much data.">
+        <source>The file is too large or contains too much data.</source>
+        <target state="needs-review-translation">Die Datei ist zu groß oder enthält zu viele Daten.</target>
+      </trans-unit>
+      <trans-unit id="40b6d592ac7418b9b0f59fd64c74db668d04d2f9" resname="The file format is not supported, or the file contains no activity data.">
+        <source>The file format is not supported, or the file contains no activity data.</source>
+        <target state="needs-review-translation">Das Dateiformat wird nicht unterstützt oder die Datei enthält keine Aktivitätsdaten.</target>
+      </trans-unit>
+      <trans-unit id="080793e56e9f7a6016dd82330c58a1d65e46371b" resname="The server is not set up correctly for this file type. Please inform the administrator.">
+        <source>The server is not set up correctly for this file type. Please inform the administrator.</source>
+        <target state="needs-review-translation">Der Server ist für diesen Dateityp nicht richtig eingerichtet. Bitte informiere den Administrator.</target>
+      </trans-unit>
+      <trans-unit id="67bc2c13241caa7263a9030534c4dc8c79f433b2" resname="The file could not be read completely.">
+        <source>The file could not be read completely.</source>
+        <target state="needs-review-translation">Die Datei konnte nicht vollständig gelesen werden.</target>
+      </trans-unit>
+      <trans-unit id="6a3553572bb98111ac6c4c6eab076068dc86f6af" resname="The file is damaged or contains invalid values.">
+        <source>The file is damaged or contains invalid values.</source>
+        <target state="needs-review-translation">Die Datei ist beschädigt oder enthält ungültige Werte.</target>
+      </trans-unit>
+      <trans-unit id="1c7b5c731ba30e1d051b897c3fd2b2f9d3a6b51e" resname="The file could not be imported.">
+        <source>The file could not be imported.</source>
+        <target state="needs-review-translation">Die Datei konnte nicht importiert werden.</target>
+      </trans-unit>
+      <trans-unit id="a8212f9bf639eb29d1e9572a9b9325ec8febbb76" resname="Add a tag">
+        <source>Add a tag</source>
+        <target state="needs-review-translation">Tag hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="9b5ac50cbae0625ec60cf768e50634e776af8dc7" resname="There was an error">
+        <source>There was an error</source>
+        <target state="needs-review-translation">Es ist ein Fehler aufgetreten</target>
+      </trans-unit>
+      <trans-unit id="ce58efaf049ff4a8a4821ce2f5999c286cf98fd5" resname="No results match">
+        <source>No results match</source>
+        <target state="needs-review-translation">Keine Treffer für</target>
+      </trans-unit>
+      <trans-unit id="e83cc9d0fa8d5d8a65c9b6e4aadd9f57ff7df2af" resname="Select some options">
+        <source>Select some options</source>
+        <target state="needs-review-translation">Bitte auswählen</target>
+      </trans-unit>
+      <trans-unit id="285cc7fd9a74af5944d7f446e0c93db31c7c26f9" resname="An unknown error occurred.">
+        <source>An unknown error occurred.</source>
+        <target state="needs-review-translation">Ein unbekannter Fehler ist aufgetreten.</target>
+      </trans-unit>
+      <trans-unit id="9f68bf9f2f9561ec4f7a1520c7de586c010c60ea" resname="no data available for this location/time">
+        <source>no data available for this location/time</source>
+        <target state="needs-review-translation">keine Daten für diesen Ort/Zeitpunkt verfügbar</target>
+      </trans-unit>
+      <trans-unit id="fdbb8eab8e88e26eb2723a56dc5ef54dbe83fcee" resname="only provides current conditions; this activity is too old for that">
+        <source>only provides current conditions; this activity is too old for that</source>
+        <target state="needs-review-translation">liefert nur aktuelle Wetterdaten; dafür ist diese Aktivität zu alt</target>
+      </trans-unit>
+      <trans-unit id="bb08d10b00a6114f53ac03b662cd5c0fa2fadf2c" resname="Fullscreen">
+        <source>Fullscreen</source>
+        <target state="needs-review-translation">Vollbild</target>
+      </trans-unit>
+      <trans-unit id="57f5f5efbc5990f5230aa95359042338b856707b" resname="Menu">
+        <source>Menu</source>
+        <target state="needs-review-translation">Menü</target>
+      </trans-unit>
+      <trans-unit id="6c9fc990898478022834278db2a52594773d2b71" resname="Close menu">
+        <source>Close menu</source>
+        <target state="needs-review-translation">Menü schließen</target>
+      </trans-unit>
+      <trans-unit id="efd197f3fce450112a4bdd0c3db3118a46b8002c" resname="Main navigation">
+        <source>Main navigation</source>
+        <target state="needs-review-translation">Hauptnavigation</target>
+      </trans-unit>
+      <trans-unit id="71b0c5de1cca7dcb27ade2d89de7d222a39f71e2" resname="Quick navigation">
+        <source>Quick navigation</source>
+        <target state="needs-review-translation">Schnellnavigation</target>
+      </trans-unit>
+      <trans-unit id="7e0dd6dd38fae6b79335ba3e4b028d354e97653e" resname="Select an activity to see its details.">
+        <source>Select an activity to see its details.</source>
+        <target state="needs-review-translation">Wähle eine Aktivität aus, um ihre Details zu sehen.</target>
+      </trans-unit>
+      <trans-unit id="b4f57cd0cd5c7d88461c1718646713dea47a36c9" resname="Move up">
+        <source>Move up</source>
+        <target state="needs-review-translation">Nach oben verschieben</target>
+      </trans-unit>
+      <trans-unit id="260ff8ae7182fc851337b6b2fdb25f8cac2b8d47" resname="Move down">
+        <source>Move down</source>
+        <target state="needs-review-translation">Nach unten verschieben</target>
+      </trans-unit>
+      <trans-unit id="a5039346e88551e026edf2a603bb0c588fc208ad" resname="Best time">
+        <source>Best time</source>
+        <target state="needs-review-translation">Bestzeit</target>
+      </trans-unit>
+      <trans-unit id="7b72883e078a6858cf0c79bf3e93e72e765e9ada" resname="This week">
+        <source>This week</source>
+        <target state="needs-review-translation">Diese Woche</target>
+      </trans-unit>
+      <trans-unit id="c4970e09294ae8ccdbb8139a7d692cb734d1aae7" resname="Previous week">
+        <source>Previous week</source>
+        <target state="needs-review-translation">Vorherige Woche</target>
+      </trans-unit>
+      <trans-unit id="5a20763adfb0adcac05270a340009a8526652248" resname="Next week">
+        <source>Next week</source>
+        <target state="needs-review-translation">Nächste Woche</target>
+      </trans-unit>
+      <trans-unit id="19c1855c4a0627a70846b731a44233402c6336a1" resname="Weekly summary">
+        <source>Weekly summary</source>
+        <target state="needs-review-translation">Zusammenfassung der Woche</target>
+      </trans-unit>
+      <trans-unit id="7308f6c0f3ca6c72df72a51663762bd296ab81ec" resname="%percent%% of your weekly goal of %goal%, %remaining% to go">
+        <source>%percent%% of your weekly goal of %goal%, %remaining% to go</source>
+        <target state="needs-review-translation">%percent% % vom Wochenziel %goal%, noch %remaining%</target>
+      </trans-unit>
+      <trans-unit id="881887a25e7aaaaece8cf45e463ac3d0349091ee" resname="Weekly goal of %goal% reached (%percent%%)">
+        <source>Weekly goal of %goal% reached (%percent%%)</source>
+        <target state="needs-review-translation">Wochenziel %goal% erreicht (%percent% %)</target>
+      </trans-unit>
+      <trans-unit id="449ddc8cf016733ec46392f3038426f9808e0b4b" resname="%percent% of the weekly goal">
+        <source>%percent% of the weekly goal</source>
+        <target state="needs-review-translation">%percent% vom Wochenziel</target>
+      </trans-unit>
+      <trans-unit id="a11e1f9743eb4685862fcde7e7d4a4e56ce8991c" resname="Days of the week">
+        <source>Days of the week</source>
+        <target state="needs-review-translation">Tage der Woche</target>
+      </trans-unit>
+      <trans-unit id="e3a72d7abd0809bf60b7555ce168c551ec72d0a2" resname="Rest day">
+        <source>Rest day</source>
+        <target state="needs-review-translation">Ruhetag</target>
+      </trans-unit>
+      <trans-unit id="1c75cffa4f503b11e7d5cd0473d876adaac6a661" resname="Latest activities">
+        <source>Latest activities</source>
+        <target state="needs-review-translation">Letzte Aktivitäten</target>
+      </trans-unit>
+      <trans-unit id="c4affbfb0ca598f3c6a116c20b53675dfa7a5e47" resname="%distance% of %goal%">
+        <source>%distance% of %goal%</source>
+        <target state="needs-review-translation">%distance% von %goal%</target>
+      </trans-unit>
+      <trans-unit id="39a735104f67d565d0f338385e94c5eb69da9be5" resname="Distance per month">
+        <source>Distance per month</source>
+        <target state="needs-review-translation">Distanz pro Monat</target>
+      </trans-unit>
+      <trans-unit id="ec96afc6c63f93a0e541a1dc9218da281ed7e78a" resname="With %distance% per day you will reach your monthly goal.">
+        <source>With %distance% per day you will reach your monthly goal.</source>
+        <target state="needs-review-translation">Mit %distance% am Tag erreichst du dein Monatsziel.</target>
+      </trans-unit>
+      <trans-unit id="31052f0aba32bd0592d37f22029b28e56669a9d0" resname="Monthly goal reached">
+        <source>Monthly goal reached</source>
+        <target state="needs-review-translation">Monatsziel erreicht</target>
+      </trans-unit>
+      <trans-unit id="471da19a2cdd995d03c73143368d28d860273332" resname="Previous activity">
+        <source>Previous activity</source>
+        <target state="needs-review-translation">Vorherige Aktivität</target>
+      </trans-unit>
+      <trans-unit id="e43f8b5c844b516769d0ebf918ea4e1b70e74adc" resname="Next activity">
+        <source>Next activity</source>
+        <target state="needs-review-translation">Nächste Aktivität</target>
+      </trans-unit>
+      <trans-unit id="d978ec79606dd44a97286afc6ac007616b7f5e04" resname="Refresh view">
+        <source>Refresh view</source>
+        <target state="needs-review-translation">Ansicht aktualisieren</target>
+      </trans-unit>
+      <trans-unit id="5fa210d99d64bf03e8540987b7b90dccbb7af4c7" resname="slower">
+        <source>slower</source>
+        <target state="needs-review-translation">langsamer</target>
+      </trans-unit>
+      <trans-unit id="c39a9875079510fb053ccc9aa5b187b0701bfc28" resname="Copy lap">
+        <source>Copy lap</source>
+        <target state="needs-review-translation">Runde kopieren</target>
+      </trans-unit>
+      <trans-unit id="87b733700079a49394ad5b15becc3aa7120cf15e" resname="Remove lap">
+        <source>Remove lap</source>
+        <target state="needs-review-translation">Runde entfernen</target>
+      </trans-unit>
+      <trans-unit id="0ad6e4483007a85dd6b873ed86b5df33e419b182" resname="Intensity">
+        <source>Intensity</source>
+        <target state="needs-review-translation">Intensität</target>
+      </trans-unit>
+      <trans-unit id="5f21aae357476b195a7e88b6c3b2a3b478f10423" resname="or drop the files here">
+        <source>or drop the files here</source>
+        <target state="needs-review-translation">oder Dateien hier ablegen</target>
+      </trans-unit>
+      <trans-unit id="f059d5f00cc1852d4f0166e90c8794cdd09a6d70" resname="Remove from the list">
+        <source>Remove from the list</source>
+        <target state="needs-review-translation">Aus der Liste entfernen</target>
+      </trans-unit>
+      <trans-unit id="4ab291020939d8f12d4aac2287105ae750daa7cb" resname="Your account">
+        <source>Your account</source>
+        <target state="needs-review-translation">Dein Account</target>
+      </trans-unit>
+      <trans-unit id="f25ce1b8a399bd8621a57427a20039b4b13935db" resname="Security">
+        <source>Security</source>
+        <target state="needs-review-translation">Sicherheit</target>
+      </trans-unit>
+      <trans-unit id="3ab03eac8063ab55da1ec5361a419962aabdd609" resname="% HRmax">
+        <source>% HRmax</source>
+        <target state="needs-review-translation">% HFmax</target>
+      </trans-unit>
+      <trans-unit id="55d5e71db8690aa6984b3d945f28f18c28a765ae" resname="% HRreserve">
+        <source>% HRreserve</source>
+        <target state="needs-review-translation">% HFreserve</target>
+      </trans-unit>
+      <trans-unit id="af74f7c5362aaee985bf8cda3dd75fc80751ce51" resname="Copy">
+        <source>Copy</source>
+        <target state="needs-review-translation">Kopieren</target>
+      </trans-unit>
+      <trans-unit id="b7efb76a74598f9f246f303d790fc5073191889d" resname="Outside">
+        <source>Outside</source>
+        <target state="needs-review-translation">Draußen</target>
+      </trans-unit>
+      <trans-unit id="bd5f53a47b412cc73705b585fdc405d00dac4aa2" resname="The terms below are shown to new users. Leave the text empty if registration does not require accepting terms. HTML allows basic formatting and links; unsafe elements and attributes are removed.">
+        <source>The terms below are shown to new users. Leave the text empty if registration does not require accepting terms. HTML allows basic formatting and links; unsafe elements and attributes are removed.</source>
+        <target state="needs-review-translation">Die folgenden Nutzungsbedingungen werden neuen Nutzern angezeigt. Lass das Textfeld leer, wenn bei der Registrierung keine Zustimmung zu Nutzungsbedingungen erforderlich ist. HTML erlaubt grundlegende Formatierungen und Links. Unsichere Elemente und Attribute werden entfernt.</target>
+      </trans-unit>
+      <trans-unit id="2c95d26b86617c78386d1026bd11f4dd7a3a2e25" resname="View published terms">
+        <source>View published terms</source>
+        <target state="needs-review-translation">Veröffentlichte Nutzungsbedingungen anzeigen</target>
+      </trans-unit>
+      <trans-unit id="30ce4cb25faae86427d8ac22e8f50a0a74f3f393" resname="Issues">
+        <source>Issues</source>
+        <target state="needs-review-translation">Fehler und Anregungen</target>
+      </trans-unit>
+      <trans-unit id="164b3d4809f98d0458414f1bf9cf3c9dcba16bb5" resname="Changelog">
+        <source>Changelog</source>
+        <target state="needs-review-translation">Versionshistorie</target>
+      </trans-unit>
+      <trans-unit id="aa636d64869928622347b0ebd93665113e78146c" resname="Licensing">
+        <source>Licensing</source>
+        <target state="needs-review-translation">Lizenzierung</target>
+      </trans-unit>
+      <trans-unit id="ba7357ca12f55ac827f6b1ad4830f956575d044f" resname="There is no single license for the combined application. The following inventory lists dependency licenses, not a license grant for RUNALYZE.">
+        <source>There is no single license for the combined application. The following inventory lists dependency licenses, not a license grant for RUNALYZE.</source>
+        <target state="needs-review-translation">Für die gesamte Anwendung gibt es keine einheitliche Lizenz. Die folgende Übersicht enthält die Lizenzen der Abhängigkeiten, nicht eine Lizenz für RUNALYZE.</target>
+      </trans-unit>
+      <trans-unit id="33e9388f7f51e0265e67e9d7c2dd709d85852fc4" resname="License scope">
+        <source>License scope</source>
+        <target state="needs-review-translation">Lizenzumfang</target>
+      </trans-unit>
+      <trans-unit id="6717e9de732cf2ba533a095c24874ad358608c49" resname="Component inventory and sources">
+        <source>Component inventory and sources</source>
+        <target state="needs-review-translation">Komponentenverzeichnis und Quellen</target>
+      </trans-unit>
+      <trans-unit id="9b5d6ec5e29115c0572f56780320124488738316" resname="Third-party license texts">
+        <source>Third-party license texts</source>
+        <target state="needs-review-translation">Lizenztexte von Drittanbietern</target>
+      </trans-unit>
+      <trans-unit id="2aee4eb7f59fb05f5f9475012c5a499a5bf14a7f" resname="Additional notices">
+        <source>Additional notices</source>
+        <target state="needs-review-translation">Weitere Lizenzhinweise</target>
+      </trans-unit>
+      <trans-unit id="78eb5045ef374f131c849ad442f2847915395db8" resname="PHP dependencies">
+        <source>PHP dependencies</source>
+        <target state="needs-review-translation">PHP-Abhängigkeiten</target>
+      </trans-unit>
+      <trans-unit id="77d21d0a48c36274c50d5752ab05b131fe07079e" resname="Production packages from composer.lock. See the component inventory for licenses not declared in the lockfile.">
+        <source>Production packages from composer.lock. See the component inventory for licenses not declared in the lockfile.</source>
+        <target state="needs-review-translation">Produktionspakete aus composer.lock. Hinweise zu Lizenzen, die nicht in der Lockdatei angegeben sind, findest du im Komponentenverzeichnis.</target>
+      </trans-unit>
+      <trans-unit id="8a0abb4c32238892ab162ad43f883d4bf9e6f791" resname="Frontend dependencies">
+        <source>Frontend dependencies</source>
+        <target state="needs-review-translation">Frontend-Abhängigkeiten</target>
+      </trans-unit>
+      <trans-unit id="54bc81f5ca34813aafbc5f7c784a0710c4319f7a" resname="Packages listed in the frontend build license and notice reports.">
+        <source>Packages listed in the frontend build license and notice reports.</source>
+        <target state="needs-review-translation">Pakete aus den beim Frontend-Build erzeugten Lizenz- und Hinweisdateien.</target>
+      </trans-unit>
+      <trans-unit id="b3a2b3e151c8fe4a9c9593940dbb0c6a00287c75" resname="Weather data">
+        <source>Weather data</source>
+        <target state="needs-review-translation">Wetterdaten</target>
+      </trans-unit>
+      <trans-unit id="c92c529e0731c57efd7550480196484040b33c3e" resname="Component">
+        <source>Component</source>
+        <target state="needs-review-translation">Komponente</target>
+      </trans-unit>
+      <trans-unit id="2da600bf9404843107a9531694f654e5662959e0" resname="Version">
+        <source>Version</source>
+        <target state="needs-review-translation">Version</target>
+      </trans-unit>
+      <trans-unit id="3229609e15436ec51bcf00818a69a84dbc58a0c2" resname="License">
+        <source>License</source>
+        <target state="needs-review-translation">Lizenz</target>
+      </trans-unit>
+      <trans-unit id="c5d7de528c025a5f4ac7c695a6c967b1180fb3dc" resname="Not declared">
+        <source>Not declared</source>
+        <target state="needs-review-translation">Nicht angegeben</target>
+      </trans-unit>
+      <trans-unit id="34e88b90a47f77f96355c028adfafe5df806a7e3" resname="No terms of use are configured.">
+        <source>No terms of use are configured.</source>
+        <target state="needs-review-translation">Es sind keine Nutzungsbedingungen hinterlegt.</target>
+      </trans-unit>
+      <trans-unit id="78f2f580ca94c70ba736830a82a28957cbe07bee" resname="The terms of use have been saved.">
+        <source>The terms of use have been saved.</source>
+        <target state="needs-review-translation">Die Nutzungsbedingungen wurden gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="1a78a63bf62b50c6eb40a844d00833e300757429" resname="The terms of use are too long after HTML sanitization.">
+        <source>The terms of use are too long after HTML sanitization.</source>
+        <target state="needs-review-translation">Die Nutzungsbedingungen sind nach der HTML-Bereinigung zu lang.</target>
+      </trans-unit>
+      <trans-unit id="9580fcbce0c31ceaa47eb583e5f7ce637fdc8a0a" resname="Plain text">
+        <source>Plain text</source>
+        <target state="needs-review-translation">Klartext</target>
+      </trans-unit>
+      <trans-unit id="041a5dec481d6bf0724caeaa84bc135d7d9062d4" resname="Format">
+        <source>Format</source>
+        <target state="needs-review-translation">Format</target>
+      </trans-unit>
+      <trans-unit id="7ceacdcaab4c898f58352ac7759cc808a85290da" resname="Privacy policy">
+        <source>Privacy policy</source>
+        <target state="needs-review-translation">Datenschutzerklärung</target>
+      </trans-unit>
+      <trans-unit id="90e66aedef245347be06ef35d71ce306d1f8b718" resname="This document is shown in %language% because no translation is available for your language.">
+        <source>This document is shown in %language% because no translation is available for your language.</source>
+        <target state="needs-review-translation">Dieses Dokument ist für deine Sprache nicht verfügbar. Angezeigte Sprache: %language%.</target>
+      </trans-unit>
+      <trans-unit id="afda9050047785c49f2dae06039ff76e5df18151" resname="No privacy policy is configured.">
+        <source>No privacy policy is configured.</source>
+        <target state="needs-review-translation">Es ist keine Datenschutzerklärung hinterlegt.</target>
+      </trans-unit>
+      <trans-unit id="26b06dbb85ad6576e15b9fde4a73bb7b56aea6ee" resname="Registration requires acceptance when terms are configured in any language.">
+        <source>Registration requires acceptance when terms are configured in any language.</source>
+        <target state="needs-review-translation">Bei der Registrierung ist eine Zustimmung erforderlich, sobald Nutzungsbedingungen in einer Sprache hinterlegt sind.</target>
+      </trans-unit>
+      <trans-unit id="5bf0411c5d05eb681f9cb2e8a0ff01a03f0efddb" resname="The privacy policy is published for all visitors, without a separate acceptance checkbox.">
+        <source>The privacy policy is published for all visitors, without a separate acceptance checkbox.</source>
+        <target state="needs-review-translation">Die Datenschutzerklärung ist für alle Besucher öffentlich einsehbar, ohne ein separates Kontrollkästchen zur Zustimmung.</target>
+      </trans-unit>
+      <trans-unit id="07d9704bfb724883e4eb409067ad71eeadf1c199" resname="Leave the text empty for this language to use another published language. HTML allows basic formatting and links; unsafe elements and attributes are removed.">
+        <source>Leave the text empty for this language to use another published language. HTML allows basic formatting and links; unsafe elements and attributes are removed.</source>
+        <target state="needs-review-translation">Lass das Textfeld für diese Sprache leer, um eine andere veröffentlichte Sprachversion zu verwenden. HTML ermöglicht grundlegende Formatierungen und Links. Unsichere Elemente und Attribute werden entfernt.</target>
+      </trans-unit>
+      <trans-unit id="8b672c0928f32f00fb1517313a0ce368d106c056" resname="View published privacy policy">
+        <source>View published privacy policy</source>
+        <target state="needs-review-translation">Veröffentlichte Datenschutzerklärung anzeigen</target>
+      </trans-unit>
+      <trans-unit id="2d0dbf1a00fcc6d72b506a107294bf443b56a6d7" resname="The privacy policy has been saved.">
+        <source>The privacy policy has been saved.</source>
+        <target state="needs-review-translation">Die Datenschutzerklärung wurde gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="607a11b100daed90cce9eec01843a6b20d0bea77" resname="The text is too long after HTML sanitization.">
+        <source>The text is too long after HTML sanitization.</source>
+        <target state="needs-review-translation">Der Text ist nach der HTML-Bereinigung zu lang.</target>
+      </trans-unit>
+      <trans-unit id="a2a5bdeca9391be1e0cdff1c19895bae7fadc2c2" resname="Sort by">
+        <source>Sort by</source>
+        <target state="needs-review-translation">Sortieren nach</target>
+      </trans-unit>
+      <trans-unit id="e06ae0350b6055739db6c3ebe65be2d70ddcecd6" resname="This analysis requires JavaScript.">
+        <source>This analysis requires JavaScript.</source>
+        <target state="needs-review-translation">Diese Analyse benötigt JavaScript.</target>
+      </trans-unit>
+      <trans-unit id="041929fddc03072103d03ce87fcaf60fe2543e2c" resname="Please select at least one task.">
+        <source>Please select at least one task.</source>
+        <target state="needs-review-translation">Bitte wähle mindestens eine Aufgabe aus.</target>
+      </trans-unit>
+      <trans-unit id="8f26c6520d61588a9757bc182157c4497628e871" resname="Loading">
+        <source>Loading</source>
+        <target state="needs-review-translation">Wird geladen</target>
+      </trans-unit>
+      <trans-unit id="8fce270da38c3fcfdd21b91e77959a3eefddeaee" resname="Weekly distance">
+        <source>Weekly distance</source>
+        <target state="needs-review-translation">Wochendistanz</target>
+      </trans-unit>
+      <trans-unit id="46e3f585bdef27810ca360d3323cf5647f6cdcaa" resname="Long run">
+        <source>Long run</source>
+        <target state="needs-review-translation">Langer Lauf</target>
+      </trans-unit>
+      <trans-unit id="2219f6cf16ef8db21df9653ce70e2453942319c9" resname="Long runs">
+        <source>Long runs</source>
+        <target state="needs-review-translation">Lange Läufe</target>
+      </trans-unit>
+      <trans-unit id="33bc7ee556a0d7f63cf569c355427129c888ee0b" resname="Achieved">
+        <source>Achieved</source>
+        <target state="needs-review-translation">Erreicht</target>
+      </trans-unit>
+      <trans-unit id="34f6388bc4d8ff272b6732c4afbe3839ca01641c" resname="Weighting">
+        <source>Weighting</source>
+        <target state="needs-review-translation">Gewichtung</target>
+      </trans-unit>
+      <trans-unit id="3f0dc0be768bf4cb82bee4b62be4ceaabca1eb21" resname="There are no current activities with an estimated VO2max value.">
+        <source>There are no current activities with an estimated VO2max value.</source>
+        <target state="needs-review-translation">Es gibt keine aktuellen Aktivitäten mit einem geschätzten VO2max-Wert.</target>
+      </trans-unit>
+      <trans-unit id="331a0cdaddbcc04275e726ac5f18e996a83bbb8c" resname="VO2max can only be estimated for runs with heart rate data.">
+        <source>VO2max can only be estimated for runs with heart rate data.</source>
+        <target state="needs-review-translation">Der VO2max kann nur für Läufe mit Herzfrequenzdaten geschätzt werden.</target>
+      </trans-unit>
+      <trans-unit id="23a2090e0de0f36272ae3a0eb5afb62d2018e9b9" resname="This is the average of the estimated values of the last %days% days, weighted by time.">
+        <source>This is the average of the estimated values of the last %days% days, weighted by time.</source>
+        <target state="needs-review-translation">Das ist der nach Zeit gewichtete Mittelwert der geschätzten Werte der letzten %days% Tage.</target>
+      </trans-unit>
+      <trans-unit id="d79723109901bddac7f389395e359c06fcfe0420" resname="VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.">
+        <source>VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.</source>
+        <target state="needs-review-translation">Der VO2max ist ein wissenschaftliches Maß für die maximale Sauerstoffaufnahme, das im Labor gemessen werden kann. Zwei Läufer mit gleichem VO2max müssen nicht gleich schnell sein, weil auch die Laufökonomie eine Rolle spielt. Der effektive VO2max berücksichtigt diese Ökonomie bereits.</target>
+      </trans-unit>
+      <trans-unit id="638d74a943af91c26e88ec24f9897b8739a8f309" resname="It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.">
+        <source>It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.</source>
+        <target state="needs-review-translation">Sie basiert auf deiner Wochendistanz und deinen langen Läufen. Die Ziele ergeben sich aus der Marathonzeit, die mit deinem aktuellen effektiven VO2max möglich ist.</target>
+      </trans-unit>
+      <trans-unit id="fd209fbe057f9fb0a3c40354c82fb2e8df89b4ff" resname="The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.">
+        <source>The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.</source>
+        <target state="needs-review-translation">Die Marathonform ist nicht wissenschaftlich fundiert. Sie ist unser eigener Versuch, die Prognose für lange Distanzen an deine aktuelle Ausdauer anzupassen.</target>
+      </trans-unit>
+      <trans-unit id="e3262baa0a8287cfa94676bf1a2a387e24323561" resname="All runs with more than %distance% are considered.">
+        <source>All runs with more than %distance% are considered.</source>
+        <target state="needs-review-translation">Berücksichtigt werden alle Läufe mit mehr als %distance%.</target>
+      </trans-unit>
+      <trans-unit id="9e4ad2de70c254b54b607b87f795899f97c9390d" resname="Not shown, because they have less than 0.2 points: %count%">
+        <source>Not shown, because they have less than 0.2 points: %count%</source>
+        <target state="needs-review-translation">Nicht aufgeführt, weil sie weniger als 0,2 Punkte haben: %count%</target>
+      </trans-unit>
+      <trans-unit id="09979a78c9954035af250cb7f4619ed9d606f0ef" resname="File name">
+        <source>File name</source>
+        <target state="needs-review-translation">Dateiname</target>
       </trans-unit>
       <trans-unit id="runalyze-eddington-number" resname="Eddington number">
         <source>Eddington number</source>
