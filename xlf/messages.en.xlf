@@ -10790,6 +10790,58 @@
         <source>Loading</source>
         <target state="needs-review-translation">Loading</target>
       </trans-unit>
+      <trans-unit id="8fce270da38c3fcfdd21b91e77959a3eefddeaee" resname="Weekly distance">
+        <source>Weekly distance</source>
+        <target state="needs-review-translation">Weekly distance</target>
+      </trans-unit>
+      <trans-unit id="46e3f585bdef27810ca360d3323cf5647f6cdcaa" resname="Long run">
+        <source>Long run</source>
+        <target state="needs-review-translation">Long run</target>
+      </trans-unit>
+      <trans-unit id="2219f6cf16ef8db21df9653ce70e2453942319c9" resname="Long runs">
+        <source>Long runs</source>
+        <target state="needs-review-translation">Long runs</target>
+      </trans-unit>
+      <trans-unit id="33bc7ee556a0d7f63cf569c355427129c888ee0b" resname="Achieved">
+        <source>Achieved</source>
+        <target state="needs-review-translation">Achieved</target>
+      </trans-unit>
+      <trans-unit id="34f6388bc4d8ff272b6732c4afbe3839ca01641c" resname="Weighting">
+        <source>Weighting</source>
+        <target state="needs-review-translation">Weighting</target>
+      </trans-unit>
+      <trans-unit id="3f0dc0be768bf4cb82bee4b62be4ceaabca1eb21" resname="There are no current activities with an estimated VO2max value.">
+        <source>There are no current activities with an estimated VO2max value.</source>
+        <target state="needs-review-translation">There are no current activities with an estimated VO2max value.</target>
+      </trans-unit>
+      <trans-unit id="331a0cdaddbcc04275e726ac5f18e996a83bbb8c" resname="VO2max can only be estimated for runs with heart rate data.">
+        <source>VO2max can only be estimated for runs with heart rate data.</source>
+        <target state="needs-review-translation">VO2max can only be estimated for runs with heart rate data.</target>
+      </trans-unit>
+      <trans-unit id="23a2090e0de0f36272ae3a0eb5afb62d2018e9b9" resname="This is the average of the estimated values of the last %days% days, weighted by time.">
+        <source>This is the average of the estimated values of the last %days% days, weighted by time.</source>
+        <target state="needs-review-translation">This is the average of the estimated values of the last %days% days, weighted by time.</target>
+      </trans-unit>
+      <trans-unit id="d79723109901bddac7f389395e359c06fcfe0420" resname="VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.">
+        <source>VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.</source>
+        <target state="needs-review-translation">VO2max itself is a scientific metric for the maximal oxygen consumption that can be measured in the laboratory. Two runners with equal VO2max values do not need to perform equally, as running efficiency plays an additional role. The effective VO2max already includes this efficiency.</target>
+      </trans-unit>
+      <trans-unit id="638d74a943af91c26e88ec24f9897b8739a8f309" resname="It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.">
+        <source>It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.</source>
+        <target state="needs-review-translation">It is based on your weekly distance and your long runs. The targets are derived from the marathon time that is possible with your current effective VO2max.</target>
+      </trans-unit>
+      <trans-unit id="fd209fbe057f9fb0a3c40354c82fb2e8df89b4ff" resname="The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.">
+        <source>The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.</source>
+        <target state="needs-review-translation">The marathon shape is not scientifically based. It is our own attempt to adjust the prognosis for long distances to your current endurance.</target>
+      </trans-unit>
+      <trans-unit id="e3262baa0a8287cfa94676bf1a2a387e24323561" resname="All runs with more than %distance% are considered.">
+        <source>All runs with more than %distance% are considered.</source>
+        <target state="needs-review-translation">All runs with more than %distance% are considered.</target>
+      </trans-unit>
+      <trans-unit id="9e4ad2de70c254b54b607b87f795899f97c9390d" resname="Not shown, because they have less than 0.2 points: %count%">
+        <source>Not shown, because they have less than 0.2 points: %count%</source>
+        <target state="needs-review-translation">Not shown, because they have less than 0.2 points: %count%</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
