@@ -2039,7 +2039,7 @@
       </trans-unit>
       <trans-unit id="d4b940db4a6ea8c94b0baa5a1a208826089327c4" resname="Latest activity">
         <source>Latest activity</source>
-        <target state="new">Latest activity</target>
+        <target state="needs-review-translation">Darrera activitat</target>
         <jms:reference-file line="33">/../src/CoreBundle/Form/Tools/PolarBulkImportType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="824d76b124e6289f372e2ff6bcba91e8939343bd" resname="Learn more">
