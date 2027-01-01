@@ -9563,6 +9563,14 @@
         <source>Strokes plus seconds per pool length</source>
         <target state="needs-review-translation">Ruchy plus sekundy na długość basenu</target>
       </trans-unit>
+      <trans-unit id="d7d1132663d6b5d39933f9d0e3123b84ff02f24a" resname="Enter the first and the second heart rate threshold (bpm) of this sport.">
+        <source>Enter the first and the second heart rate threshold (bpm) of this sport.</source>
+        <target state="needs-review-translation">Podaj pierwszy i drugi próg tętna (bpm) dla tego sportu.</target>
+      </trans-unit>
+      <trans-unit id="1edc758b75cd15161b6c51f474aaa296fb7c79c7" resname="Rule of thumb without a performance test: %first% and %second% bpm, that is %first_percentage% % and %second_percentage% % of your maximal heart rate of %maximum% bpm.">
+        <source>Rule of thumb without a performance test: %first% and %second% bpm, that is %first_percentage% % and %second_percentage% % of your maximal heart rate of %maximum% bpm.</source>
+        <target state="needs-review-translation">Praktyczna zasada bez testu wydolnościowego: %first% i %second% bpm, czyli %first_percentage% % i %second_percentage% % twojego tętna maksymalnego %maximum% bpm.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
