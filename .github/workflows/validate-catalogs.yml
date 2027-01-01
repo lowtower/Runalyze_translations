@@ -9,6 +9,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   validate:
     name: Validate catalogs
@@ -26,7 +30,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install XML validator
-        run: python -m pip install lxml==6.1.1
+        run: python -m pip install -r scripts/requirements.txt
+      - name: Test the validator
+        run: python -m unittest discover --start-directory tests --verbose
       - name: Download Symfony XLIFF schema
         working-directory: ${{ runner.temp }}
         run: |
@@ -38,4 +44,4 @@ jobs:
           4811c301144dd763dca0cd9f8d0b4029c0a4ad1d84c73132c2531ec5f06ac340  xml.xsd
           SCHEMAS
       - name: Validate XLIFF and report translation coverage
-        run: python scripts/validate_catalogs.py --base "$BASE_SHA" --schema "$RUNNER_TEMP/xliff-core-1.2-transitional.xsd"
+        run: python scripts/validate_catalogs.py --base "$BASE_SHA" --schema "$RUNNER_TEMP/xliff-core-1.2-transitional.xsd" --require-complete de

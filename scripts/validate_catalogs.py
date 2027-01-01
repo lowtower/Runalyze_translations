@@ -223,6 +223,23 @@ def validate_message(identity, message, baseline, messages, errors):
         fail("HTML markup or XLIFF inline codes differ from the source")
 
 
+def missing_keys(messages, domain, locale):
+    """Keys of the English catalog that have no finished text in the given locale."""
+    def entries(language):
+        return {key: entry for (entry_domain, entry_locale, key), entry in messages.items()
+                if (entry_domain, entry_locale) == (domain, language) and key.strip()}
+    translated = {key for key, entry in entries(locale).items()
+                  if entry.target.strip() and entry.state != "needs-translation"}
+    return sorted(entries("en").keys() - translated)
+
+
+def require_complete(messages, locales, errors):
+    for domain in sorted({domain for domain, _, _ in messages}):
+        for locale in map(locale_key, locales):
+            errors.extend(f"xlf/{domain}.{locale}.xlf: missing translation for {key!r}"
+                          for key in missing_keys(messages, domain, locale))
+
+
 def write_summary(messages):
     lines = ["## XLIFF translation coverage", "",
              "| Domain | Locale | Missing targets | Needs review |",
@@ -252,6 +269,8 @@ def main():
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--base", required=True, help="Git commit containing the existing catalog entries")
     parser.add_argument("--schema", type=Path, required=True, help="Symfony XLIFF 1.2 schema, next to xml.xsd")
+    parser.add_argument("--require-complete", action="append", default=[], metavar="LOCALE",
+                        help="Fail if this locale lacks a text of the English catalog, can be repeated")
     args = parser.parse_args()
     errors = []
     try:
@@ -268,6 +287,7 @@ def main():
         if not errors:
             for identity, entry in messages.items():
                 validate_message(identity, entry, baseline, messages, errors)
+            require_complete(messages, args.require_complete, errors)
         write_summary(messages)
     except (OSError, ValueError, subprocess.CalledProcessError, etree.XMLSchemaParseError) as error:
         errors.append(str(error))
