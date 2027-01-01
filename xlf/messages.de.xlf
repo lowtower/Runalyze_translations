@@ -10947,6 +10947,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="6de7af44a283272ede63234905895511d718fd47" resname="Strokes plus seconds per pool length">
         <source>Strokes plus seconds per pool length</source>
         <target state="needs-review-translation">Züge plus Sekunden pro Bahn</target>
+      </trans-unit>
       <trans-unit id="c06c8d019d579d306517a2f118542fbb9b166277" resname="Your fastest pace and your highest power for distances and durations.">
         <source>Your fastest pace and your highest power for distances and durations.</source>
         <target state="needs-review-translation">Deine schnellste Pace und höchste Leistung für Distanzen und Zeitspannen.</target>
