@@ -11072,6 +11072,70 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Your device estimates the second threshold at %heart_rate% bpm.</source>
         <target state="needs-review-translation">Dein Gerät schätzt die zweite Schwelle auf %heart_rate% bpm.</target>
       </trans-unit>
+      <trans-unit id="34ed26251269af5d61d2a895215603fcd7f4147a" resname="Aerobic decoupling">
+        <source>Aerobic decoupling</source>
+        <target state="needs-review-translation">Aerobe Entkopplung</target>
+      </trans-unit>
+      <trans-unit id="1a9566bfc309595585d9a98d485bc6a01a9f7933" resname="good below %value%">
+        <source>good below %value%</source>
+        <target state="needs-review-translation">gut unter %value%</target>
+      </trans-unit>
+      <trans-unit id="b35d67698f3fcc531111f5bc8b3aaa38bdafcb35" resname="First half">
+        <source>First half</source>
+        <target state="needs-review-translation">Erste Hälfte</target>
+      </trans-unit>
+      <trans-unit id="6c6c38ee17f4e32b0912105e50871cdf44ca89cc" resname="Second half">
+        <source>Second half</source>
+        <target state="needs-review-translation">Zweite Hälfte</target>
+      </trans-unit>
+      <trans-unit id="13b0042edf1afb0fb61c4ff1c1421ef0be926124" resname="Distance per heartbeat">
+        <source>Distance per heartbeat</source>
+        <target state="needs-review-translation">Strecke pro Herzschlag</target>
+      </trans-unit>
+      <trans-unit id="1fb8d4364290e131c0b42c369f7193cc0df8829b" resname="Power per heart rate">
+        <source>Power per heart rate</source>
+        <target state="needs-review-translation">Leistung pro Herzfrequenz</target>
+      </trans-unit>
+      <trans-unit id="47668d39509b45df1a112e748dc8023cc0647a31" resname="beat">
+        <source>beat</source>
+        <target state="needs-review-translation">Schlag</target>
+      </trans-unit>
+      <trans-unit id="8f156603840939e537b4737d3758187958d2212d" resname="Explorer tiles">
+        <source>Explorer tiles</source>
+        <target state="needs-review-translation">Kacheln</target>
+      </trans-unit>
+      <trans-unit id="fa584f44b9f4170761b4cfdfac3f5bc9f31cab9f" resname="The tiles of the map that you have visited, your largest square and your largest cluster.">
+        <source>The tiles of the map that you have visited, your largest square and your largest cluster.</source>
+        <target state="needs-review-translation">Die Kacheln der Karte, die du besucht hast, dein größtes Quadrat und dein größtes Cluster.</target>
+      </trans-unit>
+      <trans-unit id="cd0b3293af96fa1b3fb7b934e9ba4d3ae972bef7" resname="Visited tiles">
+        <source>Visited tiles</source>
+        <target state="needs-review-translation">Besuchte Kacheln</target>
+      </trans-unit>
+      <trans-unit id="37d4b130588bc860d318d967de500e1ef1809b0c" resname="Largest square">
+        <source>Largest square</source>
+        <target state="needs-review-translation">Größtes Quadrat</target>
+      </trans-unit>
+      <trans-unit id="4c9d594a7407d9f7618f28515df52194b95cae6f" resname="Largest cluster">
+        <source>Largest cluster</source>
+        <target state="needs-review-translation">Größtes Cluster</target>
+      </trans-unit>
+      <trans-unit id="058267187a38605d32653d855d22aa060e7afd5f" resname="Visited before">
+        <source>Visited before</source>
+        <target state="needs-review-translation">Vorher besucht</target>
+      </trans-unit>
+      <trans-unit id="e6324325bbcd3cc98171d3098fd875929b8cc746" resname="New: %period%">
+        <source>New: %period%</source>
+        <target state="needs-review-translation">Neu: %period%</target>
+      </trans-unit>
+      <trans-unit id="332ee5550bd5c800ab19330ed25468bfec0ebf6c" resname="Calculate missing tiles">
+        <source>Calculate missing tiles</source>
+        <target state="needs-review-translation">Fehlende Kacheln berechnen</target>
+      </trans-unit>
+      <trans-unit id="db608f12852e54c2613c65347b94b24be75e0124" resname="Tiles have been calculated for %d routes.">
+        <source>Tiles have been calculated for %d routes.</source>
+        <target state="needs-review-translation">Für %d Strecken wurden die Kacheln berechnet.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
