@@ -11122,7 +11122,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="058267187a38605d32653d855d22aa060e7afd5f" resname="Visited before">
         <source>Visited before</source>
-        <target state="needs-review-translation">Vorher besucht</target>
+        <target state="needs-review-translation">Bereits besucht</target>
       </trans-unit>
       <trans-unit id="e6324325bbcd3cc98171d3098fd875929b8cc746" resname="New: %period%">
         <source>New: %period%</source>
