@@ -1,0 +1,17 @@
+version: 2
+
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+
+  # XML library of the catalog validator.
+  - package-ecosystem: pip
+    directory: /scripts
+    schedule:
+      interval: monthly
