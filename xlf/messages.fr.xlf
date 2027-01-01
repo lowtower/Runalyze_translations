@@ -5194,6 +5194,10 @@
         <source>* Hidden plugins are grouped as 'Miscellaneous'.</source>
         <target>* Les plugins cachés sont groupés comme 'Divers'.</target>
       </trans-unit>
+      <trans-unit id="e859981a51d64cfb447b0f645ae1072d09a44fe8" resname="* Hidden plugins are not in the menu.">
+        <source>* Hidden plugins are not in the menu.</source>
+        <target state="needs-review-translation">* Les plugins cachés ne figurent pas dans le menu.</target>
+      </trans-unit>
       <trans-unit id="753cb2c2eede743d364d5a3eb4aea1cce165acc7" resname="* Hidden plugins only show their headings.">
         <source>* Hidden plugins only show their headings.</source>
         <target>* Les plugins cachés ne montrent que leur en-tête.</target>
