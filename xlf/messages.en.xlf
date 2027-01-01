@@ -11194,6 +11194,10 @@
         <source>Small tiles</source>
         <target state="needs-review-translation">Small tiles</target>
       </trans-unit>
+      <trans-unit id="c4bea533de46139b7288655bba24b870e777f3f5" resname="Some activity form features could not be loaded. Save your changes before reloading the page.">
+        <source>Some activity form features could not be loaded. Save your changes before reloading the page.</source>
+        <target state="needs-review-translation">Some activity form features could not be loaded. Save your changes before reloading the page.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
