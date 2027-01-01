@@ -10950,6 +10950,54 @@
         <source>Reset filters</source>
         <target state="needs-review-translation">Reset filters</target>
       </trans-unit>
+      <trans-unit id="c06c8d019d579d306517a2f118542fbb9b166277" resname="Your fastest pace and your highest power for distances and durations.">
+        <source>Your fastest pace and your highest power for distances and durations.</source>
+        <target state="needs-review-translation">Your fastest pace and your highest power for distances and durations.</target>
+      </trans-unit>
+      <trans-unit id="aee1f8336219dd25962ff2a12863886e1ce9719c" resname="Best efforts">
+        <source>Best efforts</source>
+        <target state="needs-review-translation">Best efforts</target>
+      </trans-unit>
+      <trans-unit id="c2b081d85f2bdf54a5332d06c73a68255819b380" resname="Pace per distance">
+        <source>Pace per distance</source>
+        <target state="needs-review-translation">Pace per distance</target>
+      </trans-unit>
+      <trans-unit id="8d930b4ef1e69821b6b6964b79c554587374f921" resname="Pace per duration">
+        <source>Pace per duration</source>
+        <target state="needs-review-translation">Pace per duration</target>
+      </trans-unit>
+      <trans-unit id="0968388bcc9a5f084e84b2fd537575a75d04efa3" resname="Power per duration">
+        <source>Power per duration</source>
+        <target state="needs-review-translation">Power per duration</target>
+      </trans-unit>
+      <trans-unit id="219e5431fba9007cb1bb4a1fafd81c681c12b2f3" resname="Half marathon">
+        <source>Half marathon</source>
+        <target state="needs-review-translation">Half marathon</target>
+      </trans-unit>
+      <trans-unit id="9390cc5f6ad05bb62a15fca7731c3af09169d7b1" resname="1 mile">
+        <source>1 mile</source>
+        <target state="needs-review-translation">1 mile</target>
+      </trans-unit>
+      <trans-unit id="7c12d8772244932dabb7279805860b1a63469ee3" resname="No comparison">
+        <source>No comparison</source>
+        <target state="needs-review-translation">No comparison</target>
+      </trans-unit>
+      <trans-unit id="f33afac8a7d5ed6a750ff544cc85bc7a55569717" resname="Comparison: %period%">
+        <source>Comparison: %period%</source>
+        <target state="needs-review-translation">Comparison: %period%</target>
+      </trans-unit>
+      <trans-unit id="9ba25c65f9851e3fc1175cd35a0ef79e3caa0e6f" resname="Some of your activities have no best efforts yet.">
+        <source>Some of your activities have no best efforts yet.</source>
+        <target state="needs-review-translation">Some of your activities have no best efforts yet.</target>
+      </trans-unit>
+      <trans-unit id="cebcb51ba25a0d8101f82d7d861e04917262f5a9" resname="Pauses count as time.">
+        <source>Pauses count as time.</source>
+        <target state="needs-review-translation">Pauses count as time.</target>
+      </trans-unit>
+      <trans-unit id="bd22329ee54f65638d93790fbbb733ee8f49f766" resname="Efforts faster than the world record are left out, because they result from GPS errors.">
+        <source>Efforts faster than the world record are left out, because they result from GPS errors.</source>
+        <target state="needs-review-translation">Efforts faster than the world record are left out, because they result from GPS errors.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
