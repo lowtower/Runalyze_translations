@@ -120,11 +120,11 @@
       </trans-unit>
       <trans-unit id="eab92b39a0f2cf9691193b2a5fe244bb789d9997" resname="Pace-Goal values do not contain a valid recorded distance and duration.">
         <source>Pace-Goal values do not contain a valid recorded distance and duration.</source>
-        <target state="needs-review-translation">Die Werte der Pace-Vorgabe enthalten keine gültige aufgezeichnete Distanz und Dauer.</target>
+        <target state="needs-review-translation">Die Werte der Tempovorgabe enthalten keine gültige aufgezeichnete Distanz und Dauer.</target>
       </trans-unit>
       <trans-unit id="043a1de14867d02e27ebbdd79255b459b6e2898e" resname="Your activity distance (%distance%, %distanceDifference%%) and/or duration (%duration%, %durationDifference%%) differ more than %tolerance%% from your goal values. Maybe you have changed your activity data after the import and the Pace-Goal values are out-dated.">
         <source>Your activity distance (%distance%, %distanceDifference%%) and/or duration (%duration%, %durationDifference%%) differ more than %tolerance%% from your goal values. Maybe you have changed your activity data after the import and the Pace-Goal values are out-dated.</source>
-        <target state="needs-review-translation">Die Distanz (%distance%, %distanceDifference%%) und/oder die Dauer (%duration%, %durationDifference%%) deiner Aktivität weichen um mehr als %tolerance%% von deinen Vorgaben ab. Vielleicht hast du die Aktivität nach dem Import geändert und die Werte der Pace-Vorgabe sind veraltet.</target>
+        <target state="needs-review-translation">Die Distanz (%distance%, %distanceDifference%%) und/oder die Dauer (%duration%, %durationDifference%%) deiner Aktivität weichen um mehr als %tolerance%% von deinen Vorgaben ab. Vielleicht hast du die Aktivität nach dem Import geändert und die Werte der Tempovorgabe sind veraltet.</target>
       </trans-unit>
       <trans-unit id="f12ede307606858bb6dc41fe97c8bae0a202f907" resname="Plus/green means you are faster/better than&lt;br/&gt;your goal. Minus/red you are slower/worse.">
         <source>Plus/green means you are faster/better than&lt;br/&gt;your goal. Minus/red you are slower/worse.</source>
@@ -467,7 +467,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="62cc053b8c58bb9ba78fa272271f549747f2f14d" resname="Add pace">
         <source>Add pace</source>
-        <target>Geschwindigkeit hinzufügen</target>
+        <target state="needs-review-translation">Tempo hinzufügen</target>
         <jms:reference-file line="100">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="875e19d453a0708f1fabc24489eca58421f0d512" resname="Add weather data">
@@ -507,7 +507,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="1458b58c6250127b83ec15650365c683d73de5f5" resname="All paces are in %unit%.">
         <source>All paces are in %unit%.</source>
-        <target>Alle Geschwindigkeiten sind in %unit%.</target>
+        <target state="needs-review-translation">Alle Tempi sind in %unit%.</target>
         <jms:reference-file line="51">/Resources/views/tools/tables/vo2max_paces.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="dfad56f1a7c083f38a7027a88daabd5dc2861039" resname="All sports">
@@ -963,7 +963,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="bb7bccd310c4b4e966e19d4158438de1160b8fd7" resname="Configure your own training paces.">
         <source>Configure your own training paces.</source>
-        <target>Konfiguriere deine eigenen Trainingsgeschwindigkeiten.</target>
+        <target state="needs-review-translation">Konfiguriere deine eigenen Trainingstempi.</target>
         <jms:reference-file line="62">/Resources/views/my/panels/pace_recommendation.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="0e4f1e7ca014c23bb42c16bf0d32af27c235c4ab" resname="Confirm email address">
@@ -1088,12 +1088,12 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c8ff7de27e2364194591c14bda974e9dadbcdf26" resname="Custom Pace Set">
         <source>Custom Pace Set</source>
-        <target>Benutzerdefinierte Geschwindigkeitsvorgaben</target>
+        <target state="needs-review-translation">Benutzerdefinierte Tempi</target>
         <jms:reference-file line="60">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="e21e0cafabed9d4100d1f178aac322bf5a318f56" resname="Custom training paces">
         <source>Custom training paces</source>
-        <target>Individuelle Trainingsgeschwindigkeiten</target>
+        <target state="needs-review-translation">Individuelle Trainingstempi</target>
         <jms:reference-file line="52">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="fc59b7680813e392a47dce4ce3ea565563315cb7" resname="Customer feedback">
@@ -1244,7 +1244,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source xml:space="preserve">Definitions for training paces vary a lot, depending on which philosophy one looks at.
             This table specifies paces at various percentages of %vVO2max%, which equals approximately the maximal pace for 11 minutes.
         </source>
-        <target xml:space="preserve">Definitionen für Trainingsgeschwindigkeiten unterscheiden sich ja nach Trainingsphilosophie. Diese Tabelle gibt Trainingsgeschwindigkeiten für verschiedene Prozentwerte von %vVO2max% an. 100% entspricht dabei etwa der maximalen Geschwindigkeit, die für 11 Minuten gehalten werden kann.
+        <target xml:space="preserve" state="needs-review-translation">Definitionen für Trainingstempi unterscheiden sich je nach Trainingsphilosophie. Diese Tabelle gibt Trainingstempi für verschiedene Prozentwerte von %vVO2max% an. 100% entspricht dabei etwa dem maximalen Tempo, das für 11 Minuten gehalten werden kann.
         </target>
         <jms:reference-file line="7">/Resources/views/tools/tables/vo2max_paces.html.twig</jms:reference-file>
       </trans-unit>
@@ -1488,7 +1488,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="7e4e33d16920925cacb37d791953d21ae3526d5c" resname="Edit pace zones">
         <source>Edit pace zones</source>
-        <target>Pacezonen bearbeiten</target>
+        <target state="needs-review-translation">Tempozonen bearbeiten</target>
         <jms:reference-file line="46">/Resources/views/settings/sport/overview.html.twig</jms:reference-file>
         <jms:reference-file line="70">/Resources/views/settings/sport/overview.html.twig</jms:reference-file>
       </trans-unit>
@@ -1660,7 +1660,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="bc66390c1f12928a247c55e56647aa0b22153bb0" resname="Find your training paces in min/km for given VO2max values.">
         <source>Find your training paces in min/km for given VO2max values.</source>
-        <target>Zeige Trainingsgeschwindigkeiten für verschiedene VO2max-Werte.</target>
+        <target state="needs-review-translation">Zeige Trainingstempi in min/km für verschiedene VO2max-Werte.</target>
         <jms:reference-file line="20">/Resources/views/tools/tables/base.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="3fe36ef469ce60dd54312a831d7fd135014f2559" resname="First activity">
@@ -1706,7 +1706,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="8d02a787d85813d3b4a3bc1cf248daa6bb26d472" resname="For pace zones, we also have extra default zones for running, swimming and cycling, which also take precedence over user-defined default zones.">
         <source>For pace zones, we also have extra default zones for running, swimming and cycling, which also take precedence over user-defined default zones.</source>
-        <target>Für Pace-Zonen haben wir auch zusätzliche Standard-Zonen für Laufen, Schwimmen und Radfahren, die ebenfalls Vorrang vor benutzerdefinierten Standard-Zonen haben.</target>
+        <target state="needs-review-translation">Für Tempozonen gibt es zusätzliche Standardzonen für Laufen, Schwimmen und Radfahren, die ebenfalls Vorrang vor benutzerdefinierten Standardzonen haben.</target>
         <jms:reference-file line="29">/Resources/views/settings/sport/form-zone.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="9a4675260194aff274fece8b8d73881ca39eb0da" resname="For your own security, we recommend that you change your Garmin Connect password before entering it here. After the successful import you can change the password back again.">
@@ -2104,7 +2104,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a5b82019c413e4714edf13e3aee3c277a01bbc12" resname="In this way training paces are always adapted to your current shape.">
         <source>In this way training paces are always adapted to your current shape.</source>
-        <target>Auf diese Weise werden die Trainingsgeschwindigkeiten immer an deine aktuelle Form angepasst.</target>
+        <target state="needs-review-translation">Auf diese Weise werden die Trainingstempi immer an deine aktuelle Form angepasst.</target>
         <jms:reference-file line="15">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="68d71b3c12159ba11a1a8b433401182bfd1b8a15" resname="Index to categorize climbs by Dutch cycling magazine fiets.">
@@ -2671,7 +2671,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="7a9a6226596d8ee2851c67db535d45557a0133f7" resname="Pace">
         <source>Pace</source>
-        <target>Pace</target>
+        <target state="needs-review-translation">Tempo</target>
         <jms:reference-file line="107">/../src/CoreBundle/Form/ActivityType.php</jms:reference-file>
         <jms:reference-file line="84">/../src/CoreBundle/Services/Export/SocialShareImageFactory.php</jms:reference-file>
         <jms:reference-file line="48">/Resources/views/activity/tool/best_sub_segments.html.twig</jms:reference-file>
@@ -2683,7 +2683,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="4c8282a6c5d0fef3792d73db3bf893560383812e" resname="Pace zones">
         <source>Pace zones</source>
-        <target>Geschwindigkeitszonen</target>
+        <target state="needs-review-translation">Tempozonen</target>
         <jms:reference-file line="125">/../src/CoreBundle/Form/Tools/Histograms/HistogramsType.php</jms:reference-file>
       </trans-unit>
       <trans-unit id="bc3023b36063a7681db24681472b54fa11f0d4ec" resname="Page not found">
@@ -3594,7 +3594,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="1d80b6733d8d9fa8c4386ff87d32aad9a2cc9e99" resname="Tables for effective %VO2max% values and general tables like a pace calculator.">
         <source>Tables for effective %VO2max% values and general tables like a pace calculator.</source>
-        <target>Tabellen für %VO2max%-Werte und Trainingsgeschwindigkeiten im Allgemeinen.</target>
+        <target state="needs-review-translation">Tabellen für %VO2max%-Werte und allgemeine Tabellen wie ein Temporechner.</target>
         <jms:reference-file line="50">/Resources/views/tools/tools_list.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="982963c1c41cbed8cab073724749592fe35c532b" resname="Tag">
@@ -3890,7 +3890,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c5ee50be891f115564718211124d5cafe9679dd3" resname="This table shows times for different distances if you run them with the same pace.">
         <source>This table shows times for different distances if you run them with the same pace.</source>
-        <target>Diese Tabelle zeigt Zeiten für unterschiedliche Distanzen, wenn sie mit derselben Geschwindigkeit gelaufen werden.</target>
+        <target state="needs-review-translation">Diese Tabelle zeigt Zeiten für unterschiedliche Distanzen, wenn sie im selben Tempo gelaufen werden.</target>
         <jms:reference-file line="27">/Resources/views/tools/tables/base.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="ae81e225feaa060c4981b74bef40290465f02f06" resname="This task may take some time, since we have to loop through all your activities.">
@@ -3933,7 +3933,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="de63de8d63f7347ac7991ba168ac2e2215cb7ed3" resname="This way of presentation allows to compare not only average values (e.g. pace over months) but deviations and outliers between different groupings.">
         <source>This way of presentation allows to compare not only average values (e.g. pace over months) but deviations and outliers between different groupings.</source>
-        <target>Diese Darstellung erlaubt es, nicht nur die Durchschnittswerte (z.B. der Pace im Monatsvergleich) sondern auch die Streuungen und Ausreißer zwischen den verschiedenen Gruppierungen miteinander zu vergleichen.</target>
+        <target state="needs-review-translation">Diese Darstellung erlaubt es, nicht nur die Durchschnittswerte (z.B. des Tempos im Monatsvergleich) sondern auch die Streuungen und Ausreißer zwischen den verschiedenen Gruppierungen miteinander zu vergleichen.</target>
         <jms:reference-file line="65">/Resources/views/tools/anova/base.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="57ad3c2b9e39c48682308fd775c9726ad0b3b1c8" resname="This website uses cookies to ensure you get the best experience on our website.">
@@ -4040,17 +4040,17 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="aa8f5a64d6847f7e68e3ff5f7634eb558faf24cb" resname="Training pace">
         <source>Training pace</source>
-        <target>Trainingsgeschwindigkeit</target>
+        <target state="needs-review-translation">Trainingstempo</target>
         <jms:reference-file line="64">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="bb5a6f575395d4fa12fa8b4fd4d568737513ae45" resname="Training paces">
         <source>Training paces</source>
-        <target>Trainingsgeschwindigkeiten</target>
+        <target state="needs-review-translation">Trainingstempi</target>
         <jms:reference-file line="6">/Resources/views/my/panels/pace_recommendation.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="b1d358e53ab5ec044ff8f5e47b3a61d453379a48" resname="Training paces by %author%">
         <source>Training paces by %author%</source>
-        <target>Trainingsgeschwindigkeiten nach %author%</target>
+        <target state="needs-review-translation">Trainingstempi nach %author%</target>
         <jms:reference-file line="29">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="3b219493db976aa7fb3e85227471998e72e810d8" resname="Transfer all data from %s once">
@@ -4192,7 +4192,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="3739cf9b37d36e1a7590012910f10de488cf481c" resname="VO2max values with equivalent paces">
         <source>VO2max values with equivalent paces</source>
-        <target>VO2max-Werte mit entsprechender Pace</target>
+        <target state="needs-review-translation">VO2max-Werte mit entsprechendem Tempo</target>
         <jms:reference-file line="19">/Resources/views/tools/tables/base.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="e8fd3172ec81d60c9972baf777e99effd1f2ccb9" resname="VO2max values with equivalent race results">
@@ -4233,7 +4233,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c4bb793eb766477cf7a8d1fda3b44bf5ece526c0" resname="Warning: Of course, pauses, walking and other factors can heavily influence the ratio of heart rate and pace.">
         <source>Warning: Of course, pauses, walking and other factors can heavily influence the ratio of heart rate and pace.</source>
-        <target>Beachte: Trabpausen, langsames Gehen und andere Faktoren können das Verhältnis stark aus dem linearen Zusammenhang werfen.</target>
+        <target state="needs-review-translation">Beachte: Pausen, Gehen und andere Faktoren können das Verhältnis von Herzfrequenz und Tempo stark beeinflussen.</target>
         <jms:reference-file line="37">/Resources/views/static/help_calculations.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="fb49c1a8023cbc4c33e3668965072044d0034f86" resname="Was the course officially measured?">
@@ -4462,7 +4462,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="668ef1981c000b5c0e6c40fd49a05143b530fb50" resname="You can define custom training paces by %vVO2max in the form below.">
         <source>You can define custom training paces by %vVO2max in the form below.</source>
-        <target>Du kannst im unten stehenden Formular eigene Trainingsgeschwindigkeiten in %vVO2max definieren.</target>
+        <target state="needs-review-translation">Du kannst im unten stehenden Formular eigene Trainingstempi in %vVO2max definieren.</target>
         <jms:reference-file line="54">/Resources/views/my/panels/pace_recommendation_config.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="2a3bed8d61c1c67bf86e97ae720eb926fa36b6fd" resname="You can define the default privacy of new activities by sport type in the associated sport configuration.">
@@ -4768,7 +4768,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="b3ac31de88e0e8708c967f831b6ffd85a51bb2f8" resname="Your personal effective VO2max is estimated based on the ratio of heart rate and pace in every of your runs.">
         <source>Your personal effective VO2max is estimated based on the ratio of heart rate and pace in every of your runs.</source>
-        <target>Dein aktueller effektiver VO2max wird anhand des Verhältnisses von Herzfrequenz und Pace deiner Läufe geschätzt.</target>
+        <target state="needs-review-translation">Dein aktueller effektiver VO2max wird anhand des Verhältnisses von Herzfrequenz und Tempo deiner Läufe geschätzt.</target>
         <jms:reference-file line="23">/Resources/views/static/help_calculations.html.twig</jms:reference-file>
       </trans-unit>
       <trans-unit id="585af0ba45df165f678534f590106c5c626da314" resname="Your posters have been generated and are now available for download.">
@@ -5594,7 +5594,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="e0e7eb9257944e2ef2a60a3718ab854df5708db3" resname="Analyze pace zones">
         <source>Analyze pace zones</source>
-        <target>Analysiere die Geschwindigkeiten</target>
+        <target state="needs-review-translation">Tempozonen auswerten</target>
       </trans-unit>
       <trans-unit id="e966e3f6f8931a85b0acd109802122d245feb0da" resname="Analyze splits">
         <source>Analyze splits</source>
@@ -5802,7 +5802,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c9c8b6bf27b75ef0dbdedd80c7e7ffc5357137e2" resname="Changing the unit system for distances does not change pace units. You have to adjust them in sports configuration.">
         <source>Changing the unit system for distances does not change pace units. You have to adjust them in sports configuration.</source>
-        <target>Eine Änderung der Einheiten für Distanzen ändern nicht die Pace-Einheiten. Du musst diese in der Konfiguration der Sportarten anpassen.</target>
+        <target state="needs-review-translation">Eine Änderung der Einheiten für Distanzen ändert nicht die Tempoeinheiten. Du musst sie in der Konfiguration der Sportarten anpassen.</target>
       </trans-unit>
       <trans-unit id="ffb8d0d503e1aa9738130ad36abd37b9bbb87884" resname="Choose a date ...">
         <source>Choose a date ...</source>
@@ -5982,7 +5982,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="5f710bc7192faf9a2114d4dc7f92905fa3865fbf" resname="Definitions for training paces vary a lot, depending on which philosophy one looks at.&#10;            This table specifies paces at various percentages of %vVO2max%, which equals approximately the maximal pace for 11 minutes.">
         <source>Definitions for training paces vary a lot, depending on which philosophy one looks at.&#10;            This table specifies paces at various percentages of %vVO2max%, which equals approximately the maximal pace for 11 minutes.</source>
-        <target state="needs-review-translation">Die Definitionen für Trainingspazes variieren sehr unterschiedlich, je nachdem, welche Philosophie man betrachtet. Diese Tabelle spricht von Pazes in verschiedenen Prozentsätzen %vVO2max%, die ungefähr gleich dem maximalen Tempo für 11 Minuten.</target>
+        <target state="needs-review-translation">Die Definitionen für Trainingstempi unterscheiden sich stark, je nachdem, welche Philosophie man betrachtet. Diese Tabelle zeigt Tempi für verschiedene Prozentsätze von %vVO2max%, das ungefähr dem maximalen Tempo für 11 Minuten entspricht.</target>
       </trans-unit>
       <trans-unit id="8e42c097f65da0f102e6467f2c9a9de47b296d2b" resname="Delete activity">
         <source>Delete activity</source>
@@ -6206,7 +6206,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="a24621ebe99d2da6605d90bee4f343724d52cf9f" resname="Estimated VO&lt;sub&gt;2&lt;/sub&gt;max based on pace and heart rate. The value is slightly transparent if it is not used for your VO&lt;sub&gt;2&lt;/sub&gt;max shape.">
         <source>Estimated VO&lt;sub&gt;2&lt;/sub&gt;max based on pace and heart rate. The value is slightly transparent if it is not used for your VO&lt;sub&gt;2&lt;/sub&gt;max shape.</source>
-        <target>Geschätzter VO&lt;sub&gt;2&lt;/sub&gt;max anhand von Pace und Herzfrequenz. Dieser Wert ist leicht ausgegraut, falls er nicht für deineVO&lt;sub&gt;2&lt;/sub&gt;max-Form genutzt wird.</target>
+        <target state="needs-review-translation">Geschätzter VO&lt;sub&gt;2&lt;/sub&gt;max anhand von Tempo und Herzfrequenz. Dieser Wert ist leicht ausgegraut, falls er nicht für deineVO&lt;sub&gt;2&lt;/sub&gt;max-Form genutzt wird.</target>
       </trans-unit>
       <trans-unit id="997929ff529a04d3df46463a78ea4a5398f94bb9" resname="Every run above this distance will be rated.">
         <source>Every run above this distance will be rated.</source>
@@ -6590,7 +6590,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="5cc47205c4e805fcd9d57933dd7c1411d57469c5" resname="Highest pace zone">
         <source>Highest pace zone</source>
-        <target>Höchster Tempobereich</target>
+        <target state="needs-review-translation">Höchste Tempozone</target>
       </trans-unit>
       <trans-unit id="99bc4a53899bfe2433b353112f92868369d569c4" resname="Highest point">
         <source>Highest point</source>
@@ -6870,7 +6870,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="25d2a34dc6fe84d124f528039d0d967734648597" resname="Lowest pace zone">
         <source>Lowest pace zone</source>
-        <target>Niedrigster Tempobereich</target>
+        <target state="needs-review-translation">Niedrigste Tempozone</target>
       </trans-unit>
       <trans-unit id="51bf0d0ab8be7fcd418b846da4ed4f50d6aa257a" resname="Lowest point">
         <source>Lowest point</source>
@@ -7274,11 +7274,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="50024073bd693329badb0c3e0c273c395b47bc2f" resname="Pace / Heart rate">
         <source>Pace / Heart rate</source>
-        <target>Pace / Herzfrequenz</target>
+        <target state="needs-review-translation">Tempo / Herzfrequenz</target>
       </trans-unit>
       <trans-unit id="56baa43d8a8b0896e4b687b0701abf38a21629e1" resname="Pace / Heart rate / Elevation">
         <source>Pace / Heart rate / Elevation</source>
-        <target>Pace / Herzfrequenz / Höhenprofil</target>
+        <target state="needs-review-translation">Tempo / Herzfrequenz / Höhenprofil</target>
       </trans-unit>
       <trans-unit id="9b78cac99dcfb00a565a09a99de945c76ab9b522" resname="Pace Bunny">
         <source>Pace Bunny</source>
@@ -7290,39 +7290,39 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="058dde4e54f5004c4741820ab83fc8aa2910de7b" resname="Pace Zones">
         <source>Pace Zones</source>
-        <target>Tempobereiche</target>
+        <target state="needs-review-translation">Tempozonen</target>
       </trans-unit>
       <trans-unit id="91f27ebb80d5db6e1c14126028c14d1174d76b82" resname="Pace data">
         <source>Pace data</source>
-        <target>Pace</target>
+        <target state="needs-review-translation">Tempo</target>
       </trans-unit>
       <trans-unit id="9b60b5ff7a27353c975954bde3154fed8f7f4f48" resname="Pace goal">
         <source>Pace goal</source>
-        <target>Pace-Vorgabe</target>
+        <target state="needs-review-translation">Tempovorgabe</target>
       </trans-unit>
       <trans-unit id="d1dc0c6b0f461b3b4dce7539afdc95328eeee405" resname="Pace plot">
         <source>Pace plot</source>
-        <target>Pacediagramm</target>
+        <target state="needs-review-translation">Tempodiagramm</target>
       </trans-unit>
       <trans-unit id="59640b671c8b70908e596fa7d40334cc0e63db3c" resname="Pace plot: Ignore outliers">
         <source>Pace plot: Ignore outliers</source>
-        <target>Pacediagramm: Ausreißer ignorieren</target>
+        <target state="needs-review-translation">Tempodiagramm: Ausreißer ignorieren</target>
       </trans-unit>
       <trans-unit id="bf67c024bab1d41a7d8525f595fe93f29b2962cd" resname="Pace plot: y-axis maximum">
         <source>Pace plot: y-axis maximum</source>
-        <target>Pacediagramm: Y-Achsen-Maximum</target>
+        <target state="needs-review-translation">Tempodiagramm: Y-Achsen-Maximum</target>
       </trans-unit>
       <trans-unit id="22dadd9c8266739be33707e7ee048e5aba68b321" resname="Pace plot: y-axis minimum">
         <source>Pace plot: y-axis minimum</source>
-        <target>Pacediagramm: Y-Achsen-Minimum</target>
+        <target state="needs-review-translation">Tempodiagramm: Y-Achsen-Minimum</target>
       </trans-unit>
       <trans-unit id="cf1338ec847f65a3201f9a366716cdccb901a7ef" resname="Pace plot: y-axis scale type">
         <source>Pace plot: y-axis scale type</source>
-        <target>Pacediagramm: Y-Achsen-Skalierung</target>
+        <target state="needs-review-translation">Tempodiagramm: Y-Achsen-Skalierung</target>
       </trans-unit>
       <trans-unit id="5aedbf9d4ba68ef096409b6b62fc8865f61fe49b" resname="Pace zone: Increment">
         <source>Pace zone: Increment</source>
-        <target>Tempobereich: Schrittweite</target>
+        <target state="needs-review-translation">Tempozone: Schrittweite</target>
       </trans-unit>
       <trans-unit id="7d4c60c27729821540ecd51de9c6847f0aec5ab7" resname="Pace&amp;nbsp;Bunny">
         <source>Pace&amp;nbsp;Bunny</source>
@@ -7686,7 +7686,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="605288045ecbf000c4ee4c83d679c96043616074" resname="Scale type that will be used to show pace on y-axis.">
         <source>Scale type that will be used to show pace on y-axis.</source>
-        <target>Skalierung, die zur Anzeige der Pace auf der Y-Achse genutzt wird.</target>
+        <target state="needs-review-translation">Skalierung, die zur Anzeige des Tempos auf der Y-Achse genutzt wird.</target>
       </trans-unit>
       <trans-unit id="a00d8a2b53a107e91237230885039de0ea628da8" resname="Schneeschuh">
         <source>Schneeschuh</source>
@@ -7826,7 +7826,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="46c5122221241019d85348bc21f5297e48eeee11" resname="Show training paces">
         <source>Show training paces</source>
-        <target>Zeige Trainingsgeschwindigkeiten</target>
+        <target state="needs-review-translation">Zeige Trainingstempi</target>
       </trans-unit>
       <trans-unit id="04ea16e6b134957a8a841dc4512bc416c8d5618c" resname="Show visited cities">
         <source>Show visited cities</source>
@@ -8426,7 +8426,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="04647dd2a4aaacd8c004b9add0f1914a5e1d8d4e" resname="Try to ignore outliers in the pace plot.">
         <source>Try to ignore outliers in the pace plot.</source>
-        <target>Wenn aktiviert, werden im Pace-Diagramm Ausreißer nicht berücksichtigt.</target>
+        <target state="needs-review-translation">Wenn aktiviert, werden im Tempodiagramm Ausreißer nicht berücksichtigt.</target>
       </trans-unit>
       <trans-unit id="b44892b7f81948b449b1fceb43f8115ba5ff108b" resname="Tu">
         <source>Tu</source>
@@ -8694,7 +8694,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="ec5b295d0d7f2f2d0df35f770239d35ea37d0a26" resname="You may want to adjust pace units in %s. They are not changed automatically.">
         <source>You may want to adjust pace units in %s. They are not changed automatically.</source>
-        <target>Du kannst die Pace-Einheiten in der %s anpassen, das geschieht nicht automatisch.</target>
+        <target state="needs-review-translation">Du kannst die Tempoeinheiten in der %s anpassen, das geschieht nicht automatisch.</target>
       </trans-unit>
       <trans-unit id="349b750c8d970d62304a96c56d410f72bcb4305c" resname="You'll be soon able to configure your own zones.">
         <source>You'll be soon able to configure your own zones.</source>
@@ -10186,7 +10186,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="runalyze-new-lactate-threshold-bpm-pace" resname="New lactate threshold (bpm | pace)">
         <source>New lactate threshold (bpm | pace)</source>
-        <target state="needs-review-translation">Neue Laktatschwelle (bpm | Pace)</target>
+        <target state="needs-review-translation">Neue Laktatschwelle (bpm | Tempo)</target>
       </trans-unit>
       <trans-unit id="runalyze-performance-condition-start" resname="Performance condition (start)">
         <source>Performance condition (start)</source>
@@ -10382,11 +10382,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="runalyze-own-pace-zones-hint" resname="You can create your own pace zones in the settings of the sport.">
         <source>You can create your own pace zones in the settings of the sport.</source>
-        <target state="needs-review-translation">In den Einstellungen der Sportart kannst du eigene Geschwindigkeitszonen anlegen.</target>
+        <target state="needs-review-translation">In den Einstellungen der Sportart kannst du eigene Tempozonen anlegen.</target>
       </trans-unit>
       <trans-unit id="runalyze-add-pace-zone" resname="Add pace zone">
         <source>Add pace zone</source>
-        <target state="needs-review-translation">Geschwindigkeitszone hinzufügen</target>
+        <target state="needs-review-translation">Tempozone hinzufügen</target>
       </trans-unit>
       <trans-unit id="runalyze-pace-zone-range" resname="A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.">
         <source>A zone starts at its pace and ends at the next faster zone. Without own zones, the activity view uses fixed steps.</source>
@@ -10398,7 +10398,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="runalyze-pace-zones-different" resname="Each pace zone needs a different pace.">
         <source>Each pace zone needs a different pace.</source>
-        <target state="needs-review-translation">Jede Geschwindigkeitszone braucht ein anderes Tempo.</target>
+        <target state="needs-review-translation">Jede Tempozone braucht ein anderes Tempo.</target>
       </trans-unit>
       <trans-unit id="runalyze-enter-a-pace" resname="Please enter a pace such as 4:30.">
         <source>Please enter a pace such as 4:30.</source>
@@ -10950,7 +10950,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c06c8d019d579d306517a2f118542fbb9b166277" resname="Your fastest pace and your highest power for distances and durations.">
         <source>Your fastest pace and your highest power for distances and durations.</source>
-        <target state="needs-review-translation">Deine schnellste Pace und höchste Leistung für Distanzen und Zeitspannen.</target>
+        <target state="needs-review-translation">Dein schnellstes Tempo und deine höchste Leistung für Distanzen und Zeitspannen.</target>
       </trans-unit>
       <trans-unit id="aee1f8336219dd25962ff2a12863886e1ce9719c" resname="Best efforts">
         <source>Best efforts</source>
@@ -10966,11 +10966,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="c2b081d85f2bdf54a5332d06c73a68255819b380" resname="Pace per distance">
         <source>Pace per distance</source>
-        <target state="needs-review-translation">Pace pro Distanz</target>
+        <target state="needs-review-translation">Tempo pro Distanz</target>
       </trans-unit>
       <trans-unit id="8d930b4ef1e69821b6b6964b79c554587374f921" resname="Pace per duration">
         <source>Pace per duration</source>
-        <target state="needs-review-translation">Pace pro Dauer</target>
+        <target state="needs-review-translation">Tempo pro Dauer</target>
       </trans-unit>
       <trans-unit id="0968388bcc9a5f084e84b2fd537575a75d04efa3" resname="Power per duration">
         <source>Power per duration</source>
