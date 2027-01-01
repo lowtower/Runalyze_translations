@@ -11004,6 +11004,138 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Efforts faster than the world record are left out, because they result from GPS errors.</source>
         <target state="needs-review-translation">Leistungen über dem Weltrekord werden ausgelassen, weil sie durch GPS-Fehler entstehen.</target>
       </trans-unit>
+      <trans-unit id="644af22aea9e764ce6ff4b493c5ad06260f2b187" resname="Intensity distribution">
+        <source>Intensity distribution</source>
+        <target state="needs-review-translation">Intensitätsverteilung</target>
+      </trans-unit>
+      <trans-unit id="a7ffa78e50ed3213dba3752844eddc5951974090" resname="Your time with easy, moderate and hard intensity and the polarization index.">
+        <source>Your time with easy, moderate and hard intensity and the polarization index.</source>
+        <target state="needs-review-translation">Deine Zeit mit lockerer, mittlerer und harter Intensität und der Polarisierungsindex.</target>
+      </trans-unit>
+      <trans-unit id="6c6d30c200b9cd9a207d8e4957fd5d8555bc83f6" resname="Polarization index">
+        <source>Polarization index</source>
+        <target state="needs-review-translation">Polarisierungsindex</target>
+      </trans-unit>
+      <trans-unit id="7e406173ba0f070919ecc8627a0e3d6f8b102aad" resname="polarized above %value%">
+        <source>polarized above %value%</source>
+        <target state="needs-review-translation">polarisiert über %value%</target>
+      </trans-unit>
+      <trans-unit id="c380e8dd696906cd4622900500a58c1a19300ae5" resname="Zone 1, easy">
+        <source>Zone 1, easy</source>
+        <target state="needs-review-translation">Zone 1, locker</target>
+      </trans-unit>
+      <trans-unit id="74a6d3e05406c56331e47afec3f5fe31e7c41e75" resname="Zone 2, moderate">
+        <source>Zone 2, moderate</source>
+        <target state="needs-review-translation">Zone 2, mittel</target>
+      </trans-unit>
+      <trans-unit id="fdfc47b6373df8b4862158781c92e31c167aa0bb" resname="Zone 3, hard">
+        <source>Zone 3, hard</source>
+        <target state="needs-review-translation">Zone 3, hart</target>
+      </trans-unit>
+      <trans-unit id="3b6f5648f6bff66fe53c461fe4b822341b54707c" resname="First threshold">
+        <source>First threshold</source>
+        <target state="needs-review-translation">Erste Schwelle</target>
+      </trans-unit>
+      <trans-unit id="4259e4fe1083f60ff860d337492900ee7e3738a5" resname="Second threshold">
+        <source>Second threshold</source>
+        <target state="needs-review-translation">Zweite Schwelle</target>
+      </trans-unit>
+      <trans-unit id="2ec209664edc8f10363d82d880ece8ce9025ab06" resname="Heart rates of the two lactate or ventilatory thresholds, for example from a performance test. The intensity distribution uses them as limits of easy, moderate and hard training.">
+        <source>Heart rates of the two lactate or ventilatory thresholds, for example from a performance test. The intensity distribution uses them as limits of easy, moderate and hard training.</source>
+        <target state="needs-review-translation">Herzfrequenzen der beiden Laktat- oder Atemschwellen, zum Beispiel aus einer Leistungsdiagnostik. Die Intensitätsverteilung nutzt sie als Grenzen von lockerem, mittlerem und hartem Training.</target>
+      </trans-unit>
+      <trans-unit id="a4af14b440152cd75d78bbd7068ed446c53ac20b" resname="Both thresholds are needed.">
+        <source>Both thresholds are needed.</source>
+        <target state="needs-review-translation">Es werden beide Schwellen benötigt.</target>
+      </trans-unit>
+      <trans-unit id="da1ebd7345efca6bcc09fc9e254ffb71c3ce2d97" resname="The second threshold has to be higher than the first one.">
+        <source>The second threshold has to be higher than the first one.</source>
+        <target state="needs-review-translation">Die zweite Schwelle muss höher als die erste sein.</target>
+      </trans-unit>
+      <trans-unit id="8e644383e5736d10de492ab82a559d90804f663d" resname="Some of your activities are missing here.">
+        <source>Some of your activities are missing here.</source>
+        <target state="needs-review-translation">Einige deiner Aktivitäten fehlen hier noch.</target>
+      </trans-unit>
+      <trans-unit id="0835588b81c0dc71738f6f793c7af9b8d28ea24d" resname="Calculate missing heart rate distributions">
+        <source>Calculate missing heart rate distributions</source>
+        <target state="needs-review-translation">Fehlende Herzfrequenzverteilungen berechnen</target>
+      </trans-unit>
+      <trans-unit id="f0dec1871c272ffe72e550362a41a93334194592" resname="Heart rate distributions have been calculated for %d activities.">
+        <source>Heart rate distributions have been calculated for %d activities.</source>
+        <target state="needs-review-translation">Für %d Aktivitäten wurde die Herzfrequenzverteilung berechnet.</target>
+      </trans-unit>
+      <trans-unit id="d1aafbca7f1d9c5d947a52f3315913e386f6bb86" resname="The two thresholds of this sport are missing.">
+        <source>The two thresholds of this sport are missing.</source>
+        <target state="needs-review-translation">Die beiden Schwellen dieser Sportart fehlen.</target>
+      </trans-unit>
+      <trans-unit id="6c9f849028598b3a6ac50dc27a635797a17fc8c9" resname="Your device estimates the second threshold at %heart_rate% bpm.">
+        <source>Your device estimates the second threshold at %heart_rate% bpm.</source>
+        <target state="needs-review-translation">Dein Gerät schätzt die zweite Schwelle auf %heart_rate% bpm.</target>
+      </trans-unit>
+      <trans-unit id="34ed26251269af5d61d2a895215603fcd7f4147a" resname="Aerobic decoupling">
+        <source>Aerobic decoupling</source>
+        <target state="needs-review-translation">Aerobe Entkopplung</target>
+      </trans-unit>
+      <trans-unit id="1a9566bfc309595585d9a98d485bc6a01a9f7933" resname="good below %value%">
+        <source>good below %value%</source>
+        <target state="needs-review-translation">gut unter %value%</target>
+      </trans-unit>
+      <trans-unit id="b35d67698f3fcc531111f5bc8b3aaa38bdafcb35" resname="First half">
+        <source>First half</source>
+        <target state="needs-review-translation">Erste Hälfte</target>
+      </trans-unit>
+      <trans-unit id="6c6c38ee17f4e32b0912105e50871cdf44ca89cc" resname="Second half">
+        <source>Second half</source>
+        <target state="needs-review-translation">Zweite Hälfte</target>
+      </trans-unit>
+      <trans-unit id="13b0042edf1afb0fb61c4ff1c1421ef0be926124" resname="Distance per heartbeat">
+        <source>Distance per heartbeat</source>
+        <target state="needs-review-translation">Strecke pro Herzschlag</target>
+      </trans-unit>
+      <trans-unit id="1fb8d4364290e131c0b42c369f7193cc0df8829b" resname="Power per heart rate">
+        <source>Power per heart rate</source>
+        <target state="needs-review-translation">Leistung pro Herzfrequenz</target>
+      </trans-unit>
+      <trans-unit id="47668d39509b45df1a112e748dc8023cc0647a31" resname="beat">
+        <source>beat</source>
+        <target state="needs-review-translation">Schlag</target>
+      </trans-unit>
+      <trans-unit id="8f156603840939e537b4737d3758187958d2212d" resname="Explorer tiles">
+        <source>Explorer tiles</source>
+        <target state="needs-review-translation">Kacheln</target>
+      </trans-unit>
+      <trans-unit id="fa584f44b9f4170761b4cfdfac3f5bc9f31cab9f" resname="The tiles of the map that you have visited, your largest square and your largest cluster.">
+        <source>The tiles of the map that you have visited, your largest square and your largest cluster.</source>
+        <target state="needs-review-translation">Die Kacheln der Karte, die du besucht hast, dein größtes Quadrat und dein größtes Cluster.</target>
+      </trans-unit>
+      <trans-unit id="cd0b3293af96fa1b3fb7b934e9ba4d3ae972bef7" resname="Visited tiles">
+        <source>Visited tiles</source>
+        <target state="needs-review-translation">Besuchte Kacheln</target>
+      </trans-unit>
+      <trans-unit id="37d4b130588bc860d318d967de500e1ef1809b0c" resname="Largest square">
+        <source>Largest square</source>
+        <target state="needs-review-translation">Größtes Quadrat</target>
+      </trans-unit>
+      <trans-unit id="4c9d594a7407d9f7618f28515df52194b95cae6f" resname="Largest cluster">
+        <source>Largest cluster</source>
+        <target state="needs-review-translation">Größtes Cluster</target>
+      </trans-unit>
+      <trans-unit id="058267187a38605d32653d855d22aa060e7afd5f" resname="Visited before">
+        <source>Visited before</source>
+        <target state="needs-review-translation">Vorher besucht</target>
+      </trans-unit>
+      <trans-unit id="e6324325bbcd3cc98171d3098fd875929b8cc746" resname="New: %period%">
+        <source>New: %period%</source>
+        <target state="needs-review-translation">Neu: %period%</target>
+      </trans-unit>
+      <trans-unit id="332ee5550bd5c800ab19330ed25468bfec0ebf6c" resname="Calculate missing tiles">
+        <source>Calculate missing tiles</source>
+        <target state="needs-review-translation">Fehlende Kacheln berechnen</target>
+      </trans-unit>
+      <trans-unit id="db608f12852e54c2613c65347b94b24be75e0124" resname="Tiles have been calculated for %d routes.">
+        <source>Tiles have been calculated for %d routes.</source>
+        <target state="needs-review-translation">Für %d Strecken wurden die Kacheln berechnet.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
