@@ -9550,6 +9550,18 @@
         <source>Reset filters</source>
         <target state="needs-review-translation">Réinitialiser les filtres</target>
       </trans-unit>
+      <trans-unit id="483a2d3b0e053a73705dc6710d17f9c5c40e1f4f" resname="Training impulse">
+        <source>Training impulse</source>
+        <target state="needs-review-translation">Impulsion d'entraînement</target>
+      </trans-unit>
+      <trans-unit id="452e6f4fdf5636e5abd1bcdb5f185b1b02f17efe" resname="Rating of perceived exertion">
+        <source>Rating of perceived exertion</source>
+        <target state="needs-review-translation">Évaluation de l'effort perçu</target>
+      </trans-unit>
+      <trans-unit id="6de7af44a283272ede63234905895511d718fd47" resname="Strokes plus seconds per pool length">
+        <source>Strokes plus seconds per pool length</source>
+        <target state="needs-review-translation">Mouvements plus secondes par longueur</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
