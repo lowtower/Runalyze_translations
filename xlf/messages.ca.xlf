@@ -9546,6 +9546,14 @@
         <source>More settings</source>
         <target state="needs-review-translation">Més ajustos</target>
       </trans-unit>
+      <trans-unit id="d7decf1aa22b02ae8abf9a96849ee423eee838e4" resname="Filter">
+        <source>Filter</source>
+        <target state="needs-review-translation">Filtre</target>
+      </trans-unit>
+      <trans-unit id="56553100b028cf32544522d0a9ac81629de6f741" resname="Reset filters">
+        <source>Reset filters</source>
+        <target state="needs-review-translation">Restableix els filtres</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
