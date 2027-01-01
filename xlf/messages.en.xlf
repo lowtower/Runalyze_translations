@@ -11182,6 +11182,18 @@
         <source>Dark theme</source>
         <target state="needs-review-translation">Dark theme</target>
       </trans-unit>
+      <trans-unit id="46b2377dedf4ba0810f753430d87f4fd8520ea5c" resname="Size of the tiles">
+        <source>Size of the tiles</source>
+        <target state="needs-review-translation">Size of the tiles</target>
+      </trans-unit>
+      <trans-unit id="8d1e19b48270bc1316685749cee64a9d63a9de1a" resname="Large tiles">
+        <source>Large tiles</source>
+        <target state="needs-review-translation">Large tiles</target>
+      </trans-unit>
+      <trans-unit id="c06aaedd6b35403a52b5e1cea079892cdab6d1a3" resname="Small tiles">
+        <source>Small tiles</source>
+        <target state="needs-review-translation">Small tiles</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
