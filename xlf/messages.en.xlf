@@ -11166,6 +11166,22 @@
         <source>Rule of thumb without a performance test: %first% and %second% bpm, that is %first_percentage% % and %second_percentage% % of your maximal heart rate of %maximum% bpm.</source>
         <target state="needs-review-translation">Rule of thumb without a performance test: %first% and %second% bpm, that is %first_percentage% % and %second_percentage% % of your maximal heart rate of %maximum% bpm.</target>
       </trans-unit>
+      <trans-unit id="eb1abcd7a807035e21730069986619ed86c70522" resname="Color theme">
+        <source>Color theme</source>
+        <target state="needs-review-translation">Color theme</target>
+      </trans-unit>
+      <trans-unit id="b6ffa37d1d02005a04e8a469190521195456c724" resname="Same as the device">
+        <source>Same as the device</source>
+        <target state="needs-review-translation">Same as the device</target>
+      </trans-unit>
+      <trans-unit id="9e5ba0f0f6b52d08b363bdcde46caac8862e4c70" resname="Light theme">
+        <source>Light theme</source>
+        <target state="needs-review-translation">Light theme</target>
+      </trans-unit>
+      <trans-unit id="d51c5960ec071d2f7d544efc540c4d3f56821bd5" resname="Dark theme">
+        <source>Dark theme</source>
+        <target state="needs-review-translation">Dark theme</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
