@@ -9518,6 +9518,30 @@
         <source>File name</source>
         <target state="needs-review-translation">Nombre del archivo</target>
       </trans-unit>
+      <trans-unit id="cf723c59b62a173547c39c3d661c4ee7c240bab1" resname="Columns">
+        <source>Columns</source>
+        <target state="needs-review-translation">Columnas</target>
+      </trans-unit>
+      <trans-unit id="c1fafeda9c28aa763e3bd3e2cceb69bcde3cc653" resname="Selected columns">
+        <source>Selected columns</source>
+        <target state="needs-review-translation">Columnas seleccionadas</target>
+      </trans-unit>
+      <trans-unit id="39096e025b3f683f3e61e9b4572e1738ef3cc6c0" resname="Other columns">
+        <source>Other columns</source>
+        <target state="needs-review-translation">Otras columnas</target>
+      </trans-unit>
+      <trans-unit id="e1d772464d0ac1f3fab12f25fb3166502e086079" resname="If there is not enough space, the last columns are left out.">
+        <source>If there is not enough space, the last columns are left out.</source>
+        <target state="needs-review-translation">Si no hay suficiente espacio, se omiten las últimas columnas.</target>
+      </trans-unit>
+      <trans-unit id="894a58ab60dc6190567692b7c98fa08698ebe67e" resname="Restore defaults">
+        <source>Restore defaults</source>
+        <target state="needs-review-translation">Restablecer valores predeterminados</target>
+      </trans-unit>
+      <trans-unit id="bd657ce8198fede982b536d6d4b094a1d7192973" resname="More settings">
+        <source>More settings</source>
+        <target state="needs-review-translation">Más ajustes</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
