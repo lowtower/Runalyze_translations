@@ -5938,11 +5938,11 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="e6deed0e6c30a94c1260099b126c0ef69a1a400c" resname="Database import">
         <source>Database import</source>
-        <target>Datenbankimport</target>
+        <target state="needs-review-translation">Datenbank-Import</target>
       </trans-unit>
       <trans-unit id="e8bbe711ac8a3b9663481af2ae6772980dfed632" resname="Database import/export">
         <source>Database import/export</source>
-        <target>Datenbankimport/-export</target>
+        <target state="needs-review-translation">Datenbank-Import/-Export</target>
       </trans-unit>
       <trans-unit id="03e62e61ceb38c32a304ea0c12215c5b38ae0168" resname="Days for ATL">
         <source>Days for ATL</source>
