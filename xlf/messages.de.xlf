@@ -10956,6 +10956,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Best efforts</source>
         <target state="needs-review-translation">Bestleistungen</target>
       </trans-unit>
+      <trans-unit id="f2c277bc2b8a4cc6614129f6daf8f62b0a684ff7" resname="Critical speed">
+        <source>Critical speed</source>
+        <target state="needs-review-translation">Critical Speed</target>
+      </trans-unit>
+      <trans-unit id="cc25a62a685659a99ef39521471de7facb49a572" resname="Calculated from your best times over 400 m, 800 m and 5 km, in the chart from those of the 16 weeks before the end of each month. It shows a trend, not a measured threshold.">
+        <source>Calculated from your best times over 400 m, 800 m and 5 km, in the chart from those of the 16 weeks before the end of each month. It shows a trend, not a measured threshold.</source>
+        <target state="needs-review-translation">Berechnet aus deinen Bestzeiten über 400 m, 800 m und 5 km, im Diagramm aus denen der 16 Wochen vor dem Ende jedes Monats. Der Wert zeigt einen Trend und ist keine gemessene Schwelle.</target>
+      </trans-unit>
       <trans-unit id="c2b081d85f2bdf54a5332d06c73a68255819b380" resname="Pace per distance">
         <source>Pace per distance</source>
         <target state="needs-review-translation">Pace pro Distanz</target>
