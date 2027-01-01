@@ -10960,9 +10960,9 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>Critical speed</source>
         <target state="needs-review-translation">Critical Speed</target>
       </trans-unit>
-      <trans-unit id="cc25a62a685659a99ef39521471de7facb49a572" resname="Calculated from your best times over 400 m, 800 m and 5 km, in the chart from those of the 16 weeks before the end of each month. It shows a trend, not a measured threshold.">
-        <source>Calculated from your best times over 400 m, 800 m and 5 km, in the chart from those of the 16 weeks before the end of each month. It shows a trend, not a measured threshold.</source>
-        <target state="needs-review-translation">Berechnet aus deinen Bestzeiten über 400 m, 800 m und 5 km, im Diagramm aus denen der 16 Wochen vor dem Ende jedes Monats. Der Wert zeigt einen Trend und ist keine gemessene Schwelle.</target>
+      <trans-unit id="d7d620ca905d9720520cfba0c814c7cba2dd852f" resname="Calculated from your best times over 400 m, 800 m and 5 km, converted to a flat course. In the chart, each month uses the 16 weeks before its end. It shows a trend, not a measured threshold.">
+        <source>Calculated from your best times over 400 m, 800 m and 5 km, converted to a flat course. In the chart, each month uses the 16 weeks before its end. It shows a trend, not a measured threshold.</source>
+        <target state="needs-review-translation">Berechnet aus deinen Bestzeiten über 400 m, 800 m und 5 km, umgerechnet auf eine flache Strecke. Im Diagramm zählen für jeden Monat die 16 Wochen vor seinem Ende. Der Wert zeigt einen Trend und ist keine gemessene Schwelle.</target>
       </trans-unit>
       <trans-unit id="c2b081d85f2bdf54a5332d06c73a68255819b380" resname="Pace per distance">
         <source>Pace per distance</source>
