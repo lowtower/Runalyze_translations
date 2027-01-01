@@ -10934,6 +10934,14 @@
         <source>More settings</source>
         <target state="needs-review-translation">More settings</target>
       </trans-unit>
+      <trans-unit id="1509744c45a9cc77a647727864e41b33d4d8731b" resname="Calculate missing best efforts">
+        <source>Calculate missing best efforts</source>
+        <target state="needs-review-translation">Calculate missing best efforts</target>
+      </trans-unit>
+      <trans-unit id="c018f437b0c873ff26de20ae0fdc4c05ec270633" resname="Best efforts have been calculated for %d activities.">
+        <source>Best efforts have been calculated for %d activities.</source>
+        <target state="needs-review-translation">Best efforts have been calculated for %d activities.</target>
+      </trans-unit>
       <trans-unit id="d7decf1aa22b02ae8abf9a96849ee423eee838e4" resname="Filter">
         <source>Filter</source>
         <target state="needs-review-translation">Filter</target>
