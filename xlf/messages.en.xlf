@@ -11150,6 +11150,14 @@
         <source>Tiles have been calculated for %d routes.</source>
         <target state="needs-review-translation">Tiles have been calculated for %d routes.</target>
       </trans-unit>
+      <trans-unit id="5b69849c8a69ee9b04ec6a2c92d4345ce9d70f80" resname="New tiles">
+        <source>New tiles</source>
+        <target state="needs-review-translation">New tiles</target>
+      </trans-unit>
+      <trans-unit id="8648c257651e02158c2f4ed318fe54681c9b261a" resname="Tiles over time">
+        <source>Tiles over time</source>
+        <target state="needs-review-translation">Tiles over time</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

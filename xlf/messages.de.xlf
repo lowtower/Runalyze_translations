@@ -11122,7 +11122,7 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       </trans-unit>
       <trans-unit id="058267187a38605d32653d855d22aa060e7afd5f" resname="Visited before">
         <source>Visited before</source>
-        <target state="needs-review-translation">Vorher besucht</target>
+        <target state="needs-review-translation">Bereits besucht</target>
       </trans-unit>
       <trans-unit id="e6324325bbcd3cc98171d3098fd875929b8cc746" resname="New: %period%">
         <source>New: %period%</source>
@@ -11135,6 +11135,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
       <trans-unit id="db608f12852e54c2613c65347b94b24be75e0124" resname="Tiles have been calculated for %d routes.">
         <source>Tiles have been calculated for %d routes.</source>
         <target state="needs-review-translation">Für %d Strecken wurden die Kacheln berechnet.</target>
+      </trans-unit>
+      <trans-unit id="5b69849c8a69ee9b04ec6a2c92d4345ce9d70f80" resname="New tiles">
+        <source>New tiles</source>
+        <target state="needs-review-translation">Neue Kacheln</target>
+      </trans-unit>
+      <trans-unit id="8648c257651e02158c2f4ed318fe54681c9b261a" resname="Tiles over time">
+        <source>Tiles over time</source>
+        <target state="needs-review-translation">Kacheln im Zeitverlauf</target>
       </trans-unit>
     </body>
   </file>
