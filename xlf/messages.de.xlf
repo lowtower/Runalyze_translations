@@ -10920,6 +10920,14 @@ Datenpunkte außerhalb der Whisker werden als Ausreißer bezeichnet.
         <source>More settings</source>
         <target state="needs-review-translation">Weitere Einstellungen</target>
       </trans-unit>
+      <trans-unit id="1509744c45a9cc77a647727864e41b33d4d8731b" resname="Calculate missing best efforts">
+        <source>Calculate missing best efforts</source>
+        <target state="needs-review-translation">Fehlende Bestleistungen berechnen</target>
+      </trans-unit>
+      <trans-unit id="c018f437b0c873ff26de20ae0fdc4c05ec270633" resname="Best efforts have been calculated for %d activities.">
+        <source>Best efforts have been calculated for %d activities.</source>
+        <target state="needs-review-translation">Bestleistungen wurden für %d Aktivitäten berechnet.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
